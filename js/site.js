@@ -1,4 +1,4 @@
-// Hallow website: theme toggle, category tabs + search, app details dialog, optional live versions from GitHub.
+// Hallow website: theme toggles, hero screenshots, category tabs + search, app details dialog, optional live versions from GitHub.
 // No frameworks, no trackers. The page works without this file (cards link to each app's GitHub page).
 (function () {
   'use strict';
@@ -19,26 +19,55 @@
       var want = light ? img.dataset.light : img.dataset.dark;
       if (img.getAttribute('src') !== want) img.setAttribute('src', want);
     });
-    var btn = document.getElementById('theme');
-    if (btn) {
+    document.querySelectorAll('.theme-toggle').forEach(function (btn) {
       btn.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
-      btn.title = btn.getAttribute('aria-label');
+      if (btn.classList.contains('icon-btn')) btn.title = btn.getAttribute('aria-label');
       btn.querySelector('.sun').style.display = light ? 'none' : '';
       btn.querySelector('.moon').style.display = light ? '' : 'none';
-    }
+      var t = btn.querySelector('.tt'); if (t) t.textContent = light ? 'Dark mode' : 'Light mode';
+    });
   }
   try { var saved = localStorage.getItem(KEY); if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved); } catch (e) { }
-  document.getElementById('theme').addEventListener('click', function () {
-    var next = effectiveLight() ? 'dark' : 'light';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem(KEY, next); } catch (e) { }
-    swapImages();
+  document.querySelectorAll('.theme-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var next = effectiveLight() ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem(KEY, next); } catch (e) { }
+      swapImages();
+    });
   });
   if (window.matchMedia) {
     var mq = matchMedia('(prefers-color-scheme: light)');
     (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(swapImages);
   }
   swapImages();
+
+  // ---------- hero: three screenshots in a window, turning every few seconds until someone picks one ----------
+  (function () {
+    var box = document.querySelector('[data-rotator]'); if (!box) return;
+    var slides = box.querySelectorAll('.slide'), picks = box.querySelectorAll('.pick');
+    var title = box.querySelector('.win-title'), icon = box.querySelector('.win-icon');
+    var MS = 6000, cur = 0, timer = null, paused = false;
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function (s, j) {
+        var on = j === cur; s.classList.toggle('on', on);
+        if (on) { s.removeAttribute('aria-hidden'); s.removeAttribute('loading'); } else s.setAttribute('aria-hidden', 'true');
+      });
+      picks.forEach(function (p, j) { p.setAttribute('aria-pressed', j === cur ? 'true' : 'false'); });
+      title.textContent = slides[cur].dataset.title; icon.src = slides[cur].dataset.icon;
+    }
+    function stop() { clearInterval(timer); timer = null; box.classList.remove('playing'); }
+    function play() {
+      if (still || paused) return;
+      stop(); box.style.setProperty('--slide-ms', MS + 'ms'); box.classList.add('playing');
+      timer = setInterval(function () { if (!document.hidden) go(cur + 1); }, MS);
+    }
+    picks.forEach(function (p, j) { p.addEventListener('click', function () { paused = true; stop(); go(j); }); });
+    slides.forEach(function (s) { if (s.loading === 'lazy') s.loading = 'eager'; }); // fetch the others early so the swap is instant
+    play();
+  })();
 
   // ---------- tabs + search ----------
   var grid = document.getElementById('grid');
@@ -71,6 +100,13 @@
     });
   });
   q.addEventListener('input', filter);
+  // footer links: open the apps on a category tab
+  document.querySelectorAll('[data-cat-link]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = tabs.filter(function (x) { return x.dataset.cat === a.dataset.catLink; })[0];
+      if (t) { q.value = ''; selectTab(t); }
+    });
+  });
   document.addEventListener('keydown', function (e) {
     if (e.key === '/' && document.activeElement === document.body && !dlg.open) { e.preventDefault(); q.focus(); }
   });

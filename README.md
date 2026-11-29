@@ -5,12 +5,14 @@ The website for the Hallow family of Windows apps: https://dom428.github.io/hall
 
 A static page - no framework, no build step needed to serve it, no external fonts, CDNs, trackers or analytics.
 
-- `index.html` - the page: hero with **Get Hallow Setup**, the apps (category tabs + search, a card per app), the phone
-  section (Hallow Keys for Android, Remote's phone page, Authenticator) and how to install. The cards are in the HTML, so
-  the page works without JavaScript.
+- `index.html` - the page: a hero with **Get Hallow Setup** and a window that turns through three screenshots (Hub,
+  Keys, Tasks), why Hallow, the featured apps (Hub, Keys, Mixer, Clips), all the apps (category tabs + search, a card per
+  app), Hallow Keys for Android, install in three steps, and a footer with links to each category. The cards are in the
+  HTML, so the page works without JavaScript.
 - `css/site.css` - the calm Hallow look (Hallow Hub's colours, orange accent `#F07820`): dark by default, light when the
-  system asks for it, plus a toggle in the top bar (remembered on this device).
-- `js/site.js` - tabs, search (`/` focuses it), the app details dialog (`#/<app>` links, e.g. `#/mixer`), swapping
+  system asks for it, plus a toggle in the top bar and the footer (remembered on this device). The `?v=3` on the CSS and JS
+  links makes browsers fetch the new files - bump it when either changes.
+- `js/site.js` - the hero screenshots (turn every 6 s until one is picked; still with reduced motion), tabs, search (`/` focuses it), the app details dialog (`#/<app>` links, e.g. `#/mixer`), swapping
   screenshots to their light versions, and an optional version check against the GitHub API when an app is opened
   (`/repos/Dom428/<repo>/releases/latest`, no token, cached for an hour; when GitHub doesn't answer or rate-limits,
   the version from the data file stays).
@@ -28,7 +30,7 @@ Android isn't public yet ("Coming soon to download"). No installer is stored in 
 
 ## Screenshots
 
-Every screenshot shows made-up data only (the apps' own snapshot / test modes). Before adding one, look at it: no real
+Screenshots come from the apps' own snapshot / test modes. Before adding one, look at it: no real
 user names, paths, IPs, e-mails, device or PC names, game libraries or account details.
 
 ## Check

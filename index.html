@@ -7,12 +7,12 @@
 <meta name="description" content="Hallow is a family of 35 small, free, open-source Windows apps for gamers: a game library, a volume mixer, an overlay, instant replay, a password manager and more. Private by default.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#16121C" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F2F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F6F4F9" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="Hallow - calm, private Windows apps for gamers">
 <meta property="og:description" content="35 small, free, open-source Windows apps that work together. Install the ones you want with Hallow Setup.">
 <meta property="og:image" content="img/shots/hub-0.webp">
 <link rel="icon" href="img/icons/setup.png" type="image/png">
-<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=3">
 <script>try{var t=localStorage.getItem('hallow-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
@@ -20,13 +20,14 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Hallow home"><img src="img/icons/setup.png" alt="" width="28" height="28"><span><b>HALLOW</b> APPS</span></a>
-    <nav aria-label="Sections"><a href="#apps">Apps</a><a href="#phone">Phone</a><a href="#install">Install</a></nav>
+    <nav aria-label="Sections"><a href="#featured">Featured</a><a href="#apps">All apps</a><a href="#phone">Phone</a><a href="#install">Install</a></nav>
     <div class="right">
       <a class="icon-btn" href="https://github.com/Dom428" aria-label="Hallow on GitHub" title="Hallow on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.8-3.6 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></svg></a>
-      <button class="icon-btn" id="theme" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <button class="icon-btn theme-toggle" id="theme" type="button" aria-label="Switch to light mode" title="Switch to light mode">
         <svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M8 .9v1.6M8 13.5v1.6M.9 8h1.6M13.5 8h1.6M2.98 2.98l1.13 1.13M11.89 11.89l1.13 1.13M2.98 13.02l1.13-1.13M11.89 4.11l1.13-1.13"/></g></svg>
         <svg class="moon" viewBox="0 0 16 16" aria-hidden="true" style="display:none"><path fill="currentColor" d="M6.2 1.2a6.8 6.8 0 1 0 8.6 8.6A5.6 5.6 0 0 1 6.2 1.2z"/></svg>
       </button>
+      <a class="btn btn-accent btn-sm top-cta" href="https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Get Setup</a>
     </div>
   </div>
 </header>
@@ -34,28 +35,111 @@
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <div>
-        <p class="label">35 apps &middot; free &amp; open source &middot; Windows 10 / 11</p>
-        <h1 id="hero-title">Calm, private apps for your <span>gaming PC</span>.</h1>
-        <p class="lead">Hallow is a family of small Windows apps that work together: a game library, a volume mixer, an overlay, instant replay, a password manager, a better Task Manager and more. Pick the ones you want - Hallow Setup installs them.</p>
+      <div class="hero-copy">
+        <p class="badge"><span class="dot" aria-hidden="true"></span>35 apps &middot; free &amp; open source &middot; Windows 10 / 11</p>
+        <h1 id="hero-title">Calm, private apps for your <span>gaming&nbsp;PC</span>.</h1>
+        <p class="lead">A family of small Windows apps that work together: a game library, a volume mixer, an overlay, instant replay, a password manager, a better Task Manager and more. Pick the ones you want - Hallow Setup installs them.</p>
         <div class="cta">
-          <a class="btn btn-accent" href="https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Get Hallow Setup</a>
-          <a class="btn btn-quiet" href="#apps">Browse the apps</a>
+          <a class="btn btn-accent btn-lg" href="https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Get Hallow Setup</a>
+          <a class="btn btn-quiet btn-lg" href="#apps">Browse all 35 apps<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
-        <ul class="facts"><li>No account, no ads, no tracking</li><li>Installs as you - no admin</li><li>Light and dark</li></ul>
+        <ul class="facts"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>No account, no ads, no tracking</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Installs as you - no admin</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Light and dark</li></ul>
       </div>
-      <figure>
-        <div class="shot-frame"><img src="img/shots/hub-0.webp" data-light="img/shots/hub-0-light.webp" alt="Hallow Hub library with a game page, play time and continue-playing covers (made-up games)" width="1180" height="780" fetchpriority="high"></div>
-        <figcaption>Hallow Hub 2.29.2 - every screenshot on this site shows made-up data.</figcaption>
-      </figure>
+      <div class="showcase" data-rotator>
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><img class="win-icon" src="img/icons/hub.png" alt="" width="16" height="16"><span class="win-title">Hallow Hub</span>
+            <span class="win-ctl"><svg viewBox="0 0 10 10"><path d="M1 5h8" stroke="currentColor"/></svg><svg viewBox="0 0 10 10"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor"/></svg><svg viewBox="0 0 10 10"><path d="M1.5 1.5l7 7M8.5 1.5l-7 7" stroke="currentColor"/></svg></span></div>
+          <div class="win-screen">
+            <img class="slide on" src="img/shots/hub-0.webp" data-light="img/shots/hub-0-light.webp" alt="Hallow Hub library with a game page, play time and continue-playing covers" width="1180" height="780" fetchpriority="high" data-title="Hallow Hub" data-icon="img/icons/hub.png">
+            <img class="slide" src="img/shots/keys-0.webp" data-light="img/shots/keys-0-light.webp" alt="Hallow Keys vault with a login open" width="1180" height="780" loading="lazy" decoding="async" aria-hidden="true" data-title="Hallow Keys" data-icon="img/icons/keys.png">
+            <img class="slide" src="img/shots/tasks-0.webp" data-light="img/shots/tasks-0-light.webp" alt="Hallow Tasks processes grouped by app" width="1180" height="780" loading="lazy" decoding="async" aria-hidden="true" data-title="Hallow Tasks" data-icon="img/icons/tasks.png">
+          </div>
+        </div>
+        <div class="picks" role="group" aria-label="Show a screenshot"><button type="button" class="pick" data-slide="0" aria-pressed="true"><img src="img/icons/hub.png" alt="" width="20" height="20">Hub</button><button type="button" class="pick" data-slide="1" aria-pressed="false"><img src="img/icons/keys.png" alt="" width="20" height="20">Keys</button><button type="button" class="pick" data-slide="2" aria-pressed="false"><img src="img/icons/tasks.png" alt="" width="20" height="20">Tasks</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 id="why-title" class="sr">Why Hallow</h2>
+      <ul class="why-list">
+        <li><span class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>Private by default</h3><p>No account, no ads, no analytics. Your settings and data stay on your PC.</p></li>
+        <li><span class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.5 5l-3 14"/></svg></span><h3>Free and open source</h3><p>Every app is free, with its code on GitHub. Nothing is deleted for good without asking.</p></li>
+        <li><span class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></svg></span><h3>Works together</h3><p>One look in light and dark. Hallow Hub shows every app, its updates and one tray icon.</p></li>
+        <li><span class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l3.5-4.5"/><path d="M4 20h16"/></svg></span><h3>Light on your PC</h3><p>Game-aware: alerts, updates and scans wait while you play. Installs as you - no admin.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Start here</p>
+        <h2 id="featured-title">The ones gamers install first</h2>
+        <p>A library for every launcher, a password manager, a mixer and instant replay. Click one for screenshots and what's new.</p>
+      </div>
+      <div class="feats">
+        <article class="feat" data-tone="hub">
+          <div class="feat-text">
+            <p class="eyebrow">Gaming</p>
+            <h3><img src="img/icons/hub.png" alt="" width="32" height="32" loading="lazy"><a href="https://github.com/Dom428/hallow-hub" data-app="hub">Hallow Hub</a></h3>
+            <p class="feat-tag">All your games in one place.</p>
+            <ul class="feat-list"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Play from one place and see playtime: today, this week, total</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Collections, filters, notes, ratings and a status per game</li></ul>
+            <div class="feat-actions">
+              <a class="btn btn-quiet btn-sm" href="https://github.com/Dom428/hallow-hub" data-app="hub" aria-label="Hallow Hub details">Details<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-accent btn-sm" href="https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip" aria-label="Download Hallow Hub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Download</a>
+            </div>
+          </div>
+          <a class="feat-shot" href="https://github.com/Dom428/hallow-hub" data-app="hub" tabindex="-1" aria-hidden="true"><img src="img/shots/hub-0.webp" data-light="img/shots/hub-0-light.webp" alt="" width="1180" height="780" loading="lazy" decoding="async"></a>
+        </article>
+        <article class="feat" data-tone="keys">
+          <div class="feat-text">
+            <p class="eyebrow">Security &amp; privacy</p>
+            <h3><img src="img/icons/keys.png" alt="" width="32" height="32" loading="lazy"><a href="https://github.com/Dom428/hallow-keys" data-app="keys">Hallow Keys</a></h3>
+            <p class="feat-tag">A personal password manager for Windows.</p>
+            <ul class="feat-list"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>An encrypted vault on your PC: logins, passkeys, notes, cards, documents</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Browser autofill for Chrome, Edge, Brave and Firefox, plus desktop apps</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Built-in 2FA codes and a password generator</li></ul>
+            <div class="feat-actions">
+              <a class="btn btn-quiet btn-sm" href="https://github.com/Dom428/hallow-keys" data-app="keys" aria-label="Hallow Keys details">Details<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-accent btn-sm" href="https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip" aria-label="Download Hallow Keys"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Download</a>
+            </div>
+          </div>
+          <a class="feat-shot" href="https://github.com/Dom428/hallow-keys" data-app="keys" tabindex="-1" aria-hidden="true"><img src="img/shots/keys-0.webp" data-light="img/shots/keys-0-light.webp" alt="" width="1060" height="700" loading="lazy" decoding="async"></a>
+        </article>
+        <article class="feat" data-tone="mixer">
+          <div class="feat-text">
+            <p class="eyebrow">Gaming</p>
+            <h3><img src="img/icons/mixer.png" alt="" width="32" height="32" loading="lazy"><a href="https://github.com/Dom428/hallow-mixer" data-app="mixer">Hallow Mixer</a></h3>
+            <p class="feat-tag">A per-app volume mixer with game / chat balance.</p>
+            <ul class="feat-list"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Apps sort themselves: games, Discord, Spotify and browsers land in the right channel</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>One game / chat balance slider, mic level and mute</li></ul>
+            <div class="feat-actions">
+              <a class="btn btn-quiet btn-sm" href="https://github.com/Dom428/hallow-mixer" data-app="mixer" aria-label="Hallow Mixer details">Details<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-accent btn-sm" href="https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip" aria-label="Download Hallow Mixer"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Download</a>
+            </div>
+          </div>
+          <a class="feat-shot" href="https://github.com/Dom428/hallow-mixer" data-app="mixer" tabindex="-1" aria-hidden="true"><img src="img/shots/mixer-0.webp" data-light="img/shots/mixer-0-light.webp" alt="" width="974" height="733" loading="lazy" decoding="async"></a>
+        </article>
+        <article class="feat" data-tone="clips">
+          <div class="feat-text">
+            <p class="eyebrow">Gaming</p>
+            <h3><img src="img/icons/clips.png" alt="" width="32" height="32" loading="lazy"><a href="https://github.com/Dom428/hallow-clips" data-app="clips">Hallow Clips</a></h3>
+            <p class="feat-tag">Instant replay for your games.</p>
+            <ul class="feat-list"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Keeps the last moments in a rolling buffer; Ctrl+Alt+S saves them as MP4</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Encoded on your graphics card (NVENC, AMF, Quick Sync)</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Game sound and your mic on separate tracks</li></ul>
+            <div class="feat-actions">
+              <a class="btn btn-quiet btn-sm" href="https://github.com/Dom428/hallow-clips" data-app="clips" aria-label="Hallow Clips details">Details<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-accent btn-sm" href="https://github.com/Dom428/hallow-clips/releases/latest/download/Hallow.Clips.zip" aria-label="Download Hallow Clips"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Download</a>
+            </div>
+          </div>
+          <a class="feat-shot" href="https://github.com/Dom428/hallow-clips" data-app="clips" tabindex="-1" aria-hidden="true"><img src="img/shots/clips-0.webp" data-light="img/shots/clips-0-light.webp" alt="" width="820" height="1000" loading="lazy" decoding="async"></a>
+        </article>
+      </div>
     </div>
   </section>
 
   <section id="apps" aria-labelledby="apps-title">
     <div class="wrap">
       <div class="section-head">
-        <div><h2 id="apps-title">The apps</h2><p>Click an app for screenshots, features and what's new.</p></div>
-        <p class="muted" id="count" role="status" aria-live="polite">35 apps</p>
+        <div><p class="eyebrow">The whole family</p><h2 id="apps-title">All 35 apps</h2><p>Gaming, security, files, PC tools and home. Click an app for screenshots, features and what's new.</p></div>
       </div>
       <div class="toolbar">
         <div class="tabs" role="tablist" aria-label="Categories">
@@ -69,9 +153,11 @@
         <div class="search">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M7 1a6 6 0 0 1 4.75 9.67l3 3a1 1 0 0 1-1.42 1.42l-3-3A6 6 0 1 1 7 1zm0 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
           <label class="sr" for="q">Search the apps</label>
-          <input id="q" type="search" placeholder="Search apps - try &quot;battery&quot; or &quot;VPN&quot;" autocomplete="off">
+          <input id="q" type="search" placeholder="Search - try &quot;battery&quot; or &quot;VPN&quot;" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
         </div>
       </div>
+      <p class="count muted" id="count" role="status" aria-live="polite">35 apps</p>
       <div class="grid" id="grid" role="tabpanel" aria-labelledby="apps-title">
       <article class="card" data-id="hub" data-cat="gaming" data-search="hallow hub hub all your games in one place. gaming finds steam, battle.net and epic games by itself, with real artwork from steam's own cache play from one place and see playtime: today, this week, total collections, filters, notes, ratings and a status per game a controller-friendly big-screen mode and a quick launcher hallow apps page: every family app's status, updates and one tray icon">
         <a class="thumb" href="https://github.com/Dom428/hallow-hub" data-app="hub" tabindex="-1" aria-hidden="true"><img src="img/shots/hub-0.webp" data-light="img/shots/hub-0-light.webp" alt="" width="1180" height="780" loading="lazy" decoding="async"></a>
@@ -535,51 +621,74 @@
 
   <section id="phone" aria-labelledby="phone-title">
     <div class="wrap">
-      <div class="section-head"><div><h2 id="phone-title">On your phone</h2><p>Your passwords, 2FA codes and a remote for your PC - no Hallow account, no cloud.</p></div></div>
       <div class="phone">
-        <div class="panel">
-          <div class="head"><img src="img/icons/keys.png" alt="" width="44" height="44"><div><h3>Hallow Keys for Android</h3><span class="muted">v1.3 &middot; Android</span></div></div>
-          <p style="margin:0">Your Hallow Keys vault on your phone.</p>
-          <ul class="ticks"><li>Opens the same vault as Hallow Keys on your PC, with its own encrypted copy</li><li>Fills logins and 2FA codes in other apps and in Chrome</li><li>Add and edit items; changes reach your PC through your sync folder</li><li>No Hallow account, no server, no internet permission</li><li>Works with your PC switched off</li></ul>
-          <p class="muted" style="font-size:13.5px;margin:0 0 14px">1.3: edit from your phone, save logins from other apps, one-tap updates through your sync folder.</p>
-          <span class="pill soon">Coming soon to download</span>
+        <div class="phone-copy">
+          <p class="eyebrow">On your phone</p>
+          <h2 id="phone-title">Hallow Keys for Android</h2>
+          <p class="lead">Your Hallow Keys vault on your phone. Passwords and 2FA codes in your pocket - no Hallow account, no cloud.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Opens the same vault as Hallow Keys on your PC, with its own encrypted copy</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Fills logins and 2FA codes in other apps and in Chrome</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Add and edit items; changes reach your PC through your sync folder</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>No Hallow account, no server, no internet permission</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></svg>Works with your PC switched off</li></ul>
+          <p class="phone-meta"><span class="pill soon">Coming soon to download</span><span class="muted">v1.3 &middot; Android</span></p>
           <div class="also">
-            <a href="https://github.com/Dom428/hallow-remote" data-app="remote"><img src="img/icons/remote.png" alt="" width="32" height="32"><span><b>Hallow Remote</b> - its phone page<small>Mixer, games, clips, stats and more from your phone's browser.</small></span></a>
-            <a href="https://github.com/Dom428/hallow-authenticator" data-app="authenticator"><img src="img/icons/authenticator.png" alt="" width="32" height="32"><span><b>Hallow Authenticator</b><small>Your 2FA codes on your phone, delivered by Hallow Remote.</small></span></a>
+            <a href="https://github.com/Dom428/hallow-remote" data-app="remote"><img src="img/icons/remote.png" alt="" width="36" height="36" loading="lazy"><span><b>Hallow Remote</b><small>Mixer, games, clips and stats from your phone's browser.</small></span><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a href="https://github.com/Dom428/hallow-authenticator" data-app="authenticator"><img src="img/icons/authenticator.png" alt="" width="36" height="36" loading="lazy"><span><b>Hallow Authenticator</b><small>Your 2FA codes on your phone, delivered by Hallow Remote.</small></span><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           </div>
         </div>
-        <div class="phones"><img src="img/shots/keysandroid-0.webp" alt="Hallow Keys for Android vault list with made-up items" width="450" height="1000" loading="lazy" decoding="async"><img src="img/shots/keysandroid-1.webp" alt="Hallow Keys for Android login details with a 2FA code" width="450" height="1000" loading="lazy" decoding="async"><img src="img/shots/keysandroid-2.webp" alt="Hallow Keys for Android editing a login" width="450" height="1000" loading="lazy" decoding="async"><img src="img/shots/keysandroid-3.webp" alt="Hallow Keys for Android offering to save a login" width="450" height="1000" loading="lazy" decoding="async"></div>
+        <div class="devices"><figure class="device d0"><img src="img/shots/keysandroid-1.webp" alt="Hallow Keys for Android login details with a 2FA code" width="450" height="1000" loading="lazy" decoding="async"></figure><figure class="device d1"><img src="img/shots/keysandroid-0.webp" alt="Hallow Keys for Android vault list" width="450" height="1000" loading="lazy" decoding="async"></figure><figure class="device d2"><img src="img/shots/keysandroid-3.webp" alt="Hallow Keys for Android offering to save a login" width="450" height="1000" loading="lazy" decoding="async"></figure></div>
       </div>
     </div>
   </section>
 
   <section id="install" aria-labelledby="install-title">
     <div class="wrap">
-      <div class="section-head"><div><h2 id="install-title">Install</h2><p>One installer for the whole family - or download any app on its own.</p></div></div>
-      <ol class="steps">
-        <li><h3>Get Hallow Setup</h3><p>Download it, unzip it and run it. It lists every Hallow app with what it does.</p></li>
-        <li><h3>Tick what you want</h3><p>Each download is checked against GitHub's checksum before its installer runs - as you, never as admin.</p></li>
-        <li><h3>Stay up to date</h3><p>Setup (or Hallow Updates) shows new versions and updates the apps you pick. Each app asks before it updates itself.</p></li>
-      </ol>
-      <div class="principles">
-        <div><b>Private</b><span>No account, no analytics. Settings and data stay on your PC.</span></div>
-        <div><b>Game-aware</b><span>Alerts, updates and scans wait while you play.</span></div>
-        <div><b>Calm</b><span>One look for every app, light and dark, one tray icon with Hallow Hub.</span></div>
-        <div><b>Open source</b><span>Every app's code is on GitHub. Nothing is ever deleted for good without asking.</span></div>
+      <div class="install">
+        <div class="section-head center">
+          <p class="eyebrow">Install</p>
+          <h2 id="install-title">Up and running in three steps</h2>
+          <p>One installer for the whole family - or download any app on its own.</p>
+        </div>
+        <ol class="steps">
+        <li><span class="num" aria-hidden="true">1</span><h3>Get Hallow Setup</h3><p>Download it, unzip it and run it. It lists every Hallow app with what it does.</p></li>
+        <li><span class="num" aria-hidden="true">2</span><h3>Tick what you want</h3><p>Each download is checked against GitHub's checksum before its installer runs - as you, never as admin.</p></li>
+        <li><span class="num" aria-hidden="true">3</span><h3>Stay up to date</h3><p>Setup (or Hallow Updates) shows new versions and updates the apps you pick. Each app asks before it updates itself.</p></li>
+        </ol>
+        <div class="install-cta">
+          <a class="btn btn-accent btn-lg" href="https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>Get Hallow Setup</a>
+          <a class="btn btn-quiet btn-lg" href="https://github.com/Dom428/hallow-setup/releases">All releases</a>
+        </div>
+        <p class="fine">Free &middot; Windows 10 / 11 &middot; no account needed</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <span>Hallow &middot; versions as of 2026-11-29, refreshed from GitHub when you open an app.</span>
-    <span><a href="https://github.com/Dom428/hallow">This site on GitHub</a></span>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="Hallow home"><img src="img/icons/setup.png" alt="" width="28" height="28" loading="lazy"><span><b>HALLOW</b> APPS</span></a>
+        <p>Calm, private apps for your gaming PC. Free and open source.</p>
+        <button class="theme-toggle theme-text" type="button" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M8 .9v1.6M8 13.5v1.6M.9 8h1.6M13.5 8h1.6M2.98 2.98l1.13 1.13M11.89 11.89l1.13 1.13M2.98 13.02l1.13-1.13M11.89 4.11l1.13-1.13"/></g></svg><svg class="moon" viewBox="0 0 16 16" aria-hidden="true" style="display:none"><path fill="currentColor" d="M6.2 1.2a6.8 6.8 0 1 0 8.6 8.6A5.6 5.6 0 0 1 6.2 1.2z"/></svg><span class="tt">Light mode</span></button>
+      </div>
+      <nav aria-labelledby="f-apps"><h2 id="f-apps">Apps</h2><ul><li><a href="#apps" data-cat-link="all">All 35 apps</a></li><li><a href="#apps" data-cat-link="gaming">Gaming</a></li><li><a href="#apps" data-cat-link="security">Security &amp; privacy</a></li><li><a href="#apps" data-cat-link="files">Files &amp; media</a></li><li><a href="#apps" data-cat-link="tools">PC tools</a></li><li><a href="#apps" data-cat-link="home">Home &amp; phone</a></li></ul></nav>
+      <nav aria-labelledby="f-start"><h2 id="f-start">Get started</h2><ul>
+        <li><a href="https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip">Download Hallow Setup</a></li>
+        <li><a href="https://github.com/Dom428/hallow-setup/releases">All releases</a></li>
+        <li><a href="#phone">Keys for Android</a> <span class="tag soon">Soon</span></li>
+        <li><a href="#install">How to install</a></li></ul></nav>
+      <nav aria-labelledby="f-project"><h2 id="f-project">Project</h2><ul>
+        <li><a href="https://github.com/Dom428">GitHub</a></li>
+        <li><a href="https://github.com/Dom428/hallow">This site on GitHub</a></li>
+        <li><a href="https://github.com/Dom428/hallow/issues">Report an issue</a></li></ul></nav>
+    </div>
+    <div class="foot-bar">
+      <p>&copy; 2026 Hallow Services &middot; <a href="https://hallowservices.com">hallowservices.com</a></p>
+      <a class="totop" href="#top">Back to top<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 13V3M4 7l4-4 4 4"/></svg></a>
+    </div>
   </div>
 </footer>
 
 <dialog class="app" id="details"><div class="scroll"></div></dialog>
-<noscript><style>.search,.tabs{display:none}</style></noscript>
-<script src="js/site.js?v=2" defer></script>
+<noscript><style>.search,.tabs,.picks,.theme-toggle{display:none}</style></noscript>
+<script src="js/site.js?v=3" defer></script>
 </body>
 </html>

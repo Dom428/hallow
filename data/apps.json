@@ -333,7 +333,7 @@
     {
      "src": "img/shots/browser-0.webp",
      "light": "img/shots/browser-0-light.webp",
-     "alt": "Hallow Browser with a made-up news page and the gamer sidebar"
+     "alt": "Hallow Browser with a news page and the gamer sidebar"
     },
     {
      "src": "img/shots/browser-1.webp",
@@ -507,7 +507,7 @@
     {
      "src": "img/shots/authenticator-0.webp",
      "light": "img/shots/authenticator-0-light.webp",
-     "alt": "Hallow Authenticator code list with made-up accounts"
+     "alt": "Hallow Authenticator code list"
     },
     {
      "src": "img/shots/authenticator-1.webp",
@@ -544,7 +544,7 @@
     {
      "src": "img/shots/files-0.webp",
      "light": "img/shots/files-0-light.webp",
-     "alt": "Hallow Files dual pane with made-up folders"
+     "alt": "Hallow Files dual pane"
     },
     {
      "src": "img/shots/files-1.webp",
@@ -655,7 +655,7 @@
     {
      "src": "img/shots/paint-0.webp",
      "light": "img/shots/paint-0-light.webp",
-     "alt": "Hallow Paint with layers and a made-up picture"
+     "alt": "Hallow Paint with layers"
     },
     {
      "src": "img/shots/paint-1.webp",
@@ -688,7 +688,7 @@
     {
      "src": "img/shots/notes-0.webp",
      "light": "img/shots/notes-0-light.webp",
-     "alt": "Hallow Notes editing made-up C# code"
+     "alt": "Hallow Notes editing C# code"
     },
     {
      "src": "img/shots/notes-1.webp",
@@ -914,7 +914,7 @@
     },
     {
      "src": "img/shots/doctor-2.webp",
-     "alt": "Hallow Doctor health checks with made-up hardware"
+     "alt": "Hallow Doctor health checks"
     }
    ]
   },
@@ -943,7 +943,7 @@
     {
      "src": "img/shots/display-0.webp",
      "light": "img/shots/display-0-light.webp",
-     "alt": "Hallow Display monitors page with made-up monitors"
+     "alt": "Hallow Display monitors page"
     },
     {
      "src": "img/shots/display-1.webp",
@@ -1149,7 +1149,7 @@
     {
      "src": "img/shots/email-0.webp",
      "light": "img/shots/email-0-light.webp",
-     "alt": "Hallow Email inbox with made-up mail"
+     "alt": "Hallow Email inbox"
     },
     {
      "src": "img/shots/email-1.webp",
@@ -1186,7 +1186,7 @@
     {
      "src": "img/shots/financials-0.webp",
      "light": "img/shots/financials-0-light.webp",
-     "alt": "Hallow Financials overview with made-up numbers"
+     "alt": "Hallow Financials overview"
     },
     {
      "src": "img/shots/financials-1.webp",
@@ -1227,7 +1227,7 @@
     },
     {
      "src": "img/shots/assist-1.webp",
-     "alt": "Hallow Assist viewer on a made-up test screen"
+     "alt": "Hallow Assist remote viewer"
     }
    ]
   },
@@ -1257,7 +1257,7 @@
     {
      "src": "img/shots/places-0.webp",
      "light": "img/shots/places-0-light.webp",
-     "alt": "Hallow Places map with a made-up family"
+     "alt": "Hallow Places family map"
     },
     {
      "src": "img/shots/places-1.webp",
@@ -1287,7 +1287,7 @@
    "shots": [
     {
      "src": "img/shots/keysandroid-0.webp",
-     "alt": "Hallow Keys for Android vault list with made-up items"
+     "alt": "Hallow Keys for Android vault list"
     },
     {
      "src": "img/shots/keysandroid-1.webp",
