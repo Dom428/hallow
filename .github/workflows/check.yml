@@ -1,5 +1,5 @@
 # Checks the website on every push and pull request: every local image, link, script and stylesheet it points to
-# exists. Nothing is published from here.
+# exists (in index.html and in data/apps.json, light screenshots included). Nothing is published from here.
 name: Check
 
 on:
@@ -18,12 +18,19 @@ jobs:
       - name: Local files the page points to exist
         run: |
           python3 - <<'PY'
-          import re, os, sys
+          import re, os, sys, json
           html = open('index.html', encoding='utf-8').read()
-          refs = re.findall(r'(?:src|href)="([^"#?]+)', html)
-          local = [r for r in refs if not re.match(r'^(https?:|mailto:|data:|//)', r)]
-          missing = [r for r in local if not os.path.exists(r.lstrip('/'))]
-          for m in missing: print(f'::error file=index.html::missing {m}')
-          print(f'{len(local)} local references, {len(missing)} missing')
+          refs = re.findall(r'(?:src|href|data-light|content)="([^"#?]+)', html)
+          data = json.load(open('data/apps.json', encoding='utf-8'))
+          for a in data['apps']:
+              refs.append(a['icon'])
+              for s in a['shots']:
+                  refs += [s['src']] + ([s['light']] if s.get('light') else [])
+          for s in data['phone']['keysAndroid']['shots']:
+              refs.append(s['src'])
+          local = [r for r in refs if re.match(r'^(img|css|js|data)/', r)]
+          missing = sorted(set(r for r in local if not os.path.exists(r)))
+          for m in missing: print(f'::error::missing {m}')
+          print(f'{len(set(local))} local references, {len(missing)} missing')
           sys.exit(1 if missing else 0)
           PY

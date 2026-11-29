@@ -1,0 +1,1307 @@
+{
+ "generated": "2026-11-29",
+ "owner": "Dom428",
+ "setup": {
+  "repo": "hallow-setup",
+  "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip"
+ },
+ "categories": [
+  {
+   "id": "gaming",
+   "name": "Gaming"
+  },
+  {
+   "id": "security",
+   "name": "Security & privacy"
+  },
+  {
+   "id": "files",
+   "name": "Files & media"
+  },
+  {
+   "id": "tools",
+   "name": "PC tools"
+  },
+  {
+   "id": "home",
+   "name": "Home & phone"
+  }
+ ],
+ "apps": [
+  {
+   "id": "hub",
+   "name": "Hallow Hub",
+   "short": "Hub",
+   "repo": "hallow-hub",
+   "category": "gaming",
+   "version": "2.29.2",
+   "released": "2026-11-29",
+   "tagline": "All your games in one place.",
+   "features": [
+    "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
+    "Play from one place and see playtime: today, this week, total",
+    "Collections, filters, notes, ratings and a status per game",
+    "A controller-friendly big-screen mode and a quick launcher",
+    "Hallow Apps page: every family app's status, updates and one tray icon"
+   ],
+   "whatsNew": "2.29: a quick launcher for your recent games; 2.29.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
+   "asset": "Hallow.Hub.zip",
+   "source": "https://github.com/Dom428/hallow-hub",
+   "icon": "img/icons/hub.png",
+   "shots": [
+    {
+     "src": "img/shots/hub-0.webp",
+     "light": "img/shots/hub-0-light.webp",
+     "alt": "Hallow Hub library with a game page, play time and continue-playing covers"
+    },
+    {
+     "src": "img/shots/hub-1.webp",
+     "alt": "Hallow Hub big-screen mode with large game covers"
+    },
+    {
+     "src": "img/shots/hub-2.webp",
+     "alt": "Hallow Hub quick launcher with recently played games"
+    }
+   ]
+  },
+  {
+   "id": "mixer",
+   "name": "Hallow Mixer",
+   "short": "Mixer",
+   "repo": "hallow-mixer",
+   "category": "gaming",
+   "version": "3.30.2",
+   "released": "2026-11-29",
+   "tagline": "A per-app volume mixer with game / chat balance.",
+   "features": [
+    "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
+    "Apps sort themselves: games, Discord, Spotify and browsers land in the right channel",
+    "One game / chat balance slider, mic level and mute",
+    "Presets (Gaming, Movie, Chill and your own), hotkeys and push-to-talk",
+    "EQ, per-app rules and a tiny mini mixer"
+   ],
+   "whatsNew": "3.30: a cleaner, calmer look matching Hallow Hub; 3.30.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip",
+   "asset": "Hallow.Mixer.zip",
+   "source": "https://github.com/Dom428/hallow-mixer",
+   "icon": "img/icons/mixer.png",
+   "shots": [
+    {
+     "src": "img/shots/mixer-0.webp",
+     "light": "img/shots/mixer-0-light.webp",
+     "alt": "Hallow Mixer with channel faders for game, chat, music, media, system and mic"
+    },
+    {
+     "src": "img/shots/mixer-1.webp",
+     "alt": "Hallow Mixer app rules: channel and start volume per app"
+    },
+    {
+     "src": "img/shots/mixer-2.webp",
+     "alt": "Hallow Mixer mini mixer"
+    }
+   ]
+  },
+  {
+   "id": "overlay",
+   "name": "Hallow Overlay",
+   "short": "Overlay",
+   "repo": "hallow-overlay",
+   "category": "gaming",
+   "version": "1.25",
+   "released": "2026-11-28",
+   "tagline": "A see-through stats panel over your games.",
+   "features": [
+    "FPS and 1% lows, CPU, GPU load and temperature, RAM, ping and the game server",
+    "A MIC MUTED warning and what's playing",
+    "Layout editor: order, labels, colours and small graphs",
+    "\"Only when something's wrong\" mode and per-game settings",
+    "Match history with the servers you played on"
+   ],
+   "whatsNew": "1.25: a cleaner, calmer look matching Hallow Hub, with Panel, Stats and Hotkeys tabs.",
+   "download": "https://github.com/Dom428/hallow-overlay/releases/latest/download/Hallow.Overlay.zip",
+   "asset": "Hallow.Overlay.zip",
+   "source": "https://github.com/Dom428/hallow-overlay",
+   "icon": "img/icons/overlay.png",
+   "shots": [
+    {
+     "src": "img/shots/overlay-0.webp",
+     "light": "img/shots/overlay-0-light.webp",
+     "alt": "Hallow Overlay stats settings with a preview of the panel"
+    },
+    {
+     "src": "img/shots/overlay-1.webp",
+     "alt": "Hallow Overlay layout editor"
+    },
+    {
+     "src": "img/shots/overlay-2.webp",
+     "alt": "The Hallow Overlay panel as it shows in a game"
+    }
+   ]
+  },
+  {
+   "id": "clips",
+   "name": "Hallow Clips",
+   "short": "Clips",
+   "repo": "hallow-clips",
+   "category": "gaming",
+   "version": "1.17.2",
+   "released": "2026-11-29",
+   "tagline": "Instant replay for your games.",
+   "features": [
+    "Keeps the last moments in a rolling buffer; Ctrl+Alt+S saves them as MP4",
+    "Encoded on your graphics card (NVENC, AMF, Quick Sync)",
+    "Game sound and your mic on separate tracks",
+    "Trim, cut, slow down or blur a part without re-encoding",
+    "Copy for Discord at the size limit you pick"
+   ],
+   "whatsNew": "1.17: a cleaner, calmer look matching Hallow Hub; 1.17.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-clips/releases/latest/download/Hallow.Clips.zip",
+   "asset": "Hallow.Clips.zip",
+   "source": "https://github.com/Dom428/hallow-clips",
+   "icon": "img/icons/clips.png",
+   "shots": [
+    {
+     "src": "img/shots/clips-0.webp",
+     "light": "img/shots/clips-0-light.webp",
+     "alt": "Hallow Clips list of saved clips with storage per game"
+    },
+    {
+     "src": "img/shots/clips-1.webp",
+     "alt": "Hallow Clips clip editor with start and end sliders"
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "name": "Hallow Gear",
+   "short": "Gear",
+   "repo": "hallow-gear",
+   "category": "gaming",
+   "version": "1.4.1",
+   "released": "2026-11-29",
+   "tagline": "Battery and charging for your Logitech and Bluetooth gear.",
+   "features": [
+    "A card per device: battery, charging, wired or wireless, asleep",
+    "Logitech LIGHTSPEED mice and keyboards, ASTRO headsets, Bluetooth earbuds and controllers",
+    "A 24-hour battery sparkline",
+    "Low-battery alerts that wait while you play",
+    "Read-only by design: it never changes a device setting"
+   ],
+   "whatsNew": "1.4: a cleaner, calmer look matching Hallow Hub; 1.4.1 fixes the version the update check compares against.",
+   "download": "https://github.com/Dom428/hallow-gear/releases/latest/download/Hallow.Gear.zip",
+   "asset": "Hallow.Gear.zip",
+   "source": "https://github.com/Dom428/hallow-gear",
+   "icon": "img/icons/gear.png",
+   "shots": [
+    {
+     "src": "img/shots/gear-0.webp",
+     "light": "img/shots/gear-0-light.webp",
+     "alt": "Hallow Gear device cards with battery levels"
+    },
+    {
+     "src": "img/shots/gear-1.webp",
+     "alt": "Hallow Gear low-battery notifications"
+    }
+   ]
+  },
+  {
+   "id": "vault",
+   "name": "Hallow Vault",
+   "short": "Vault",
+   "repo": "hallow-vault",
+   "category": "gaming",
+   "version": "1.17.2",
+   "released": "2026-11-29",
+   "tagline": "Backs up your game saves - and the whole Hallow family.",
+   "features": [
+    "Finds saves by itself: Steam, Unity, Unreal and well-known save folders",
+    "Backs up when a game closes and once a day",
+    "Restore any version, with a preview of what changes",
+    "Checks backups and flags saves that look damaged",
+    "A Hallow family backup of every app's settings"
+   ],
+   "whatsNew": "1.17: a cleaner, calmer look with one main button (Back up everything); 1.17.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-vault/releases/latest/download/Hallow.Vault.zip",
+   "asset": "Hallow.Vault.zip",
+   "source": "https://github.com/Dom428/hallow-vault",
+   "icon": "img/icons/vault.png",
+   "shots": [
+    {
+     "src": "img/shots/vault-0.webp",
+     "light": "img/shots/vault-0-light.webp",
+     "alt": "Hallow Vault game list with backup status"
+    },
+    {
+     "src": "img/shots/vault-1.webp",
+     "alt": "Hallow Vault restore dialog with versions"
+    }
+   ]
+  },
+  {
+   "id": "switch",
+   "name": "Hallow Switch",
+   "short": "Switch",
+   "repo": "hallow-switch",
+   "category": "gaming",
+   "version": "1.2",
+   "released": "2026-11-29",
+   "tagline": "A better Alt+Tab with live thumbnails.",
+   "features": [
+    "Every open window with a live thumbnail, icon and title",
+    "Type to search (fuzzy), most recently used first",
+    "Group by monitor or by app; pin windows",
+    "Opens on Alt+` - taking over Alt+Tab is opt-in",
+    "No admin, no driver, no service"
+   ],
+   "whatsNew": "1.2: group windows by app (Ctrl+G), pin windows (Ctrl+P) and full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-switch/releases/latest/download/Hallow.Switch.zip",
+   "asset": "Hallow.Switch.zip",
+   "source": "https://github.com/Dom428/hallow-switch",
+   "icon": "img/icons/switch.png",
+   "shots": [
+    {
+     "src": "img/shots/switch-0.webp",
+     "light": "img/shots/switch-0-light.webp",
+     "alt": "Hallow Switch with live window thumbnails"
+    },
+    {
+     "src": "img/shots/switch-1.webp",
+     "alt": "Hallow Switch grouped by display"
+    },
+    {
+     "src": "img/shots/switch-2.webp",
+     "alt": "Hallow Switch settings"
+    }
+   ]
+  },
+  {
+   "id": "toolkit",
+   "name": "Hallow Toolkit",
+   "short": "Toolkit",
+   "repo": "hallow-toolkit",
+   "category": "gaming",
+   "version": "5.20.1",
+   "released": "2026-11-29",
+   "tagline": "One-click tune-up, monitoring and gamer tools.",
+   "features": [
+    "Quick Clean-up, health report, crash detective, RAM and SSD checks",
+    "Live monitor, game boost and game sessions",
+    "Game-ready check before you play",
+    "Driver and drive health checks (read-only)",
+    "Installs, opens and updates the Hallow family"
+   ],
+   "whatsNew": "5.20: a calmer look; 5.20.1 uses Hallow's own names on everyday screens.",
+   "download": "https://github.com/Dom428/hallow-toolkit/releases/latest/download/Hallow.Toolkit.zip",
+   "asset": "Hallow.Toolkit.zip",
+   "source": "https://github.com/Dom428/hallow-toolkit",
+   "icon": "img/icons/toolkit.png",
+   "shots": [
+    {
+     "src": "img/shots/toolkit-0.webp",
+     "light": "img/shots/toolkit-0-light.webp",
+     "alt": "Hallow Toolkit tune-up page"
+    },
+    {
+     "src": "img/shots/toolkit-1.webp",
+     "alt": "Hallow Toolkit gaming page with game session buttons"
+    }
+   ]
+  },
+  {
+   "id": "browser",
+   "name": "Hallow Browser",
+   "short": "Browser",
+   "repo": "hallow-browser",
+   "category": "gaming",
+   "version": "1.23",
+   "released": "2026-11-29",
+   "tagline": "A fast Chromium browser for gamers, with Shield built in.",
+   "features": [
+    "Hallow Shield ad and tracker blocking built in",
+    "A gamer sidebar: Discord, Twitch, YouTube, Spotify and WhatsApp stay signed in",
+    "Hallow Keys fills logins, 2FA codes, cards and contact info",
+    "Gaming-light mode puts background tabs to sleep while you play",
+    "Vertical tabs, tab groups, workspaces, split view and a command palette"
+   ],
+   "whatsNew": "1.23: 2FA codes, cards and contact info from Hallow Keys.",
+   "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
+   "asset": "Hallow.Browser.zip",
+   "source": "https://github.com/Dom428/hallow-browser",
+   "icon": "img/icons/browser.png",
+   "shots": [
+    {
+     "src": "img/shots/browser-0.webp",
+     "light": "img/shots/browser-0-light.webp",
+     "alt": "Hallow Browser with a made-up news page and the gamer sidebar"
+    },
+    {
+     "src": "img/shots/browser-1.webp",
+     "alt": "Hallow Browser tab groups"
+    },
+    {
+     "src": "img/shots/browser-2.webp",
+     "alt": "Hallow Browser main menu"
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "name": "Hallow Keys",
+   "short": "Keys",
+   "repo": "hallow-keys",
+   "category": "security",
+   "version": "2.20",
+   "released": "2026-11-29",
+   "tagline": "A personal password manager for Windows.",
+   "features": [
+    "An encrypted vault on your PC: logins, passkeys, notes, cards, documents",
+    "Browser autofill for Chrome, Edge, Brave and Firefox, plus desktop apps",
+    "Built-in 2FA codes and a password generator",
+    "Password health: weak, reused, old and leaked",
+    "Sync through your own folder - and your phone with Hallow Keys for Android"
+   ],
+   "whatsNew": "2.20: edit from your phone - Hallow Keys for Android 1.3 changes reach your vault through your sync folder.",
+   "download": "https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip",
+   "asset": "Hallow.Keys.zip",
+   "source": "https://github.com/Dom428/hallow-keys",
+   "icon": "img/icons/keys.png",
+   "shots": [
+    {
+     "src": "img/shots/keys-0.webp",
+     "light": "img/shots/keys-0-light.webp",
+     "alt": "Hallow Keys vault with a login open"
+    },
+    {
+     "src": "img/shots/keys-1.webp",
+     "alt": "Hallow Keys password generator"
+    },
+    {
+     "src": "img/shots/keys-2.webp",
+     "alt": "Hallow Keys password health"
+    }
+   ]
+  },
+  {
+   "id": "guard",
+   "name": "Hallow Guard",
+   "short": "Guard",
+   "repo": "hallow-guard",
+   "category": "security",
+   "version": "1.11.2",
+   "released": "2026-11-29",
+   "tagline": "A friendly safety center on top of Microsoft Defender.",
+   "features": [
+    "One family safety score in plain words",
+    "Quick, full and folder scans through Defender's own engine",
+    "Ransomware protection, network and browser-extension checks",
+    "Hardening checks that explain each setting",
+    "Leftover hunt and weekly reports - never weakens Defender"
+   ],
+   "whatsNew": "1.11: the Hallow look; 1.11.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-guard/releases/latest/download/Hallow.Guard.zip",
+   "asset": "Hallow.Guard.zip",
+   "source": "https://github.com/Dom428/hallow-guard",
+   "icon": "img/icons/guard.png",
+   "shots": [
+    {
+     "src": "img/shots/guard-0.webp",
+     "light": "img/shots/guard-0-light.webp",
+     "alt": "Hallow Guard overview with the safety score"
+    },
+    {
+     "src": "img/shots/guard-1.webp",
+     "alt": "Hallow Guard hardening checks"
+    },
+    {
+     "src": "img/shots/guard-2.webp",
+     "alt": "Hallow Guard scan page"
+    }
+   ]
+  },
+  {
+   "id": "shield",
+   "name": "Hallow Shield",
+   "short": "Shield",
+   "repo": "hallow-shield",
+   "category": "security",
+   "version": "1.8",
+   "released": "2026-11-22",
+   "tagline": "An ad and tracker blocker for your browsers.",
+   "features": [
+    "Blocks ads and trackers in Chrome, Edge, Brave, Opera and Firefox",
+    "Hides empty ad boxes and fixes pages that fight blockers",
+    "Pause on any site with one click",
+    "EasyList and EasyPrivacy filter lists",
+    "Built into Hallow Browser"
+   ],
+   "whatsNew": "1.8: lighter page fixes - each frame loads only its own site's fixes - and more scriptlets.",
+   "note": "A browser extension: unzip it and load it in your browser (Hallow Setup shows the steps).",
+   "download": "https://github.com/Dom428/hallow-shield/releases/latest",
+   "asset": null,
+   "source": "https://github.com/Dom428/hallow-shield",
+   "icon": "img/icons/shield.png",
+   "shots": [
+    {
+     "src": "img/shots/shield-0.webp",
+     "alt": "Hallow Shield pop-up showing blocked ads and trackers"
+    }
+   ]
+  },
+  {
+   "id": "vpn",
+   "name": "Hallow VPN",
+   "short": "VPN",
+   "repo": "hallow-vpn",
+   "category": "security",
+   "version": "1.4.2",
+   "released": "2026-11-29",
+   "tagline": "A game-aware VPN client for your NordVPN subscription.",
+   "features": [
+    "Uses Windows' own IKEv2 client, or NordLynx through WireGuard",
+    "Pauses for your game and reconnects after",
+    "Kill switch, split tunnel and a leak test",
+    "Threat protection through a filtering DNS - no driver",
+    "No NordVPN app needed"
+   ],
+   "whatsNew": "1.4: a cleaner, calmer look; 1.4.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-vpn/releases/latest/download/Hallow.VPN.zip",
+   "asset": "Hallow.VPN.zip",
+   "source": "https://github.com/Dom428/hallow-vpn",
+   "icon": "img/icons/vpn.png",
+   "shots": [
+    {
+     "src": "img/shots/vpn-0.webp",
+     "light": "img/shots/vpn-0-light.webp",
+     "alt": "Hallow VPN connected, with a leak test"
+    },
+    {
+     "src": "img/shots/vpn-1.webp",
+     "alt": "Hallow VPN threat protection choices"
+    }
+   ]
+  },
+  {
+   "id": "authenticator",
+   "name": "Hallow Authenticator",
+   "short": "Authenticator",
+   "repo": "hallow-authenticator",
+   "category": "security",
+   "version": "1.1",
+   "released": "2026-11-23",
+   "tagline": "Your 2FA codes on your phone.",
+   "features": [
+    "A replacement for Microsoft Authenticator, delivered by Hallow Remote",
+    "Works on its own once installed - PC off, no internet",
+    "Encrypted on the phone with your own passcode; fingerprint or face unlock",
+    "Encrypted backups, to a file or automatically to your PC",
+    "Steam Guard codes too"
+   ],
+   "whatsNew": "1.1: don't lose access - storage protection, backup reminders and automatic backup to your PC.",
+   "note": "An installable web app for your phone: Hallow Remote (1.19+) delivers it.",
+   "download": "https://github.com/Dom428/hallow-authenticator/releases/latest/download/Hallow.Authenticator.zip",
+   "asset": "Hallow.Authenticator.zip",
+   "source": "https://github.com/Dom428/hallow-authenticator",
+   "icon": "img/icons/authenticator.png",
+   "shots": [
+    {
+     "src": "img/shots/authenticator-0.webp",
+     "light": "img/shots/authenticator-0-light.webp",
+     "alt": "Hallow Authenticator code list with made-up accounts"
+    },
+    {
+     "src": "img/shots/authenticator-1.webp",
+     "alt": "Hallow Authenticator first-run passcode screen"
+    },
+    {
+     "src": "img/shots/authenticator-2.webp",
+     "alt": "Hallow Authenticator settings"
+    }
+   ]
+  },
+  {
+   "id": "files",
+   "name": "Hallow Files",
+   "short": "Files",
+   "repo": "hallow-files",
+   "category": "files",
+   "version": "1.7.2",
+   "released": "2026-11-29",
+   "tagline": "A faster file manager for Windows 11.",
+   "features": [
+    "Tabs, a dual pane and sessions that come back",
+    "The real Windows right-click menu, thumbnails and a preview pane",
+    "Folder sizes, bulk rename and fast search",
+    "Every copy and delete goes through Windows' own copy engine",
+    "No admin, no driver, no service"
+   ],
+   "whatsNew": "1.7: Extract to, tag names, folder mirror and network locations; 1.7.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-files/releases/latest/download/Hallow.Files.zip",
+   "asset": "Hallow.Files.zip",
+   "source": "https://github.com/Dom428/hallow-files",
+   "icon": "img/icons/files.png",
+   "shots": [
+    {
+     "src": "img/shots/files-0.webp",
+     "light": "img/shots/files-0-light.webp",
+     "alt": "Hallow Files dual pane with made-up folders"
+    },
+    {
+     "src": "img/shots/files-1.webp",
+     "alt": "Hallow Files video preview"
+    },
+    {
+     "src": "img/shots/files-2.webp",
+     "alt": "Hallow Files home with pinned and recent folders"
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "name": "Hallow Find",
+   "short": "Find",
+   "repo": "hallow-find",
+   "category": "files",
+   "version": "1.4",
+   "released": "2026-11-29",
+   "tagline": "Instant search for every file on your PC.",
+   "features": [
+    "Every file and folder as you type, on Alt+Space",
+    "Search inside documents: text, Office files and PDFs",
+    "Apps, quick sums, unit conversions and Windows settings",
+    "The index never leaves your PC",
+    "No admin, no driver, no service"
+   ],
+   "whatsNew": "1.4: search inside Word, Excel, PowerPoint and PDF files, and saved searches.",
+   "download": "https://github.com/Dom428/hallow-find/releases/latest/download/Hallow.Find.zip",
+   "asset": "Hallow.Find.zip",
+   "source": "https://github.com/Dom428/hallow-find",
+   "icon": "img/icons/find.png",
+   "shots": [
+    {
+     "src": "img/shots/find-0.webp",
+     "light": "img/shots/find-0-light.webp",
+     "alt": "Hallow Find search bar with results"
+    },
+    {
+     "src": "img/shots/find-1.webp",
+     "alt": "Hallow Find index settings"
+    },
+    {
+     "src": "img/shots/find-2.webp",
+     "alt": "Hallow Find calculator result"
+    }
+   ]
+  },
+  {
+   "id": "capture",
+   "name": "Hallow Capture",
+   "short": "Capture",
+   "repo": "hallow-capture",
+   "category": "files",
+   "version": "1.4.2",
+   "released": "2026-11-29",
+   "tagline": "Better screenshots and a private clipboard history.",
+   "features": [
+    "Region, window, screen, scrolling and delayed captures",
+    "An editor: arrows, boxes, highlight, text, steps, blur and redact",
+    "Short MP4 recordings and text grabbing (OCR)",
+    "A library by month with search",
+    "A clipboard history that stays private on this PC"
+   ],
+   "whatsNew": "1.4: highlight box and text label in the editor; 1.4.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-capture/releases/latest/download/Hallow.Capture.zip",
+   "asset": "Hallow.Capture.zip",
+   "source": "https://github.com/Dom428/hallow-capture",
+   "icon": "img/icons/capture.png",
+   "shots": [
+    {
+     "src": "img/shots/capture-0.webp",
+     "light": "img/shots/capture-0-light.webp",
+     "alt": "Hallow Capture capture types"
+    },
+    {
+     "src": "img/shots/capture-1.webp",
+     "alt": "Hallow Capture editor with an arrow and steps"
+    },
+    {
+     "src": "img/shots/capture-2.webp",
+     "alt": "Hallow Capture library"
+    }
+   ]
+  },
+  {
+   "id": "paint",
+   "name": "Hallow Paint",
+   "short": "Paint",
+   "repo": "hallow-paint",
+   "category": "files",
+   "version": "1.3.2",
+   "released": "2026-11-29",
+   "tagline": "A better MS Paint, with layers.",
+   "features": [
+    "Layers with blend modes and opacity",
+    "Real brushes, selections and transforms",
+    "Adjustments with a live preview: levels, curves, hue, blur",
+    "Big pictures (8K) that stay smooth",
+    "One small exe, light and dark"
+   ],
+   "whatsNew": "1.3: selections and transforms plus most of the painting list; 1.3.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-paint/releases/latest/download/Hallow.Paint.zip",
+   "asset": "Hallow.Paint.zip",
+   "source": "https://github.com/Dom428/hallow-paint",
+   "icon": "img/icons/paint.png",
+   "shots": [
+    {
+     "src": "img/shots/paint-0.webp",
+     "light": "img/shots/paint-0-light.webp",
+     "alt": "Hallow Paint with layers and a made-up picture"
+    },
+    {
+     "src": "img/shots/paint-1.webp",
+     "alt": "Hallow Paint curves adjustment"
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "name": "Hallow Notes",
+   "short": "Notes",
+   "repo": "hallow-notes",
+   "category": "files",
+   "version": "1.2.1",
+   "released": "2026-11-29",
+   "tagline": "A fast text and code editor.",
+   "features": [
+    "Tabs that come back next time, unsaved ones included",
+    "Highlighting for 27 languages and your own",
+    "Several carets, column selection and macros",
+    "Find in files, compare and merge",
+    "Opens a 200 MB log in about half a second"
+   ],
+   "whatsNew": "1.2: compare and merge with Copy to left / right; 1.2.1 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-notes/releases/latest/download/Hallow.Notes.zip",
+   "asset": "Hallow.Notes.zip",
+   "source": "https://github.com/Dom428/hallow-notes",
+   "icon": "img/icons/notes.png",
+   "shots": [
+    {
+     "src": "img/shots/notes-0.webp",
+     "light": "img/shots/notes-0-light.webp",
+     "alt": "Hallow Notes editing made-up C# code"
+    },
+    {
+     "src": "img/shots/notes-1.webp",
+     "alt": "Hallow Notes compare view"
+    },
+    {
+     "src": "img/shots/notes-2.webp",
+     "alt": "Hallow Notes find in files"
+    }
+   ]
+  },
+  {
+   "id": "fonts",
+   "name": "Hallow Fonts",
+   "short": "Fonts",
+   "repo": "hallow-fonts",
+   "category": "files",
+   "version": "1.2",
+   "released": "2026-11-29",
+   "tagline": "A better font manager.",
+   "features": [
+    "Every installed font as families, in a grid of live previews",
+    "A page per family with every style and detail",
+    "Compare 2-4 families side by side",
+    "Install fonts just for you - no admin",
+    "Find and clean duplicates"
+   ],
+   "whatsNew": "1.2: sliders for variable font axes, with the font's named styles.",
+   "download": "https://github.com/Dom428/hallow-fonts/releases/latest/download/Hallow.Fonts.zip",
+   "asset": "Hallow.Fonts.zip",
+   "source": "https://github.com/Dom428/hallow-fonts",
+   "icon": "img/icons/fonts.png",
+   "shots": [
+    {
+     "src": "img/shots/fonts-0.webp",
+     "light": "img/shots/fonts-0-light.webp",
+     "alt": "Hallow Fonts grid of font previews"
+    },
+    {
+     "src": "img/shots/fonts-1.webp",
+     "alt": "Hallow Fonts family page"
+    },
+    {
+     "src": "img/shots/fonts-2.webp",
+     "alt": "Hallow Fonts compare view"
+    }
+   ]
+  },
+  {
+   "id": "torrents",
+   "name": "Hallow Torrents",
+   "short": "Torrents",
+   "repo": "hallow-torrents",
+   "category": "files",
+   "version": "1.14.2",
+   "released": "2026-11-29",
+   "tagline": "A game-aware torrent client that only runs over your VPN.",
+   "features": [
+    "Every connection locked to your VPN; stops within a second if it drops",
+    "Pauses while you play",
+    "Search, RSS auto-download and fake-release flags",
+    "Create and edit torrents",
+    "Send finished media to Jellyfin, Plex or Emby"
+   ],
+   "whatsNew": "1.14: a calmer look; 1.14.2 shows full version numbers in update prompts.",
+   "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
+   "asset": "Hallow.Torrents.zip",
+   "source": "https://github.com/Dom428/hallow-torrents",
+   "icon": "img/icons/torrents.png",
+   "shots": [
+    {
+     "src": "img/shots/torrents-0.webp",
+     "light": "img/shots/torrents-0-light.webp",
+     "alt": "Hallow Torrents transfers locked to the VPN"
+    },
+    {
+     "src": "img/shots/torrents-1.webp",
+     "alt": "Hallow Torrents search with ranked results"
+    },
+    {
+     "src": "img/shots/torrents-2.webp",
+     "alt": "Hallow Torrents waiting for the VPN"
+    }
+   ]
+  },
+  {
+   "id": "tasks",
+   "name": "Hallow Tasks",
+   "short": "Tasks",
+   "repo": "hallow-tasks",
+   "category": "tools",
+   "version": "1.6.2",
+   "released": "2026-11-29",
+   "tagline": "A better Task Manager.",
+   "features": [
+    "What's using your PC, grouped by app",
+    "What's slowing your game, with one click to lower it",
+    "Game boost before or while you play",
+    "History of spikes and stutters",
+    "Never touches games or anti-cheat by itself"
+   ],
+   "whatsNew": "1.6: a cleaner, calmer look matching Hallow Hub; 1.6.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-tasks/releases/latest/download/Hallow.Tasks.zip",
+   "asset": "Hallow.Tasks.zip",
+   "source": "https://github.com/Dom428/hallow-tasks",
+   "icon": "img/icons/tasks.png",
+   "shots": [
+    {
+     "src": "img/shots/tasks-0.webp",
+     "light": "img/shots/tasks-0-light.webp",
+     "alt": "Hallow Tasks processes grouped by app"
+    },
+    {
+     "src": "img/shots/tasks-1.webp",
+     "alt": "Hallow Tasks: what's slowing my game"
+    },
+    {
+     "src": "img/shots/tasks-2.webp",
+     "alt": "Hallow Tasks game boost"
+    }
+   ]
+  },
+  {
+   "id": "uninstall",
+   "name": "Hallow Uninstall",
+   "short": "Uninstall",
+   "repo": "hallow-uninstall",
+   "category": "tools",
+   "version": "1.2.1",
+   "released": "2026-11-29",
+   "tagline": "Removes apps completely, leftovers included.",
+   "features": [
+    "Desktop and Store apps with size, install date and last used",
+    "Finds leftovers after an uninstaller runs",
+    "Finds what Windows forgot: orphan folders, drivers, services, tasks",
+    "Bulk uninstall",
+    "Everything goes to the Recycle Bin; registry keys are backed up first"
+   ],
+   "whatsNew": "1.2: bulk uninstall; 1.2.1 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-uninstall/releases/latest/download/Hallow.Uninstall.zip",
+   "asset": "Hallow.Uninstall.zip",
+   "source": "https://github.com/Dom428/hallow-uninstall",
+   "icon": "img/icons/uninstall.png",
+   "shots": [
+    {
+     "src": "img/shots/uninstall-0.webp",
+     "light": "img/shots/uninstall-0-light.webp",
+     "alt": "Hallow Uninstall list of installed apps"
+    },
+    {
+     "src": "img/shots/uninstall-1.webp",
+     "alt": "Hallow Uninstall orphans Windows forgot"
+    },
+    {
+     "src": "img/shots/uninstall-2.webp",
+     "alt": "Hallow Uninstall leftovers after an uninstall"
+    }
+   ]
+  },
+  {
+   "id": "updates",
+   "name": "Hallow Updates",
+   "short": "Updates",
+   "repo": "hallow-updates",
+   "category": "tools",
+   "version": "1.2.2",
+   "released": "2026-11-29",
+   "tagline": "Every app update in one place.",
+   "features": [
+    "Uses Windows' own winget",
+    "Update one, the selected ones or all - never during a game",
+    "Hallow apps' own updates too",
+    "Never accepts a licence for you",
+    "History of every update"
+   ],
+   "whatsNew": "1.2: real app icons and download sizes; 1.2.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-updates/releases/latest/download/Hallow.Updates.zip",
+   "asset": "Hallow.Updates.zip",
+   "source": "https://github.com/Dom428/hallow-updates",
+   "icon": "img/icons/updates.png",
+   "shots": [
+    {
+     "src": "img/shots/updates-0.webp",
+     "light": "img/shots/updates-0-light.webp",
+     "alt": "Hallow Updates list of available updates"
+    },
+    {
+     "src": "img/shots/updates-1.webp",
+     "alt": "Hallow Updates results"
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "name": "Hallow Doctor",
+   "short": "Doctor",
+   "repo": "hallow-doctor",
+   "category": "tools",
+   "version": "1.2.2",
+   "released": "2026-11-29",
+   "tagline": "A crash and PC-health checkup in plain words.",
+   "features": [
+    "A timeline of blue screens and unexpected shutdowns",
+    "Analyses crash dumps with Microsoft's debugger",
+    "Finds what the crashes have in common",
+    "RAM speed, BIOS, disks and hardware errors",
+    "A checklist of next steps"
+   ],
+   "whatsNew": "1.2: watch mode for new crashes; 1.2.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-doctor/releases/latest/download/Hallow.Doctor.zip",
+   "asset": "Hallow.Doctor.zip",
+   "source": "https://github.com/Dom428/hallow-doctor",
+   "icon": "img/icons/doctor.png",
+   "shots": [
+    {
+     "src": "img/shots/doctor-0.webp",
+     "light": "img/shots/doctor-0-light.webp",
+     "alt": "Hallow Doctor crash timeline"
+    },
+    {
+     "src": "img/shots/doctor-1.webp",
+     "alt": "Hallow Doctor patterns across crashes"
+    },
+    {
+     "src": "img/shots/doctor-2.webp",
+     "alt": "Hallow Doctor health checks with made-up hardware"
+    }
+   ]
+  },
+  {
+   "id": "display",
+   "name": "Hallow Display",
+   "short": "Display",
+   "repo": "hallow-display",
+   "category": "tools",
+   "version": "1.4",
+   "released": "2026-11-29",
+   "tagline": "Monitors done right.",
+   "features": [
+    "Brightness for every monitor from the tray",
+    "Per-game display profiles that always put your settings back",
+    "Window layouts that come back with your monitor setup",
+    "Night mode per monitor",
+    "Colour profiles per monitor"
+   ],
+   "whatsNew": "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds.",
+   "download": "https://github.com/Dom428/hallow-display/releases/latest/download/Hallow.Display.zip",
+   "asset": "Hallow.Display.zip",
+   "source": "https://github.com/Dom428/hallow-display",
+   "icon": "img/icons/display.png",
+   "shots": [
+    {
+     "src": "img/shots/display-0.webp",
+     "light": "img/shots/display-0-light.webp",
+     "alt": "Hallow Display monitors page with made-up monitors"
+    },
+    {
+     "src": "img/shots/display-1.webp",
+     "alt": "Hallow Display game profiles"
+    }
+   ]
+  },
+  {
+   "id": "net",
+   "name": "Hallow Net",
+   "short": "Net",
+   "repo": "hallow-net",
+   "category": "tools",
+   "version": "1.2",
+   "released": "2026-11-29",
+   "tagline": "What your connection is really doing.",
+   "features": [
+    "Live download and upload per adapter",
+    "Which apps are online, and how much they use",
+    "Ping, jitter and loss to your router, DNS and the game server",
+    "\"Is it my Wi-Fi, my internet or the game?\" in one click",
+    "Alerts that never pop up over a game"
+   ],
+   "whatsNew": "1.2: ping history per game and upload limits per app.",
+   "download": "https://github.com/Dom428/hallow-net/releases/latest/download/Hallow.Net.zip",
+   "asset": "Hallow.Net.zip",
+   "source": "https://github.com/Dom428/hallow-net",
+   "icon": "img/icons/net.png",
+   "shots": [
+    {
+     "src": "img/shots/net-0.webp",
+     "light": "img/shots/net-0-light.webp",
+     "alt": "Hallow Net overview with live graphs"
+    },
+    {
+     "src": "img/shots/net-1.webp",
+     "alt": "Hallow Net diagnosis: it's the game's server"
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "name": "Hallow Clock",
+   "short": "Clock",
+   "repo": "hallow-clock",
+   "category": "tools",
+   "version": "1.2.2",
+   "released": "2026-11-29",
+   "tagline": "Timers, alarms and reminders that work around your games.",
+   "features": [
+    "As many named timers as you like",
+    "Alarms that survive restarts and sleep",
+    "A stopwatch with laps",
+    "Reminders in plain words: \"in 30 min stretch\"",
+    "World clocks"
+   ],
+   "whatsNew": "1.2: edit timers, alarms and reminders in place and a sound per alarm; 1.2.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-clock/releases/latest/download/Hallow.Clock.zip",
+   "asset": "Hallow.Clock.zip",
+   "source": "https://github.com/Dom428/hallow-clock",
+   "icon": "img/icons/clock.png",
+   "shots": [
+    {
+     "src": "img/shots/clock-0.webp",
+     "light": "img/shots/clock-0-light.webp",
+     "alt": "Hallow Clock timers"
+    },
+    {
+     "src": "img/shots/clock-1.webp",
+     "alt": "Hallow Clock stopwatch with laps"
+    },
+    {
+     "src": "img/shots/clock-2.webp",
+     "alt": "Hallow Clock reminders"
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "name": "Hallow Setup",
+   "short": "Setup",
+   "repo": "hallow-setup",
+   "category": "tools",
+   "version": "1.24.1",
+   "released": "2026-11-29",
+   "tagline": "One window to install and update the Hallow family.",
+   "features": [
+    "A checklist of every Hallow app with what it does",
+    "Install or update the apps you tick",
+    "Each download checked against GitHub's checksum",
+    "Installs as you - never as admin",
+    "Open, start with Windows or uninstall per app"
+   ],
+   "whatsNew": "1.24: open, uninstall and start-with-Windows per app; 1.24.1 uses Hallow's own names on everyday screens.",
+   "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
+   "asset": "Hallow.Setup.zip",
+   "source": "https://github.com/Dom428/hallow-setup",
+   "icon": "img/icons/setup.png",
+   "shots": [
+    {
+     "src": "img/shots/setup-0.webp",
+     "light": "img/shots/setup-0-light.webp",
+     "alt": "Hallow Setup list of Hallow apps by group"
+    }
+   ]
+  },
+  {
+   "id": "remote",
+   "name": "Hallow Remote",
+   "short": "Remote",
+   "repo": "hallow-remote",
+   "category": "home",
+   "version": "1.22.2",
+   "released": "2026-11-29",
+   "tagline": "Your phone as a remote for the Hallow apps.",
+   "features": [
+    "Mixer sliders, mic mute and now playing",
+    "Start a game through Hub",
+    "Save a clip, back up saves, show the overlay",
+    "Send text to the PC clipboard and peek at the screen",
+    "Delivers Hallow Authenticator and Keys to your phone"
+   ],
+   "whatsNew": "1.22: a cleaner, calmer look matching Hallow Hub; 1.22.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
+   "asset": "Hallow.Remote.zip",
+   "source": "https://github.com/Dom428/hallow-remote",
+   "icon": "img/icons/remote.png",
+   "shots": [
+    {
+     "src": "img/shots/remote-0.webp",
+     "light": "img/shots/remote-0-light.webp",
+     "alt": "Hallow Remote phone page with stats, mixer and games"
+    },
+    {
+     "src": "img/shots/remote-1.webp",
+     "alt": "Hallow Remote permissions"
+    },
+    {
+     "src": "img/shots/remote-2.webp",
+     "alt": "Hallow Remote apps your phone can open"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "name": "Hallow Home",
+   "short": "Home",
+   "repo": "hallow-home",
+   "category": "home",
+   "version": "1.3.2",
+   "released": "2026-11-29",
+   "tagline": "One private app for your smart-home and pet devices.",
+   "features": [
+    "Pet feeder and water fountain at a glance",
+    "Live camera grid",
+    "Smarter alerts to your PC, Discord or ntfy",
+    "Simple automations",
+    "Everything goes through your own Home Assistant"
+   ],
+   "whatsNew": "1.3: a cleaner, calmer look matching Hallow Hub; 1.3.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-home/releases/latest/download/Hallow.Home.zip",
+   "asset": "Hallow.Home.zip",
+   "source": "https://github.com/Dom428/hallow-home",
+   "icon": "img/icons/home.png",
+   "shots": [
+    {
+     "src": "img/shots/home-0.webp",
+     "light": "img/shots/home-0-light.webp",
+     "alt": "Hallow Home dashboard"
+    },
+    {
+     "src": "img/shots/home-1.webp",
+     "alt": "Hallow Home camera grid with test images"
+    },
+    {
+     "src": "img/shots/home-2.webp",
+     "alt": "Hallow Home pets page"
+    }
+   ]
+  },
+  {
+   "id": "email",
+   "name": "Hallow Email",
+   "short": "Email",
+   "repo": "hallow-email",
+   "category": "home",
+   "version": "1.2.2",
+   "released": "2026-11-29",
+   "tagline": "A private desktop email client.",
+   "features": [
+    "One inbox for every IMAP account, sorted into People, Newsletters, Receipts",
+    "Remote images and trackers blocked",
+    "Phishing and risky-attachment warnings",
+    "A private spam filter that learns on your PC",
+    "An encrypted local copy for fast search"
+   ],
+   "whatsNew": "1.2: a cleaner, calmer look matching Hallow Hub; 1.2.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-email/releases/latest/download/Hallow.Email.zip",
+   "asset": "Hallow.Email.zip",
+   "source": "https://github.com/Dom428/hallow-email",
+   "icon": "img/icons/email.png",
+   "shots": [
+    {
+     "src": "img/shots/email-0.webp",
+     "light": "img/shots/email-0-light.webp",
+     "alt": "Hallow Email inbox with made-up mail"
+    },
+    {
+     "src": "img/shots/email-1.webp",
+     "alt": "Hallow Email newsletter with trackers blocked"
+    },
+    {
+     "src": "img/shots/email-2.webp",
+     "alt": "Hallow Email compose window"
+    }
+   ]
+  },
+  {
+   "id": "financials",
+   "name": "Hallow Financials",
+   "short": "Financials",
+   "repo": "hallow-financials",
+   "category": "home",
+   "version": "1.1.2",
+   "released": "2026-11-29",
+   "tagline": "Private personal finance on your PC.",
+   "features": [
+    "An encrypted vault on this PC - no account, no cloud, no bank passwords",
+    "Import CSV, OFX or QFX statements",
+    "Spending by category and month, budgets and net worth",
+    "Finds your subscriptions",
+    "Bill reminders - it never moves money"
+   ],
+   "whatsNew": "1.1: a cleaner, calmer look with page tabs; 1.1.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-financials/releases/latest/download/Hallow.Financials.zip",
+   "asset": "Hallow.Financials.zip",
+   "source": "https://github.com/Dom428/hallow-financials",
+   "icon": "img/icons/financials.png",
+   "shots": [
+    {
+     "src": "img/shots/financials-0.webp",
+     "light": "img/shots/financials-0-light.webp",
+     "alt": "Hallow Financials overview with made-up numbers"
+    },
+    {
+     "src": "img/shots/financials-1.webp",
+     "alt": "Hallow Financials insights"
+    },
+    {
+     "src": "img/shots/financials-2.webp",
+     "alt": "Hallow Financials subscriptions"
+    }
+   ]
+  },
+  {
+   "id": "assist",
+   "name": "Hallow Assist",
+   "short": "Assist",
+   "repo": "hallow-assist",
+   "category": "home",
+   "version": "1.13.2",
+   "released": "2026-11-29",
+   "tagline": "Remote help for friends and family.",
+   "features": [
+    "See and control a PC only after the other person clicks Allow",
+    "Runs through your own relay, end-to-end encrypted",
+    "Help from your PC, phone or TV browser",
+    "A safety code and an always-on-top bar while connected",
+    "Chat, files, sound and recording"
+   ],
+   "whatsNew": "1.13: a cleaner, calmer look matching Hallow Hub; 1.13.2 shows full version numbers.",
+   "download": "https://github.com/Dom428/hallow-assist/releases/latest/download/Hallow.Assist.zip",
+   "asset": "Hallow.Assist.zip",
+   "source": "https://github.com/Dom428/hallow-assist",
+   "icon": "img/icons/assist.png",
+   "shots": [
+    {
+     "src": "img/shots/assist-0.webp",
+     "light": "img/shots/assist-0-light.webp",
+     "alt": "Hallow Assist with your saved PCs"
+    },
+    {
+     "src": "img/shots/assist-1.webp",
+     "alt": "Hallow Assist viewer on a made-up test screen"
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Hallow Places",
+   "short": "Places",
+   "repo": "hallow-places",
+   "category": "home",
+   "version": "1.1",
+   "released": "2026-11-23",
+   "tagline": "Private family location sharing on your own server.",
+   "features": [
+    "Like Life360, but self-hosted on your NAS",
+    "Phones run the free OwnTracks app",
+    "A map with everyone's last position and battery",
+    "Smarter arrive / leave alerts with quiet hours",
+    "For families who know and agree - never covert"
+   ],
+   "whatsNew": "1.1: satellite and hybrid maps, a demo mode and smarter alerts.",
+   "note": "A small server for your NAS (Docker), not a Windows app.",
+   "download": "https://github.com/Dom428/hallow-places/releases/latest/download/Hallow.Places.zip",
+   "asset": "Hallow.Places.zip",
+   "source": "https://github.com/Dom428/hallow-places",
+   "icon": "img/icons/places.png",
+   "shots": [
+    {
+     "src": "img/shots/places-0.webp",
+     "light": "img/shots/places-0-light.webp",
+     "alt": "Hallow Places map with a made-up family"
+    },
+    {
+     "src": "img/shots/places-1.webp",
+     "alt": "Hallow Places admin page"
+    },
+    {
+     "src": "img/shots/places-2.webp",
+     "alt": "Hallow Places on a phone"
+    }
+   ]
+  }
+ ],
+ "phone": {
+  "keysAndroid": {
+   "name": "Hallow Keys for Android",
+   "version": "1.3",
+   "icon": "img/icons/keys.png",
+   "tagline": "Your Hallow Keys vault on your phone.",
+   "features": [
+    "Opens the same vault as Hallow Keys on your PC, with its own encrypted copy",
+    "Fills logins and 2FA codes in other apps and in Chrome",
+    "Add and edit items; changes reach your PC through your sync folder",
+    "No Hallow account, no server, no internet permission",
+    "Works with your PC switched off"
+   ],
+   "whatsNew": "1.3: edit from your phone, save logins from other apps, one-tap updates through your sync folder.",
+   "shots": [
+    {
+     "src": "img/shots/keysandroid-0.webp",
+     "alt": "Hallow Keys for Android vault list with made-up items"
+    },
+    {
+     "src": "img/shots/keysandroid-1.webp",
+     "alt": "Hallow Keys for Android login details with a 2FA code"
+    },
+    {
+     "src": "img/shots/keysandroid-2.webp",
+     "alt": "Hallow Keys for Android editing a login"
+    },
+    {
+     "src": "img/shots/keysandroid-3.webp",
+     "alt": "Hallow Keys for Android offering to save a login"
+    }
+   ]
+  }
+ }
+}
