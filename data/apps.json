@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "owner": "Dom428",
  "setup": {
   "repo": "hallow-setup",
@@ -1084,6 +1084,44 @@
     {
      "src": "img/shots/remote-2.webp",
      "alt": "Hallow Remote apps your phone can open"
+    }
+   ]
+  },
+  {
+   "id": "photos",
+   "name": "Hallow Photos",
+   "short": "Photos",
+   "repo": "hallow-photos",
+   "category": "home",
+   "version": "1.0",
+   "released": "2026-11-29",
+   "tagline": "Private photo and video backup from your phone to your own PC.",
+   "features": [
+    "New photos and videos from your Android phone go to this PC by themselves - no cloud, no account",
+    "Organised by year and month, the same photo never kept twice, nothing ever written over",
+    "A timeline, albums, search by date and a viewer for photos and videos",
+    "A second copy on your NAS if you like - copies only, each one checked",
+    "Phones send through Hallow Remote, the private link they already use"
+   ],
+   "whatsNew": "1.0: first release - backup from Hallow Photos for Android, timeline, albums, date search, per-phone status and Copy to NAS.",
+   "note": "The phone side, Hallow Photos for Android, is installed through Hallow Hub for Android from your own PC (not public yet).",
+   "download": "https://github.com/Dom428/hallow-photos/releases/latest/download/Hallow.Photos.zip",
+   "asset": "Hallow.Photos.zip",
+   "source": "https://github.com/Dom428/hallow-photos",
+   "icon": "img/icons/photos.png",
+   "shots": [
+    {
+     "src": "img/shots/photos-0.webp",
+     "light": "img/shots/photos-0-light.webp",
+     "alt": "Hallow Photos timeline of backed-up photos and videos"
+    },
+    {
+     "src": "img/shots/photos-1.webp",
+     "alt": "Hallow Photos phones that back up here"
+    },
+    {
+     "src": "img/shots/photos-2.webp",
+     "alt": "Hallow Photos Copy to NAS"
     }
    ]
   },
