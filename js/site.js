@@ -166,7 +166,7 @@
     // side
     var feats = el('ul', { 'class': 'ticks' }); a.features.forEach(function (f) { feats.appendChild(el('li', { text: f })); });
     var dl = el('a', { 'class': 'btn btn-accent', href: a.download }); dl.innerHTML = ICON_DL; dl.appendChild(document.createTextNode('Download'));
-    var src = el('a', { 'class': 'btn btn-quiet', href: a.source, text: 'Source' });
+    var src = el('a', { 'class': 'btn btn-source', href: a.source }); src.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-gh"/></svg>'; src.appendChild(document.createTextNode('Source'));
     var fine = el('p', { 'class': 'fine', text: a.asset ? a.asset + ' - the latest release on GitHub. Or install it with Hallow Setup.' : 'The latest release on GitHub. Or install it with Hallow Setup.' });
     var side = el('div', { 'class': 'd-side' }, [
       el('p', { 'class': 'tag', text: a.tagline }), el('p', { 'class': 'label', text: 'What it does' }), feats,
@@ -175,6 +175,7 @@
       el('div', { 'class': 'new' }, [el('p', { 'class': 'label', text: "What's new" }), el('span', { text: a.whatsNew })]),
     ]);
     body.appendChild(head); body.appendChild(el('div', { 'class': 'd-body' }, [gallery, side]));
+    swapImages(); // the gallery is in the page now: show its light pictures in light mode
     if (!dlg.open) { lastFocus = document.activeElement; dlg.showModal(); }
     body.scrollTop = 0; close.focus();
     if (push !== false && location.hash !== '#/' + id) history.pushState(null, '', '#/' + id);

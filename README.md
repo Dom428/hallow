@@ -10,7 +10,7 @@ A static page - no framework, no build step needed to serve it, no external font
   app), Hallow Keys for Android, install in three steps, and a footer with links to each category. The cards are in the
   HTML, so the page works without JavaScript.
 - `css/site.css` - the calm Hallow look (Hallow Hub's colours, orange accent `#F07820`): dark by default, light when the
-  system asks for it, plus a toggle in the top bar and the footer (remembered on this device). The `?v=3` on the CSS and JS
+  system asks for it, plus a toggle in the top bar and the footer (remembered on this device). The `?v=4` on the CSS and JS
   links makes browsers fetch the new files - bump it when either changes.
 - `js/site.js` - the hero screenshots (turn every 6 s until one is picked; still with reduced motion), tabs, search (`/` focuses it), the app details dialog (`#/<app>` links, e.g. `#/mixer`), swapping
   screenshots to their light versions, and an optional version check against the GitHub API when an app is opened
@@ -18,8 +18,9 @@ A static page - no framework, no build step needed to serve it, no external font
   the version from the data file stays).
 - `data/apps.json` - every app: name, repo, version and date of its latest release, category, tagline, features,
   what's new, download link, screenshots with alt text.
-- `img/icons/` - each app's own icon as a 96 px PNG. `img/shots/` - WebP screenshots (`<app>-0.webp` is the card picture,
-  `<app>-0-light.webp` its light version).
+- `img/icons/` - each app's own icon as a 96 px PNG. `img/shots/` - WebP screenshots for the details dialog and featured row (`<app>-0.webp` first,
+  `<app>-0-light.webp` its light version). `img/thumbs/` - the card pictures: 640x400 WebP frames with the app window in them
+  (`<app>.webp`, `<app>-light.webp`), made from `img/shots/`.
 
 ## Downloads
 

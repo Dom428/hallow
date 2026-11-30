@@ -76,6 +76,15 @@ p { text-wrap: pretty; }
 .btn-quiet:hover { background: var(--panel-hi); }
 .btn-quiet svg { transition: transform .15s ease; }
 .btn-quiet:hover svg { transform: translateX(2px); }
+/* Source: the quiet partner of Download - white in dark mode, outlined in light mode */
+.btn-source { background: #FFFFFF; color: #1E1A26; box-shadow: 0 1px 2px rgba(0, 0, 0, .25); }
+.btn-source:hover { background: #ECE8F2; }
+:root[data-theme="light"] .btn-source { background: var(--card); color: var(--text); box-shadow: 0 0 0 1px var(--edge-hi) inset, 0 1px 2px rgba(40, 30, 60, .06); }
+:root[data-theme="light"] .btn-source:hover { background: var(--panel-hi); }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .btn-source { background: var(--card); color: var(--text); box-shadow: 0 0 0 1px var(--edge-hi) inset, 0 1px 2px rgba(40, 30, 60, .06); }
+  :root:not([data-theme="dark"]) .btn-source:hover { background: var(--panel-hi); }
+}
 .btn-sm { min-height: 34px; padding: 6px 12px; font-size: 13.5px; border-radius: 8px; }
 .btn-lg { min-height: 48px; padding: 12px 22px; font-size: 16px; border-radius: 12px; }
 
@@ -180,7 +189,7 @@ h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.12; letter-spacing: -.0
 .feat-list svg, .ticks svg { margin-top: 3px; }
 .feat-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .feat-shot { display: block; margin: auto 0 0 32px; height: 300px; overflow: hidden; border-radius: 12px 0 0 0; box-shadow: 0 0 0 1px var(--edge-hi), 0 -10px 40px -10px rgba(0, 0, 0, .35); }
-.feat-shot img { width: max(100%, 700px); max-width: none; height: auto; transition: transform .4s ease; transform-origin: top left; } /* larger than the card: the top-left of the app, readable */
+.feat-shot img { width: 100%; height: auto; transition: transform .4s ease; transform-origin: top left; } /* the whole width of the window, from its top */
 .feat:hover .feat-shot img { transform: scale(1.025); }
 
 /* all apps: tabs + search + grid */
@@ -205,18 +214,18 @@ h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.12; letter-spacing: -.0
 .search kbd { position: absolute; right: 10px; top: 11px; font-family: inherit; font-size: 12px; font-weight: 600; line-height: 22px; min-width: 22px; text-align: center; padding: 0 6px; border-radius: 6px; color: var(--faint); box-shadow: 0 0 0 1px var(--edge-hi) inset; pointer-events: none; }
 .search input:focus + kbd, .search input:not(:placeholder-shown) + kbd { display: none; }
 .count { margin: 0 0 18px; font-size: 13.5px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 20px; }
 .card {
-  position: relative; background: var(--card); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+  position: relative; min-width: 0; background: var(--card); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
   box-shadow: 0 0 0 1px var(--edge) inset; transition: transform .2s ease, box-shadow .2s ease;
 }
 .card:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 45%, var(--edge-hi)) inset, var(--shadow-lg); }
-.card .thumb {
-  display: block; aspect-ratio: 16 / 10; overflow: hidden; padding: 18px 0 0 18px;
-  background: radial-gradient(90% 90% at 100% 0%, var(--accent-soft), transparent 70%), var(--bg-deep);
+.card .thumb { /* the picture is a 16:10 transparent frame with the app window already in it (img/thumbs) */
+  display: block; aspect-ratio: 16 / 10; overflow: hidden;
+  background: radial-gradient(80% 90% at 100% 0%, var(--accent-soft), transparent 70%), radial-gradient(70% 80% at 0% 100%, var(--glow-b), transparent 70%), var(--bg-deep);
 }
-.card .thumb img { width: max(100%, 440px); max-width: none; height: auto; min-height: 100%; object-fit: cover; object-position: top left; border-radius: 8px 0 0 0; box-shadow: 0 0 0 1px var(--edge-hi), 0 8px 24px -8px rgba(0, 0, 0, .45); transition: transform .35s ease; transform-origin: top left; }
-.card:hover .thumb img { transform: scale(1.03); }
+.card .thumb img { width: 100%; height: 100%; object-fit: contain; transition: transform .35s ease; transform-origin: 50% 100%; }
+.card:hover .thumb img { transform: scale(1.02); }
 .card .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card .head { display: flex; align-items: center; gap: 12px; }
 .card .head img { width: 36px; height: 36px; border-radius: 8px; flex: none; }
@@ -225,8 +234,8 @@ h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.12; letter-spacing: -.0
 .card h3 a::before { content: ""; position: absolute; inset: 0; } /* whole card opens the details */
 .card .ver { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
 .card p { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
-.card .actions { display: flex; gap: 6px; align-items: center; position: relative; z-index: 1; }
-.card .cat { margin-left: auto; font-size: 11.5px; color: var(--faint); }
+.card .actions { display: flex; gap: 8px; align-items: center; position: relative; z-index: 1; }
+.card .actions .btn { flex: 1 1 0; min-width: 0; }
 .empty { padding: 48px; text-align: center; color: var(--muted); background: var(--card); border-radius: var(--radius); box-shadow: 0 0 0 1px var(--edge) inset; }
 
 /* phone */
@@ -342,7 +351,6 @@ dialog.app .scroll { max-height: calc(100vh - 32px); overflow: auto; overscroll-
   .feat-text { padding: 24px 22px 20px; }
   .feat h3 { font-size: 21px; }
   .feat-shot { margin-left: 22px; height: 220px; }
-  .feat-shot img { width: max(100%, 520px); }
   .win { border-radius: 10px; }
   .win-bar { height: 28px; font-size: 11.5px; }
   .win-ctl svg { width: 34px; padding: 9px 12px; }
