@@ -10,7 +10,7 @@ A static page - no framework, no build step needed to serve it, no external font
   app), the Hallow phone apps (not public yet - installed through Hallow Hub for Android from your own PC), install in three steps, and a footer with links to each category. The cards are in the
   HTML, so the page works without JavaScript.
 - `css/site.css` - the calm Hallow look (Hallow Hub's colours, orange accent `#F07820`): dark by default, light when the
-  system asks for it, plus a toggle in the top bar and the footer (remembered on this device). The `?v=5` on the CSS and JS
+  system asks for it, plus a toggle in the top bar and the footer (remembered on this device). The `?v=6` on the CSS and JS
   links makes browsers fetch the new files - bump it when either changes.
 - `js/site.js` - the hero screenshots (turn every 6 s until one is picked; still with reduced motion), tabs, search (`/` focuses it), the app details dialog (`#/<app>` links, e.g. `#/mixer`), swapping
   screenshots to their light versions, and an optional version check against the GitHub API when an app is opened

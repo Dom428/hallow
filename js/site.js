@@ -123,6 +123,10 @@
     (kids || []).forEach(function (c) { if (c) n.appendChild(c); });
     return n;
   }
+  function whatsNew(w) { // a short list of points (or one line in older data files)
+    if (!Array.isArray(w)) return el('span', { text: w });
+    var ul = el('ul'); w.forEach(function (s) { ul.appendChild(el('li', { text: s })); }); return ul;
+  }
   var ICON_DL = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1a1 1 0 0 1 1 1v6.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L7 8.6V2a1 1 0 0 1 1-1zM2 13h12a1 1 0 1 1 0 2H2a1 1 0 1 1 0-2z"/></svg>';
   function findApp(id) {
     if (!data) return null;
@@ -172,7 +176,7 @@
       el('p', { 'class': 'tag', text: a.tagline }), el('p', { 'class': 'label', text: 'What it does' }), feats,
       el('div', { 'class': 'dl' }, [dl, src]), fine,
       a.note ? el('div', { 'class': 'note', text: a.note }) : null,
-      el('div', { 'class': 'new' }, [el('p', { 'class': 'label', text: "What's new" }), el('span', { text: a.whatsNew })]),
+      el('div', { 'class': 'new' }, [el('p', { 'class': 'label', text: "What's new" }), whatsNew(a.whatsNew)]),
     ]);
     body.appendChild(head); body.appendChild(el('div', { 'class': 'd-body' }, [gallery, side]));
     swapImages(); // the gallery is in the page now: show its light pictures in light mode
