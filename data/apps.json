@@ -346,7 +346,7 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.28",
+   "version": "1.28.1",
    "released": "2026-11-30",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
@@ -357,10 +357,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
+    "1.28.1: when Hallow Keys isn't open, the login list says so with an Open Hallow Keys button",
     "1.28: Send to phone - a page goes to Hallow Remote for Android; tap it to open it there",
     "1.28: share a page on your phone to open it here in a new tab (Hallow Remote 1.28) - in the background while you play",
-    "1.28: your new tab page and settings as one file, and kept the same on all your PCs if you like (off by default)",
-    "1.27: Use a strong password follows your Hallow Keys generator settings"
+    "1.28: your new tab page and settings as one file, and kept the same on all your PCs if you like (off by default)"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -866,8 +866,8 @@
    "short": "Tasks",
    "repo": "hallow-tasks",
    "category": "tools",
-   "version": "1.6.2",
-   "released": "2026-11-29",
+   "version": "1.7",
+   "released": "2026-11-30",
    "tagline": "A better Task Manager.",
    "features": [
     "What's using your PC, grouped by app",
@@ -877,9 +877,9 @@
     "Never touches games or anti-cheat by itself"
    ],
    "whatsNew": [
-    "1.6: a cleaner, calmer look matching Hallow Hub: tabs across the top, a quieter process table",
-    "A More menu for the less-used actions",
-    "Update prompts show full version numbers"
+    "1.7: from your phone with Hallow Remote 1.29 - see what's slowing your PC, close a Not responding app, start or stop Game boost",
+    "Games, anti-cheat and Windows are never touched, and every close is confirmed",
+    "1.6: a cleaner, calmer look matching Hallow Hub: tabs across the top, a quieter process table"
    ],
    "download": "https://github.com/Dom428/hallow-tasks/releases/latest/download/Hallow.Tasks.zip",
    "asset": "Hallow.Tasks.zip",
@@ -1173,7 +1173,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.28",
+   "version": "1.29",
    "released": "2026-11-30",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1184,10 +1184,9 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.29: Hallow Tasks on your phone - what's slowing your PC, close Not responding apps, Game boost (closing is off until you turn it on)",
     "1.28: pages between your phone and Hallow Browser - share a page to open it on the PC, or Send to phone",
-    "If Hallow Browser isn't open, nothing starts by itself: the link waits in Remote's window",
-    "1.27: torrents on the phone - details, remove (files go to the Recycle Bin) and add a .torrent file (needs Hallow Torrents 1.16)",
-    "1.26: delivers Hallow Hub for Android, which installs and updates all your Hallow phone apps from this PC"
+    "1.27: torrents on the phone - details, remove (files go to the Recycle Bin) and add a .torrent file (needs Hallow Torrents 1.16)"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
