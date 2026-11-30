@@ -346,7 +346,7 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.27",
+   "version": "1.28",
    "released": "2026-11-30",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
@@ -357,10 +357,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
-    "1.27: Use a strong password follows your Hallow Keys generator settings",
-    "1.27: learns as you go - offers once to add the site you're on to a login that has none",
-    "1.26: autofill suggestions under login boxes, and an offer to save or update a password",
-    "1.25: a new tab page you can make your own - backgrounds, clock, search, shortcuts and widgets"
+    "1.28: Send to phone - a page goes to Hallow Remote for Android; tap it to open it there",
+    "1.28: share a page on your phone to open it here in a new tab (Hallow Remote 1.28) - in the background while you play",
+    "1.28: your new tab page and settings as one file, and kept the same on all your PCs if you like (off by default)",
+    "1.27: Use a strong password follows your Hallow Keys generator settings"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -388,7 +388,7 @@
    "short": "Keys",
    "repo": "hallow-keys",
    "category": "security",
-   "version": "2.23",
+   "version": "2.24",
    "released": "2026-11-30",
    "tagline": "A personal password manager for Windows.",
    "features": [
@@ -399,10 +399,10 @@
     "Sync through your own folder - and edit from your phone with Hallow Keys for Android"
    ],
    "whatsNew": [
-    "2.23: Fix missing websites - one screen with a best guess for every login without a website, and Undo",
-    "2.23: learns as you go in the extension and Hallow Browser",
-    "2.22: scan a site's 2FA QR code on this PC - the browser never sees the key",
-    "2.20-2.21: edit from your phone with Hallow Keys for Android - OneDrive and Google Drive too"
+    "2.24: passkeys made on your phone (Hallow Keys for Android 1.8) - checked here before they join your vault",
+    "2.24: every kind of item and your own fields can be added on the phone",
+    "2.24: one \"Not a website\" list, so your PCs and your phone never ask about the same login again",
+    "2.23: Fix missing websites - one screen with a best guess for every login without a website, and Undo"
    ],
    "download": "https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip",
    "asset": "Hallow.Keys.zip",
@@ -825,8 +825,8 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.15",
-   "released": "2026-11-29",
+   "version": "1.16",
+   "released": "2026-11-30",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
     "Every connection locked to your VPN; stops within a second if it drops",
@@ -836,8 +836,9 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
-    "1.15: Hallow Files can show each download's state on the file - read-only, and it stays on your PC",
-    "1.14: a calmer look"
+    "1.16: torrents on the phone with Hallow Remote 1.27 - see a torrent's details, remove it or add a .torrent file",
+    "Removed files go to your PC's Recycle Bin, never deleted for good; a new torrent still waits for the VPN",
+    "1.15: Hallow Files can show each download's state on the file - read-only, and it stays on your PC"
    ],
    "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
    "asset": "Hallow.Torrents.zip",
@@ -1172,21 +1173,21 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.26",
+   "version": "1.28",
    "released": "2026-11-30",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
     "Start a game, save a clip, back up saves, show the overlay",
-    "A phone app for Android (not public yet): notices, clips and home devices from your PC",
+    "A phone app for Android (not public yet): notices, clips, torrents and home devices from your PC",
     "Hallow Hub for Android: installs and updates the Hallow phone apps from this PC",
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
-    "1.26: delivers Hallow Hub for Android, which installs and updates all your Hallow phone apps from this PC",
-    "1.25: Clips and Home devices tabs in the phone app",
-    "1.24: receives your phone's photo backups for Hallow Photos",
-    "1.23: Hallow Remote for Android - notices on the phone, sleep and shut down (with a 10-second Cancel)"
+    "1.28: pages between your phone and Hallow Browser - share a page to open it on the PC, or Send to phone",
+    "If Hallow Browser isn't open, nothing starts by itself: the link waits in Remote's window",
+    "1.27: torrents on the phone - details, remove (files go to the Recycle Bin) and add a .torrent file (needs Hallow Torrents 1.16)",
+    "1.26: delivers Hallow Hub for Android, which installs and updates all your Hallow phone apps from this PC"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1214,8 +1215,8 @@
    "short": "Photos",
    "repo": "hallow-photos",
    "category": "home",
-   "version": "1.0",
-   "released": "2026-11-29",
+   "version": "1.1",
+   "released": "2026-11-30",
    "tagline": "Private photo and video backup from your phone to your own PC.",
    "features": [
     "New photos and videos from your Android phone go to this PC by themselves - no cloud, no account",
@@ -1225,9 +1226,9 @@
     "Phones send through Hallow Remote, the private link they already use"
    ],
    "whatsNew": [
-    "1.0: first release - backup from Hallow Photos for Android",
-    "A timeline, albums, date search and per-phone status",
-    "Copy to NAS: checked copies that never replace files on the NAS"
+    "1.1: turn a photo left or right - lossless, the file itself is never changed",
+    "Delete sends a photo to the Recycle Bin, with Undo - nothing is ever deleted for good",
+    "1.0: first release - backup from Hallow Photos for Android, a timeline, albums and Copy to NAS"
    ],
    "note": "The phone side, Hallow Photos for Android, is installed through Hallow Hub for Android from your own PC (not public yet).",
    "download": "https://github.com/Dom428/hallow-photos/releases/latest/download/Hallow.Photos.zip",
@@ -1338,8 +1339,8 @@
    "short": "Financials",
    "repo": "hallow-financials",
    "category": "home",
-   "version": "1.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "Private personal finance on your PC.",
    "features": [
     "An encrypted vault on this PC - no account, no cloud, no bank passwords",
@@ -1349,9 +1350,10 @@
     "An optional encrypted phone copy for Hallow Financials for Android (not public yet)"
    ],
    "whatsNew": [
-    "1.2: phone copy (off by default) - an encrypted copy for Hallow Financials for Android in a folder you pick",
-    "It opens only with your master password and Secret Key",
-    "It never includes your bank connection, rules, memos or import history"
+    "1.3: expenses you add on your phone (Hallow Financials for Android 1.2) come in by themselves",
+    "One that looks like a transaction already here waits for you: Add anyway or Dismiss - and every one can be undone",
+    "It never pays or moves money",
+    "1.2: phone copy (off by default) - an encrypted copy for Hallow Financials for Android in a folder you pick"
    ],
    "download": "https://github.com/Dom428/hallow-financials/releases/latest/download/Hallow.Financials.zip",
    "asset": "Hallow.Financials.zip",
@@ -1379,8 +1381,8 @@
    "short": "Assist",
    "repo": "hallow-assist",
    "category": "home",
-   "version": "1.14",
-   "released": "2026-11-29",
+   "version": "1.15",
+   "released": "2026-11-30",
    "tagline": "Remote help for friends and family.",
    "features": [
     "See and control a PC only after the other person clicks Allow",
@@ -1390,9 +1392,9 @@
     "Chat, files, sound and recording"
    ],
    "whatsNew": [
-    "1.14: ready for Hallow Assist for Android - help someone, or reach your own PCs, from your phone",
-    "The Allow question says when the helper is on a phone",
-    "Fixes an unattended PC that could stop accepting sessions until Assist restarted"
+    "1.15: help with someone's phone - Hallow Assist for Android 1.3's Get help shows you their screen",
+    "View-only: you chat, and a click on their screen tells them where to look - never recorded",
+    "1.14: ready for Hallow Assist for Android - help someone, or reach your own PCs, from your phone"
    ],
    "download": "https://github.com/Dom428/hallow-assist/releases/latest/download/Hallow.Assist.zip",
    "asset": "Hallow.Assist.zip",
@@ -1456,7 +1458,7 @@
  "phone": {
   "keysAndroid": {
    "name": "Hallow Keys for Android",
-   "version": "1.3",
+   "version": "1.8",
    "icon": "img/icons/keys.png",
    "tagline": "Your Hallow Keys vault on your phone.",
    "features": [
@@ -1466,7 +1468,11 @@
     "No Hallow account, no server, no internet permission",
     "Works with your PC switched off"
    ],
-   "whatsNew": "1.3: edit from your phone, save logins from other apps, one-tap updates through your sync folder.",
+   "whatsNew": [
+    "1.8: save new passkeys on the phone - they reach your PC through your sync folder (needs Hallow Keys 2.24)",
+    "Add every kind of item, and your own fields",
+    "One \"Not a website\" list shared with your PCs"
+   ],
    "shots": [
     {
      "src": "img/shots/keysandroid-0.webp",
