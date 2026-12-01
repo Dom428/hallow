@@ -34,7 +34,7 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.30",
+   "version": "2.32",
    "released": "2026-11-30",
    "tagline": "All your games in one place.",
    "features": [
@@ -45,9 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.32: update games from Hub - an Update button (and Update all) hands each game to its own launcher, after you close your game",
+    "2.31: the Clock card counts down your timers; the Updates card shows restarts needed",
     "2.30: Hallow Photos joins the Hallow apps page - photos, videos, backup progress and the NAS copy",
-    "2.29: a quick launcher from the tray: your last game with one Play button, then your other recent games",
-    "Update prompts show full version numbers"
+    "2.29: a quick launcher from the tray: your last game with one Play button, then your other recent games"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -116,8 +117,8 @@
    "short": "Overlay",
    "repo": "hallow-overlay",
    "category": "gaming",
-   "version": "1.25",
-   "released": "2026-11-28",
+   "version": "1.26",
+   "released": "2026-11-30",
    "tagline": "A see-through stats panel over your games.",
    "features": [
     "FPS and 1% lows, CPU, GPU load and temperature, RAM, ping and the game server",
@@ -127,6 +128,7 @@
     "Match history with the servers you played on"
    ],
    "whatsNew": [
+    "1.26: your Hallow Clock timer in the overlay - the countdown, Time's up or the next alarm",
     "1.25: a cleaner, calmer look matching Hallow Hub",
     "Panel, Stats and Hotkeys tabs instead of one long page",
     "The in-game panel keeps its readable backdrop"
@@ -346,7 +348,7 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.28.1",
+   "version": "1.28.2",
    "released": "2026-11-30",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
@@ -357,10 +359,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
+    "1.28.2: profiles fixed - Add a profile right from the profile button, rename and remove, and clear messages when one can't open",
     "1.28.1: when Hallow Keys isn't open, the login list says so with an Open Hallow Keys button",
     "1.28: Send to phone - a page goes to Hallow Remote for Android; tap it to open it there",
-    "1.28: share a page on your phone to open it here in a new tab (Hallow Remote 1.28) - in the background while you play",
-    "1.28: your new tab page and settings as one file, and kept the same on all your PCs if you like (off by default)"
+    "1.28: share a page on your phone to open it here in a new tab (Hallow Remote 1.28) - in the background while you play"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -907,8 +909,8 @@
    "short": "Uninstall",
    "repo": "hallow-uninstall",
    "category": "tools",
-   "version": "1.2.1",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "Removes apps completely, leftovers included.",
    "features": [
     "Desktop and Store apps with size, install date and last used",
@@ -918,9 +920,10 @@
     "Everything goes to the Recycle Bin; registry keys are backed up first"
    ],
    "whatsNew": [
+    "1.3: a size for every app, Store app names and logos, one admin prompt for a whole batch",
+    "Leftover drivers shown (show only - anti-cheat labelled and left alone)",
     "1.2: bulk uninstall - tick several apps, review them, and they go one after another",
-    "One leftover review for all of them, and a results page that explains every failure",
-    "Export the app list as CSV"
+    "One leftover review for all of them, and a results page that explains every failure"
    ],
    "download": "https://github.com/Dom428/hallow-uninstall/releases/latest/download/Hallow.Uninstall.zip",
    "asset": "Hallow.Uninstall.zip",
@@ -948,8 +951,8 @@
    "short": "Updates",
    "repo": "hallow-updates",
    "category": "tools",
-   "version": "1.2.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "Every app update in one place.",
    "features": [
     "Uses Windows' own winget",
@@ -959,6 +962,7 @@
     "History of every update"
    ],
    "whatsNew": [
+    "1.3: start in the tray with Windows (off by default), and Microsoft Store apps show their own icons",
     "1.2: real app icons, download sizes and release-notes links",
     "Optional update while idle - never during a game",
     "A reminder when an update needs a restart (it never restarts Windows for you)"
@@ -985,8 +989,8 @@
    "short": "Doctor",
    "repo": "hallow-doctor",
    "category": "tools",
-   "version": "1.2.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "A crash and PC-health checkup in plain words.",
    "features": [
     "A timeline of blue screens and unexpected shutdowns",
@@ -996,9 +1000,10 @@
     "A checklist of next steps"
    ],
    "whatsNew": [
+    "1.3: deeper crash reports - the crashing thread, the blamed driver's maker, version and date",
+    "Old third-party drivers flagged (anti-cheat labelled, information only), hardware errors decoded, an opt-in SATA SMART read",
     "1.2: watch mode - offers to analyse a new crash once you're signed in",
-    "Compares the new crash with earlier ones and says what changed",
-    "Mark changes you make on the timeline and see \"no crash since\""
+    "Compares the new crash with earlier ones and says what changed"
    ],
    "download": "https://github.com/Dom428/hallow-doctor/releases/latest/download/Hallow.Doctor.zip",
    "asset": "Hallow.Doctor.zip",
@@ -1026,8 +1031,8 @@
    "short": "Display",
    "repo": "hallow-display",
    "category": "tools",
-   "version": "1.4",
-   "released": "2026-11-29",
+   "version": "1.5",
+   "released": "2026-11-30",
    "tagline": "Monitors done right.",
    "features": [
     "Brightness for every monitor from the tray",
@@ -1037,6 +1042,7 @@
     "Colour profiles per monitor"
    ],
    "whatsNew": [
+    "1.5: colour temperature follows the sun, smooth fades, your own sun curve per monitor, and the room's light sensor",
     "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds (beta)",
     "A new HDR page with an HDR switch and a calibration guide"
    ],
@@ -1062,8 +1068,8 @@
    "short": "Net",
    "repo": "hallow-net",
    "category": "tools",
-   "version": "1.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "What your connection is really doing.",
    "features": [
     "Live download and upload per adapter",
@@ -1073,6 +1079,7 @@
     "Alerts that never pop up over a game"
    ],
    "whatsNew": [
+    "1.3: an opt-in per-app history, and a best guess at your game's match server without the admin helper",
     "1.2: ping history per game, with the worst time of day",
     "Optional upload limits per app (beta)",
     "A shareable connection report without IPs, network or PC names"
@@ -1099,8 +1106,8 @@
    "short": "Clock",
    "repo": "hallow-clock",
    "category": "tools",
-   "version": "1.2.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-11-30",
    "tagline": "Timers, alarms and reminders that work around your games.",
    "features": [
     "As many named timers as you like",
@@ -1110,6 +1117,7 @@
     "World clocks"
    ],
    "whatsNew": [
+    "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play",
     "1.2: edit timers, alarms and reminders in place",
     "A sound per alarm with Preview, and an optional gentle wake",
     "Quick +5 / +10 / +15 minute timers from the tray and Hub"
@@ -1140,7 +1148,7 @@
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.25",
+   "version": "1.26",
    "released": "2026-11-30",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
@@ -1151,6 +1159,7 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.26: choose to start Hallow Updates with Windows when you install it",
     "1.25: Hallow Photos is in the list - uninstalling it never touches your photos or your NAS copy",
     "1.24: open, uninstall and start-with-Windows per app, grouped like Hallow Hub",
     "1.24.1: Hallow's own names on everyday screens"
@@ -1173,7 +1182,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.29",
+   "version": "1.30",
    "released": "2026-11-30",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1184,6 +1193,7 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.30: Hallow Clock on your phone - a notice when a timer, alarm or reminder rings",
     "1.29: Hallow Tasks on your phone - what's slowing your PC, close Not responding apps, Game boost (closing is off until you turn it on)",
     "1.28: pages between your phone and Hallow Browser - share a page to open it on the PC, or Send to phone",
     "1.27: torrents on the phone - details, remove (files go to the Recycle Bin) and add a .torrent file (needs Hallow Torrents 1.16)"
