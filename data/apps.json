@@ -34,7 +34,7 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.32.1",
+   "version": "2.33",
    "released": "2026-12-01",
    "tagline": "All your games in one place.",
    "features": [
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.33: game updates say what is really happening and what is holding them back; Store games get covers; a calmer Settings page",
     "2.32.1: Steam account switching and other sub-menus open again; the Overlay card switch is readable",
     "2.32: update games from Hub - an Update button (and Update all) hands each game to its own launcher, after you close your game",
-    "2.31: the Clock card counts down your timers; the Updates card shows restarts needed",
-    "2.30: Hallow Photos joins the Hallow apps page - photos, videos, backup progress and the NAS copy"
+    "2.31: the Clock card counts down your timers; the Updates card shows restarts needed"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
