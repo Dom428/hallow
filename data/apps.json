@@ -34,7 +34,7 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.35",
+   "version": "2.36",
    "released": "2026-12-01",
    "tagline": "All your games in one place.",
    "features": [
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.36: screenshots and clips per game, an Up next queue, a monthly recap and Year in review, break reminders, Library cleanup",
     "2.35: itch.io, Amazon and Rockstar games, logos and backgrounds, edit several games at once, Back up saves, Share my library, Compact layout",
     "2.34: Steam achievements, how long to beat, playtime by day, and Store games done properly",
-    "2.33: game updates say what is really happening and what is holding them back; Store games get covers; a calmer Settings page",
-    "2.32.1: Steam account switching and other sub-menus open again; the Overlay card switch is readable"
+    "2.33: game updates say what is really happening and what is holding them back; Store games get covers; a calmer Settings page"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
