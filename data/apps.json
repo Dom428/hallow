@@ -348,7 +348,7 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.28.3",
+   "version": "1.28.5",
    "released": "2026-12-01",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
@@ -359,10 +359,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
+    "1.28.5: fills Google's verify page properly and puts the page's own account first",
+    "1.28.4: asks to update the right login when you change a password on Gmail and similar pages",
     "1.28.3: the Hallow Keys login list says which saved website matched",
-    "1.28.2: profiles fixed - Add a profile right from the profile button, rename and remove, and clear messages when one can't open",
-    "1.28.1: when Hallow Keys isn't open, the login list says so with an Open Hallow Keys button",
-    "1.28: Send to phone - a page goes to Hallow Remote for Android; tap it to open it there"
+    "1.28.2: profiles fixed - Add a profile right from the profile button, rename and remove, and clear messages when one can't open"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -390,7 +390,7 @@
    "short": "Keys",
    "repo": "hallow-keys",
    "category": "security",
-   "version": "2.26",
+   "version": "2.26.2",
    "released": "2026-12-01",
    "tagline": "A personal password manager for Windows.",
    "features": [
@@ -401,10 +401,10 @@
     "Sync through your own folder - and edit from your phone with Hallow Keys for Android"
    ],
    "whatsNew": [
+    "2.26.2: a redesigned Authenticator - site icons, big codes with Copy, a countdown ring, favourites, a real Hide codes switch",
     "2.26: if you lose OneDrive - automatic encrypted backups to USB or NAS, Change sync folder, Restore from a backup",
     "2.25: an Authenticator - every 2FA code in one list, codes without a login, imports from Hallow and Google Authenticator",
-    "2.24: passkeys made on your phone (Hallow Keys for Android 1.8) - checked here before they join your vault",
-    "2.24: every kind of item and your own fields can be added on the phone"
+    "2.24: passkeys made on your phone (Hallow Keys for Android 1.8) - checked here before they join your vault"
    ],
    "download": "https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip",
    "asset": "Hallow.Keys.zip",
