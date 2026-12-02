@@ -18,9 +18,9 @@ A static page - no framework, no build step needed to serve it, no external font
   the version from the data file stays).
 - `data/apps.json` - every app: name, repo, version and date of its latest release, category, tagline, features,
   what's new, download link, screenshots with alt text.
-- `img/icons/` - each app's own icon as a 96 px PNG. `img/shots/` - WebP screenshots for the details dialog and featured row (`<app>-0.webp` first,
+- `img/icons/` - each app's own icon as a 96 px PNG. `img/shots/` - WebP (or PNG) screenshots for the details dialog and featured row (`<app>-0.webp` first,
   `<app>-0-light.webp` its light version). `img/thumbs/` - the card pictures: 640x400 WebP frames with the app window in them
-  (`<app>.webp`, `<app>-light.webp`), made from `img/shots/`.
+  (`<app>.webp`, `<app>-light.webp`), made from `img/shots/` (PNG for Hallow NAS and Hallow Printer).
 
 ## Downloads
 

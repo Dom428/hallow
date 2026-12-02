@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "owner": "Dom428",
  "setup": {
   "repo": "hallow-setup",
@@ -1143,13 +1143,46 @@
    ]
   },
   {
+   "id": "printer",
+   "name": "Hallow Printer",
+   "short": "Printer",
+   "repo": "hallow-printer",
+   "category": "tools",
+   "version": "1.0",
+   "released": "2026-12-02",
+   "tagline": "Your printers without the maker's app or an account.",
+   "features": [
+    "Every printer in plain words, with duplicate \"(Copy 1)\" queues cleaned up safely",
+    "Ink, toner and paper straight from the printer over your home network",
+    "\"Printer offline\" fixed: finds it again, points Windows at its new address, restarts the print spooler",
+    "The print queue: pause, resume and cancel jobs",
+    "Scan to one PDF or to JPG / PNG, with straighten and crop"
+   ],
+   "whatsNew": [
+    "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning",
+    "Quiet low-ink and out-of-paper notices in the tray, never during a game",
+    "Asks before every change, with one Windows admin prompt only when Windows needs it"
+   ],
+   "download": "https://github.com/Dom428/hallow-printer/releases/latest/download/Hallow.Printer.zip",
+   "asset": "Hallow.Printer.zip",
+   "source": "https://github.com/Dom428/hallow-printer",
+   "icon": "img/icons/printer.png",
+   "shots": [
+    {
+     "src": "img/shots/printer-0.png",
+     "light": "img/shots/printer-0-light.png",
+     "alt": "Hallow Printer ink and paper levels of two made-up printers"
+    }
+   ]
+  },
+  {
    "id": "setup",
    "name": "Hallow Setup",
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.26",
-   "released": "2026-11-30",
+   "version": "1.27",
+   "released": "2026-12-02",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
     "A checklist of every Hallow app with what it does",
@@ -1159,10 +1192,10 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.27: Hallow NAS and Hallow Printer are in the list",
     "1.26: choose to start Hallow Updates with Windows when you install it",
     "1.25: Hallow Photos is in the list - uninstalling it never touches your photos or your NAS copy",
-    "1.24: open, uninstall and start-with-Windows per app, grouped like Hallow Hub",
-    "1.24.1: Hallow's own names on everyday screens"
+    "1.24: open, uninstall and start-with-Windows per app, grouped like Hallow Hub"
    ],
    "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
    "asset": "Hallow.Setup.zip",
@@ -1257,6 +1290,40 @@
     {
      "src": "img/shots/photos-2.webp",
      "alt": "Hallow Photos Copy to NAS"
+    }
+   ]
+  },
+  {
+   "id": "nas",
+   "name": "Hallow NAS",
+   "short": "NAS",
+   "repo": "hallow-nas",
+   "category": "home",
+   "version": "1.1",
+   "released": "2026-12-02",
+   "tagline": "Your NAS's health and the Hallow services on it, in one window.",
+   "features": [
+    "Storage per volume, drive health, CPU, memory, temperature and uptime at a glance",
+    "Every Docker container: state, health, its log, start / stop / restart and image updates - each asked first",
+    "Update Hallow Places and the Assist relay with a click - checked against GitHub, with Roll back",
+    "Quiet tray alerts for a full volume, a failing drive or a service that is down - never during a game",
+    "Signs in with an SSH key only and runs every command through a short allow-list"
+   ],
+   "whatsNew": [
+    "1.1: phone access - installs the Hallow NAS agent on your NAS and pairs Hallow NAS for Android with a one-time code",
+    "A Docker page for every container, with a protected list that phones respect too",
+    "1.0: first release - Overview, Services with update and roll back, Backups and tray alerts"
+   ],
+   "note": "The phone side, Hallow NAS for Android (open source: Dom428/hallow-nas-android), is installed through Hallow Hub for Android from your own PC. Made for UGREEN NASes (UGOS Pro); works with any NAS with SSH and Docker.",
+   "download": "https://github.com/Dom428/hallow-nas/releases/latest/download/Hallow.NAS.zip",
+   "asset": "Hallow.NAS.zip",
+   "source": "https://github.com/Dom428/hallow-nas",
+   "icon": "img/icons/nas.png",
+   "shots": [
+    {
+     "src": "img/shots/nas-0.png",
+     "light": "img/shots/nas-0-light.png",
+     "alt": "Hallow NAS overview of a made-up NAS: storage, system and drives"
     }
    ]
   },
