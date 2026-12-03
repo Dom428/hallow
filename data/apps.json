@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "owner": "Dom428",
  "setup": {
   "repo": "hallow-setup",
@@ -1176,6 +1176,40 @@
    ]
   },
   {
+   "id": "calculator",
+   "name": "Hallow Calculator",
+   "short": "Calculator",
+   "repo": "hallow-calculator",
+   "category": "tools",
+   "version": "1.0",
+   "released": "2026-12-03",
+   "tagline": "An exact calculator that also understands 12% of 84, 3h 20m + 45m and 5 km in miles.",
+   "features": [
+    "Exact decimal maths (0.1 + 0.2 = 0.3), percent the way people mean it and clear errors in words",
+    "Standard, Scientific, Programmer (hex / dec / oct / bin, bit operations) and Date modes, with memory and a history tape",
+    "A unit converter - length, mass, temperature, volume, speed, data size and time; currency stays off until you turn it on",
+    "Gamer tools: sensitivity between games, cm / 360 and DPI, FPS and frame time, aspect ratio, stream and recording size",
+    "A small always-on-top mini window (F2), with its global hotkey off by default"
+   ],
+   "whatsNew": [
+    "1.0: first release - Calculator, Programmer, Date, Gamer tools and Units, the history tape and the mini window",
+    "Currency uses the European Central Bank's daily rates - only when you turn it on, at most once a day, then offline",
+    "Hallow Calculator for Android 1.0: the same engine rules and test cases on your phone"
+   ],
+   "note": "The phone side, Hallow Calculator for Android (open source: Dom428/hallow-calculator-android), is installed through Hallow Hub for Android from your own PC.",
+   "download": "https://github.com/Dom428/hallow-calculator/releases/latest/download/Hallow.Calculator.zip",
+   "asset": "Hallow.Calculator.zip",
+   "source": "https://github.com/Dom428/hallow-calculator",
+   "icon": "img/icons/calculator.png",
+   "shots": [
+    {
+     "src": "img/shots/calculator-0.png",
+     "light": "img/shots/calculator-0-light.png",
+     "alt": "Hallow Calculator with a made-up history tape: percent, time, units and resolution"
+    }
+   ]
+  },
+  {
    "id": "setup",
    "name": "Hallow Setup",
    "short": "Setup",
@@ -1248,6 +1282,40 @@
     {
      "src": "img/shots/remote-2.webp",
      "alt": "Hallow Remote apps your phone can open"
+    }
+   ]
+  },
+  {
+   "id": "messages",
+   "name": "Hallow Messages",
+   "short": "Messages",
+   "repo": "hallow-messages",
+   "category": "home",
+   "version": "1.0",
+   "released": "2026-12-03",
+   "tagline": "Your Android phone's texts, notifications and calls on your PC.",
+   "features": [
+    "Every conversation with names and photos, pinned ones on top, and search across every text",
+    "The thread with MMS pictures inline, sent / delivered / not sent with Retry, and links opened only when you click",
+    "Reply from the PC with a character counter - texts go out from your phone as SMS, with your number",
+    "Your phone's notifications with inline reply and Dismiss, and a notice with Decline when a call comes in",
+    "Quiet notices for new texts, never during a game"
+   ],
+   "whatsNew": [
+    "1.0: first release - conversations, search, sending, MMS pictures, phone notifications and the incoming-call notice",
+    "Plain-words help for every state: Hallow Remote not running or too old, phone not paired, Messages off, permissions",
+    "Forget everything on this PC (asks first) clears the encrypted copy - nothing on the phone is touched"
+   ],
+   "note": "Works through Hallow Remote 1.31 or newer and Remote for Android 1.8 or newer: switch on Messages on your PC in the phone app. Nothing goes to a server - only an encrypted copy stays on your PC. SMS and MMS only: Android doesn't let other apps read RCS chats, and texts sent from the PC go out as SMS.",
+   "download": "https://github.com/Dom428/hallow-messages/releases/latest/download/Hallow.Messages.zip",
+   "asset": "Hallow.Messages.zip",
+   "source": "https://github.com/Dom428/hallow-messages",
+   "icon": "img/icons/messages.png",
+   "shots": [
+    {
+     "src": "img/shots/messages-0.png",
+     "light": "img/shots/messages-0-light.png",
+     "alt": "Hallow Messages with made-up conversations and a picture message"
     }
    ]
   },
