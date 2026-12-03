@@ -1215,8 +1215,8 @@
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.27",
-   "released": "2026-12-02",
+   "version": "1.28",
+   "released": "2026-12-03",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
     "A checklist of every Hallow app with what it does",
@@ -1226,10 +1226,10 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.28: Hallow Messages and Hallow Calculator in the list",
     "1.27: Hallow NAS and Hallow Printer are in the list",
     "1.26: choose to start Hallow Updates with Windows when you install it",
-    "1.25: Hallow Photos is in the list - uninstalling it never touches your photos or your NAS copy",
-    "1.24: open, uninstall and start-with-Windows per app, grouped like Hallow Hub"
+    "1.25: Hallow Photos is in the list - uninstalling it never touches your photos or your NAS copy"
    ],
    "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
    "asset": "Hallow.Setup.zip",
