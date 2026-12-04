@@ -505,8 +505,8 @@
    "short": "VPN",
    "repo": "hallow-vpn",
    "category": "security",
-   "version": "1.7",
-   "released": "2026-12-03",
+   "version": "1.7.1",
+   "released": "2026-12-04",
    "tagline": "A game-aware VPN client for your NordVPN subscription.",
    "features": [
     "Uses Windows' own IKEv2 client, or NordLynx through WireGuard",
@@ -516,10 +516,10 @@
     "No NordVPN app needed"
    ],
    "whatsNew": [
+    "1.7.1: the map page fills the whole window, and you can pick a country by clicking its dot on the map",
     "1.7: a real VPN home - a world map with your server, one big Connect button, search all locations, recents and statistics",
     "1.6: Threat protection adds a family filter (ads, trackers, malware and adult sites)",
-    "Malware only: pick Quad9 or Cloudflare",
-    "Custom: your own DNS service (NextDNS, Control D or any resolver), with Test it"
+    "Malware only: pick Quad9 or Cloudflare"
    ],
    "download": "https://github.com/Dom428/hallow-vpn/releases/latest/download/Hallow.VPN.zip",
    "asset": "Hallow.VPN.zip",
