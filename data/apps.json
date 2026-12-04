@@ -1182,8 +1182,8 @@
    "short": "Calculator",
    "repo": "hallow-calculator",
    "category": "tools",
-   "version": "1.0",
-   "released": "2026-12-03",
+   "version": "1.1",
+   "released": "2026-12-04",
    "tagline": "An exact calculator that also understands 12% of 84, 3h 20m + 45m and 5 km in miles.",
    "features": [
     "Exact decimal maths (0.1 + 0.2 = 0.3), percent the way people mean it and clear errors in words",
@@ -1193,6 +1193,7 @@
     "A small always-on-top mini window (F2), with its global hotkey off by default"
    ],
    "whatsNew": [
+    "1.1: Start with Windows - ready in the tray at sign-in, with the mini-window hotkey switched on",
     "1.0: first release - Calculator, Programmer, Date, Gamer tools and Units, the history tape and the mini window",
     "Currency uses the European Central Bank's daily rates - only when you turn it on, at most once a day, then offline",
     "Hallow Calculator for Android 1.0: the same engine rules and test cases on your phone"
