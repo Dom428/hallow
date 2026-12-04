@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.37",
-   "released": "2026-12-01",
+   "version": "2.38",
+   "released": "2026-12-03",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.38: player counts, Steam review scores, server status, anti-cheat badges, per-game launch options and wishlist price watch",
     "2.37: warns when OneDrive is your only copy of Keys or Financials outside the PC, and a Backups summary",
     "2.36: screenshots and clips per game, an Up next queue, a monthly recap and Year in review, break reminders, Library cleanup",
-    "2.35: itch.io, Amazon and Rockstar games, logos and backgrounds, edit several games at once, Back up saves, Share my library, Compact layout",
-    "2.34: Steam achievements, how long to beat, playtime by day, and Store games done properly"
+    "2.35: itch.io, Amazon and Rockstar games, logos and backgrounds, edit several games at once, Back up saves, Share my library, Compact layout"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -505,8 +505,8 @@
    "short": "VPN",
    "repo": "hallow-vpn",
    "category": "security",
-   "version": "1.6",
-   "released": "2026-11-29",
+   "version": "1.7",
+   "released": "2026-12-03",
    "tagline": "A game-aware VPN client for your NordVPN subscription.",
    "features": [
     "Uses Windows' own IKEv2 client, or NordLynx through WireGuard",
@@ -516,10 +516,10 @@
     "No NordVPN app needed"
    ],
    "whatsNew": [
+    "1.7: a real VPN home - a world map with your server, one big Connect button, search all locations, recents and statistics",
     "1.6: Threat protection adds a family filter (ads, trackers, malware and adult sites)",
     "Malware only: pick Quad9 or Cloudflare",
-    "Custom: your own DNS service (NextDNS, Control D or any resolver), with Test it",
-    "1.5: plain names for each choice, with the independent filter marked Recommended"
+    "Custom: your own DNS service (NextDNS, Control D or any resolver), with Test it"
    ],
    "download": "https://github.com/Dom428/hallow-vpn/releases/latest/download/Hallow.VPN.zip",
    "asset": "Hallow.VPN.zip",
@@ -827,8 +827,8 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.16",
-   "released": "2026-11-30",
+   "version": "1.16.1",
+   "released": "2026-12-03",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
     "Every connection locked to your VPN; stops within a second if it drops",
@@ -838,6 +838,7 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
+    "1.16.1: press Delete to remove the selected torrent (it asks first), Shift+Delete with its files",
     "1.16: torrents on the phone with Hallow Remote 1.27 - see a torrent's details, remove it or add a .torrent file",
     "Removed files go to your PC's Recycle Bin, never deleted for good; a new torrent still waits for the VPN",
     "1.15: Hallow Files can show each download's state on the file - read-only, and it stays on your PC"
