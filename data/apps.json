@@ -1251,8 +1251,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.31",
-   "released": "2026-12-03",
+   "version": "1.31.1",
+   "released": "2026-12-04",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1262,10 +1262,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.31.1: group texts for Hallow Messages - member names, senders, and replies to the whole group",
     "1.31: your texts on the PC - passes your phone's messages, notifications and calls to Hallow Messages (switch on Messages in both apps)",
     "1.30: Hallow Clock on your phone - a notice when a timer, alarm or reminder rings",
-    "1.29: Hallow Tasks on your phone - what's slowing your PC, close Not responding apps, Game boost (closing is off until you turn it on)",
-    "1.28: pages between your phone and Hallow Browser - share a page to open it on the PC, or Send to phone"
+    "1.29: Hallow Tasks on your phone - what's slowing your PC, close Not responding apps, Game boost (closing is off until you turn it on)"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1293,8 +1293,8 @@
    "short": "Messages",
    "repo": "hallow-messages",
    "category": "home",
-   "version": "1.0",
-   "released": "2026-12-03",
+   "version": "1.1",
+   "released": "2026-12-04",
    "tagline": "Your Android phone's texts, notifications and calls on your PC.",
    "features": [
     "Every conversation with names and photos, pinned ones on top, and search across every text",
@@ -1304,6 +1304,7 @@
     "Quiet notices for new texts, never during a game"
    ],
    "whatsNew": [
+    "1.1: pop-ups for new texts with a quick reply (quiet during fullscreen games), and group texts with names and who sent each text",
     "1.0: first release - conversations, search, sending, MMS pictures, phone notifications and the incoming-call notice",
     "Plain-words help for every state: Hallow Remote not running or too old, phone not paired, Messages off, permissions",
     "Forget everything on this PC (asks first) clears the encrypted copy - nothing on the phone is touched"
