@@ -584,8 +584,8 @@
    "short": "Files",
    "repo": "hallow-files",
    "category": "files",
-   "version": "1.8",
-   "released": "2026-11-29",
+   "version": "1.9",
+   "released": "2026-12-05",
    "tagline": "A faster file manager for Windows 11.",
    "features": [
     "Tabs, a dual pane and sessions that come back",
@@ -595,10 +595,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.9: On Gloam badges - see which downloaded movies and episodes are already on your Emby / Gloam library, and in what quality",
     "1.8: sort by date like Explorer, with Today / Yesterday / Last week groups that fold",
     "Keep folders on top: automatic, always or never - remembered per folder",
-    "Hallow Torrents downloads show their state on the file (needs Torrents 1.15)",
-    "1.7: Extract to, tag names, folder mirror and network locations"
+    "Hallow Torrents downloads show their state on the file (needs Torrents 1.15)"
    ],
    "download": "https://github.com/Dom428/hallow-files/releases/latest/download/Hallow.Files.zip",
    "asset": "Hallow.Files.zip",
