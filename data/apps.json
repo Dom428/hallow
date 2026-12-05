@@ -1371,8 +1371,8 @@
    "short": "NAS",
    "repo": "hallow-nas",
    "category": "home",
-   "version": "1.1",
-   "released": "2026-12-02",
+   "version": "1.2",
+   "released": "2026-12-05",
    "tagline": "Your NAS's health and the Hallow services on it, in one window.",
    "features": [
     "Storage per volume, drive health, CPU, memory, temperature and uptime at a glance",
@@ -1382,6 +1382,7 @@
     "Signs in with an SSH key only and runs every command through a short allow-list"
    ],
    "whatsNew": [
+    "1.2: CPU / memory / network and container graphs, storage with a full-around date, alerts centre, live container logs, tidy old update copies - with agent 1.1 and NAS for Android 1.1",
     "1.1: phone access - installs the Hallow NAS agent on your NAS and pairs Hallow NAS for Android with a one-time code",
     "A Docker page for every container, with a protected list that phones respect too",
     "1.0: first release - Overview, Services with update and roll back, Backups and tray alerts"
