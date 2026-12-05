@@ -1149,8 +1149,8 @@
    "short": "Printer",
    "repo": "hallow-printer",
    "category": "tools",
-   "version": "1.0",
-   "released": "2026-12-02",
+   "version": "1.1",
+   "released": "2026-12-05",
    "tagline": "Your printers without the maker's app or an account.",
    "features": [
     "Every printer in plain words, with duplicate \"(Copy 1)\" queues cleaned up safely",
@@ -1160,6 +1160,7 @@
     "Scan to one PDF or to JPG / PNG, with straighten and crop"
    ],
    "whatsNew": [
+    "1.1: start with Windows in the tray, ink history with a runs-out date, multi-page scans to PDF, print files with a preview, tidy up duplicate printers, print history",
     "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning",
     "Quiet low-ink and out-of-paper notices in the tray, never during a game",
     "Asks before every change, with one Windows admin prompt only when Windows needs it"
