@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.38",
-   "released": "2026-12-03",
+   "version": "2.38.1",
+   "released": "2026-12-05",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.38.1: keeps 24 hours of player counts for your favourite and most-played games, for the new chart on Hub for Android 1.2's widget",
     "2.38: player counts, Steam review scores, server status, anti-cheat badges, per-game launch options and wishlist price watch",
     "2.37: warns when OneDrive is your only copy of Keys or Financials outside the PC, and a Backups summary",
-    "2.36: screenshots and clips per game, an Up next queue, a monthly recap and Year in review, break reminders, Library cleanup",
-    "2.35: itch.io, Amazon and Rockstar games, logos and backgrounds, edit several games at once, Back up saves, Share my library, Compact layout"
+    "2.36: screenshots and clips per game, an Up next queue, a monthly recap and Year in review, break reminders, Library cleanup"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -1251,8 +1251,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.31.1",
-   "released": "2026-12-04",
+   "version": "1.31.2",
+   "released": "2026-12-05",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1262,10 +1262,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.31.2: passes Hub's player counts to Hub for Android 1.2's widget",
     "1.31.1: group texts for Hallow Messages - member names, senders, and replies to the whole group",
     "1.31: your texts on the PC - passes your phone's messages, notifications and calls to Hallow Messages (switch on Messages in both apps)",
-    "1.30: Hallow Clock on your phone - a notice when a timer, alarm or reminder rings",
-    "1.29: Hallow Tasks on your phone - what's slowing your PC, close Not responding apps, Game boost (closing is off until you turn it on)"
+    "1.30: Hallow Clock on your phone - a notice when a timer, alarm or reminder rings"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
