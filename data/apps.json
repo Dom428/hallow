@@ -1447,7 +1447,7 @@
    "short": "Email",
    "repo": "hallow-email",
    "category": "home",
-   "version": "1.8",
+   "version": "1.8.1",
    "released": "2026-12-06",
    "tagline": "A private desktop email client.",
    "features": [
@@ -1458,10 +1458,10 @@
     "An encrypted local copy for fast search"
    ],
    "whatsNew": [
+    "Fixes 1.8 closing at start for existing setups",
     "Meeting invites, shared mailboxes, server rules, colour categories, folders on this PC, mail merge",
     "Tasks, contacts sync, automatic replies, Quick Steps, Microsoft 365 work accounts, Find a time, S/MIME",
-    "Follow-ups and a Waiting for reply view, pin and mute, an Attachments view, clean up by sender, save / print / back up",
-    "1.4: a full Calendar tab - day, week, month and agenda, repeating events, reminders, invites land on it, Google / Outlook / iCloud sync, and Next up beside the inbox"
+    "Follow-ups and a Waiting for reply view, pin and mute, an Attachments view, clean up by sender, save / print / back up"
    ],
    "download": "https://github.com/Dom428/hallow-email/releases/latest/download/Hallow.Email.zip",
    "asset": "Hallow.Email.zip",
