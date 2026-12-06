@@ -1447,7 +1447,7 @@
    "short": "Email",
    "repo": "hallow-email",
    "category": "home",
-   "version": "1.9",
+   "version": "2.0",
    "released": "2026-12-06",
    "tagline": "A private desktop email client.",
    "features": [
@@ -1458,10 +1458,10 @@
     "An encrypted local copy for fast search"
    ],
    "whatsNew": [
+    "Sync between your PCs and phone, a Today page, safe start, faster big mailboxes, accessibility, moving in from other apps",
     "A lock screen, smart cards for deliveries and trips, Join meeting buttons, VIPs and Focused, Sweep, repeating emails, read aloud",
     "Fixes 1.8 closing at start for existing setups",
-    "Meeting invites, shared mailboxes, server rules, colour categories, folders on this PC, mail merge",
-    "Tasks, contacts sync, automatic replies, Quick Steps, Microsoft 365 work accounts, Find a time, S/MIME"
+    "Meeting invites, shared mailboxes, server rules, colour categories, folders on this PC, mail merge"
    ],
    "download": "https://github.com/Dom428/hallow-email/releases/latest/download/Hallow.Email.zip",
    "asset": "Hallow.Email.zip",
