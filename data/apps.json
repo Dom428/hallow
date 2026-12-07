@@ -1294,7 +1294,7 @@
    "short": "Messages",
    "repo": "hallow-messages",
    "category": "home",
-   "version": "1.2",
+   "version": "1.3",
    "released": "2026-12-07",
    "tagline": "Your Android phone's texts, notifications and calls on your PC.",
    "features": [
@@ -1305,10 +1305,10 @@
     "Quiet notices for new texts, never during a game"
    ],
    "whatsNew": [
+    "Full text history with search, scheduled texts",
     "Call from PC: Call button and dial pad",
     "1.1: pop-ups for new texts with a quick reply (quiet during fullscreen games), and group texts with names and who sent each text",
-    "1.0: first release - conversations, search, sending, MMS pictures, phone notifications and the incoming-call notice",
-    "Plain-words help for every state: Hallow Remote not running or too old, phone not paired, Messages off, permissions"
+    "1.0: first release - conversations, search, sending, MMS pictures, phone notifications and the incoming-call notice"
    ],
    "note": "Works through Hallow Remote 1.31 or newer and Remote for Android 1.8 or newer: switch on Messages on your PC in the phone app. Nothing goes to a server - only an encrypted copy stays on your PC. SMS and MMS only: Android doesn't let other apps read RCS chats, and texts sent from the PC go out as SMS.",
    "download": "https://github.com/Dom428/hallow-messages/releases/latest/download/Hallow.Messages.zip",
