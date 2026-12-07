@@ -1252,8 +1252,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.31.2",
-   "released": "2026-12-05",
+   "version": "1.32",
+   "released": "2026-12-07",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1263,10 +1263,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "Call from PC through your phone",
     "1.31.2: passes Hub's player counts to Hub for Android 1.2's widget",
     "1.31.1: group texts for Hallow Messages - member names, senders, and replies to the whole group",
-    "1.31: your texts on the PC - passes your phone's messages, notifications and calls to Hallow Messages (switch on Messages in both apps)",
-    "1.30: Hallow Clock on your phone - a notice when a timer, alarm or reminder rings"
+    "1.31: your texts on the PC - passes your phone's messages, notifications and calls to Hallow Messages (switch on Messages in both apps)"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
