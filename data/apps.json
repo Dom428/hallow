@@ -1252,7 +1252,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.34",
+   "version": "1.35",
    "released": "2026-12-08",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1263,10 +1263,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "Answer calls on your PC",
     "Torrent posters and clean names on the phone",
     "Text history, scheduled texts, phone backups",
-    "Call from PC through your phone",
-    "1.31.2: passes Hub's player counts to Hub for Android 1.2's widget"
+    "Call from PC through your phone"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
