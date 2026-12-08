@@ -432,8 +432,8 @@
    "short": "Guard",
    "repo": "hallow-guard",
    "category": "security",
-   "version": "1.11.2",
-   "released": "2026-11-29",
+   "version": "1.12",
+   "released": "2026-12-08",
    "tagline": "A friendly safety center on top of Microsoft Defender.",
    "features": [
     "One family safety score in plain words",
@@ -443,6 +443,7 @@
     "Leftover hunt and weekly reports - never weakens Defender"
    ],
    "whatsNew": [
+    "Protect a family member's phone",
     "1.11: a cleaner, calmer look matching Hallow Hub, now the default",
     "No checks, scores or protection settings changed",
     "Update prompts show full version numbers"
