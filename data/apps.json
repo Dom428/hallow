@@ -827,7 +827,7 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.17",
+   "version": "1.17.1",
    "released": "2026-12-08",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
@@ -838,10 +838,10 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
+    "Poster source prompt, instant retry",
     "Clean names, posters, grouped shows",
     "1.16.1: press Delete to remove the selected torrent (it asks first), Shift+Delete with its files",
-    "1.16: torrents on the phone with Hallow Remote 1.27 - see a torrent's details, remove it or add a .torrent file",
-    "Removed files go to your PC's Recycle Bin, never deleted for good; a new torrent still waits for the VPN"
+    "1.16: torrents on the phone with Hallow Remote 1.27 - see a torrent's details, remove it or add a .torrent file"
    ],
    "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
    "asset": "Hallow.Torrents.zip",
