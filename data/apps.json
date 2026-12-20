@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-20",
  "owner": "Dom428",
  "setup": {
   "repo": "hallow-setup",
@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.38.1",
-   "released": "2026-12-05",
+   "version": "2.42.2",
+   "released": "2026-12-20",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.42.2: The Hallow Printer card says when a cartridge printed faint or nothing (Hallow Printer 1.4 asks after a quality report or a cleaning), even when its level looks fine",
     "2.38.1: keeps 24 hours of player counts for your favourite and most-played games, for the new chart on Hub for Android 1.2's widget",
     "2.38: player counts, Steam review scores, server status, anti-cheat badges, per-game launch options and wishlist price watch",
-    "2.37: warns when OneDrive is your only copy of Keys or Financials outside the PC, and a Backups summary",
-    "2.36: screenshots and clips per game, an Up next queue, a monthly recap and Year in review, break reminders, Library cleanup"
+    "2.37: warns when OneDrive is your only copy of Keys or Financials outside the PC, and a Backups summary"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -76,8 +76,8 @@
    "short": "Mixer",
    "repo": "hallow-mixer",
    "category": "gaming",
-   "version": "3.30.2",
-   "released": "2026-11-29",
+   "version": "3.30.3",
+   "released": "2026-12-02",
    "tagline": "A per-app volume mixer with game / chat balance.",
    "features": [
     "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
@@ -87,6 +87,7 @@
     "EQ, per-app rules and a tiny mini mixer"
    ],
    "whatsNew": [
+    "3.30.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
     "3.30: a cleaner, calmer look matching Hallow Hub, with text tabs for EQ, Games, Apps and Stream",
     "Light and dark both polished",
     "Update prompts show full version numbers"
@@ -233,8 +234,8 @@
    "short": "Vault",
    "repo": "hallow-vault",
    "category": "gaming",
-   "version": "1.17.2",
-   "released": "2026-11-29",
+   "version": "1.17.3",
+   "released": "2026-12-02",
    "tagline": "Backs up your game saves - and the whole Hallow family.",
    "features": [
     "Finds saves by itself: Steam, Unity, Unreal and well-known save folders",
@@ -244,6 +245,7 @@
     "A Hallow family backup of every app's settings"
    ],
    "whatsNew": [
+    "1.17.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
     "1.17: a cleaner, calmer look with one main button: Back up everything",
     "Restoring always backs up your current saves first",
     "Update prompts show full version numbers"
@@ -270,8 +272,8 @@
    "short": "Switch",
    "repo": "hallow-switch",
    "category": "gaming",
-   "version": "1.2",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-12-20",
    "tagline": "A better Alt+Tab with live thumbnails.",
    "features": [
     "Every open window with a live thumbnail, icon and title",
@@ -281,6 +283,7 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.3: Hide apps from the switcher (Ctrl+H) and pins that survive a restart - both saved by the app's exe name only, never a window title. Settings lists them with Unhide / Unpin",
     "1.2: group windows by app (Ctrl+G) and pin favourites to the top (Ctrl+P)",
     "Recently closed: reopen an app with Ctrl+Shift+T - titles stay in memory only",
     "Update prompts show full version numbers"
@@ -311,8 +314,8 @@
    "short": "Toolkit",
    "repo": "hallow-toolkit",
    "category": "gaming",
-   "version": "5.20.1",
-   "released": "2026-11-29",
+   "version": "5.21",
+   "released": "2026-12-02",
    "tagline": "One-click tune-up, monitoring and gamer tools.",
    "features": [
     "Quick Clean-up, health report, crash detective, RAM and SSD checks",
@@ -322,6 +325,7 @@
     "Installs, opens and updates the Hallow family"
    ],
    "whatsNew": [
+    "5.21: a polished Hallow Terminal - a Hallow PowerShell (Admin) profile, accent tab colours, the Hallow icon and Cascadia font, a fast prompt with an admin marker, new hallow apps / logs / nas commands, and an opt-in 'Use in my",
     "5.20: a calmer look",
     "Fixes the Apps page and the Gaming page's \"apps to close\" list showing the wrong lists",
     "5.20.1: Hallow's own names on everyday screens; what powers it is under Tools > About"
@@ -348,8 +352,8 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.30",
-   "released": "2026-12-07",
+   "version": "1.31",
+   "released": "2026-12-17",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
     "Hallow Shield ad and tracker blocking built in",
@@ -359,10 +363,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
+    "1.31: A faster start: from launch to the first page about 0.67 s instead of 0.74 s (Brave 159 on the same PC: 0.35 s)",
     "Logos in the Hallow Keys list, 2FA on single-page steps, local devices",
     "1.29.2: the Hallow Keys list searches as you type in a username box, sign-in pages with no saved logins get a search box, and copying another site's password asks first",
-    "1.29.1: the tab flood guard - a cat on the keyboard can no longer open dozens of tabs; opening pauses after 6 quick tabs, with Close the new tabs or Keep opening",
-    "1.29: a smarter Hallow Keys list - site icons, search all logins, a menu on each login (copy, 2FA code, show in Keys, not on this site)"
+    "1.29.1: the tab flood guard - a cat on the keyboard can no longer open dozens of tabs; opening pauses after 6 quick tabs, with Close the new tabs or Keep opening"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -506,8 +510,8 @@
    "short": "VPN",
    "repo": "hallow-vpn",
    "category": "security",
-   "version": "1.7.1",
-   "released": "2026-12-04",
+   "version": "1.7.2",
+   "released": "2026-12-20",
    "tagline": "A game-aware VPN client for your NordVPN subscription.",
    "features": [
     "Uses Windows' own IKEv2 client, or NordLynx through WireGuard",
@@ -517,10 +521,10 @@
     "No NordVPN app needed"
    ],
    "whatsNew": [
+    "1.7.2: Fixed: the server ping could leave a failed connection attempt behind that turned into a crash report",
     "1.7.1: the map page fills the whole window, and you can pick a country by clicking its dot on the map",
     "1.7: a real VPN home - a world map with your server, one big Connect button, search all locations, recents and statistics",
-    "1.6: Threat protection adds a family filter (ads, trackers, malware and adult sites)",
-    "Malware only: pick Quad9 or Cloudflare"
+    "1.6: Threat protection adds a family filter (ads, trackers, malware and adult sites)"
    ],
    "download": "https://github.com/Dom428/hallow-vpn/releases/latest/download/Hallow.VPN.zip",
    "asset": "Hallow.VPN.zip",
@@ -585,8 +589,8 @@
    "short": "Files",
    "repo": "hallow-files",
    "category": "files",
-   "version": "1.9",
-   "released": "2026-12-05",
+   "version": "1.10",
+   "released": "2026-12-19",
    "tagline": "A faster file manager for Windows 11.",
    "features": [
     "Tabs, a dual pane and sessions that come back",
@@ -596,10 +600,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.10: Live On Gloam badges: a file that's Not on Gloam yet is checked again about every 30 seconds while its folder is open, so once Jellyfin has it the badge turns On Gloam by itself (with a short notice)",
     "1.9: On Gloam badges - see which downloaded movies and episodes are already on your Emby / Gloam library, and in what quality",
     "1.8: sort by date like Explorer, with Today / Yesterday / Last week groups that fold",
-    "Keep folders on top: automatic, always or never - remembered per folder",
-    "Hallow Torrents downloads show their state on the file (needs Torrents 1.15)"
+    "Keep folders on top: automatic, always or never - remembered per folder"
    ],
    "download": "https://github.com/Dom428/hallow-files/releases/latest/download/Hallow.Files.zip",
    "asset": "Hallow.Files.zip",
@@ -746,8 +750,8 @@
    "short": "Notes",
    "repo": "hallow-notes",
    "category": "files",
-   "version": "1.2.1",
-   "released": "2026-11-29",
+   "version": "1.3",
+   "released": "2026-12-20",
    "tagline": "A fast text and code editor.",
    "features": [
     "Tabs that come back next time, unsaved ones included",
@@ -757,6 +761,7 @@
     "Opens a 200 MB log in about half a second"
    ],
    "whatsNew": [
+    "1.3: Word completion: after 3 letters, words already in your open documents pop up under the caret - Tab or Enter to take one, Esc to close, Ctrl+Space any time. Turn it off in Settings > Editor. Fast on big files",
     "1.2: compare and merge - copy a change left or right, with undo",
     "13 more languages (27 in all) and your own language files",
     "Saved named macros and bookmarks with a jump list"
@@ -787,8 +792,8 @@
    "short": "Fonts",
    "repo": "hallow-fonts",
    "category": "files",
-   "version": "1.2",
-   "released": "2026-11-29",
+   "version": "1.2.1",
+   "released": "2026-12-20",
    "tagline": "A better font manager.",
    "features": [
     "Every installed font as families, in a grid of live previews",
@@ -798,6 +803,7 @@
     "Find and clean duplicates"
    ],
    "whatsNew": [
+    "1.2.1: Fixed: closing the window could make Hallow Fonts crash (and leave a crash report) instead of quitting",
     "1.2: sliders for variable font axes, with the font's named styles",
     "Search the character map by character, code or name",
     "Install and preview .woff fonts"
@@ -828,8 +834,8 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.17.1",
-   "released": "2026-12-08",
+   "version": "1.18",
+   "released": "2026-12-10",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
     "Every connection locked to your VPN; stops within a second if it drops",
@@ -839,10 +845,10 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
+    "1.18: Download finished, with its poster: a proper Windows notification with the poster, the wide banner on top when there is one, the clean name and its quality. Click it to open Hallow Torrents",
     "Poster source prompt, instant retry",
     "Clean names, posters, grouped shows",
-    "1.16.1: press Delete to remove the selected torrent (it asks first), Shift+Delete with its files",
-    "1.16: torrents on the phone with Hallow Remote 1.27 - see a torrent's details, remove it or add a .torrent file"
+    "1.16.1: press Delete to remove the selected torrent (it asks first), Shift+Delete with its files"
    ],
    "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
    "asset": "Hallow.Torrents.zip",
@@ -870,8 +876,8 @@
    "short": "Tasks",
    "repo": "hallow-tasks",
    "category": "tools",
-   "version": "1.7",
-   "released": "2026-11-30",
+   "version": "1.8.1",
+   "released": "2026-12-20",
    "tagline": "A better Task Manager.",
    "features": [
     "What's using your PC, grouped by app",
@@ -881,6 +887,7 @@
     "Never touches games or anti-cheat by itself"
    ],
    "whatsNew": [
+    "1.8.1: Fixed: text typed in the Processes and Services search boxes started far to the right instead of next to the magnifying glass",
     "1.7: from your phone with Hallow Remote 1.29 - see what's slowing your PC, close a Not responding app, start or stop Game boost",
     "Games, anti-cheat and Windows are never touched, and every close is confirmed",
     "1.6: a cleaner, calmer look matching Hallow Hub: tabs across the top, a quieter process table"
@@ -911,8 +918,8 @@
    "short": "Uninstall",
    "repo": "hallow-uninstall",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-11-30",
+   "version": "1.3.1",
+   "released": "2026-12-20",
    "tagline": "Removes apps completely, leftovers included.",
    "features": [
     "Desktop and Store apps with size, install date and last used",
@@ -922,10 +929,10 @@
     "Everything goes to the Recycle Bin; registry keys are backed up first"
    ],
    "whatsNew": [
+    "1.3.1: Fixed: closing the window could make Hallow Uninstall crash (and leave a crash report) instead of quitting",
     "1.3: a size for every app, Store app names and logos, one admin prompt for a whole batch",
     "Leftover drivers shown (show only - anti-cheat labelled and left alone)",
-    "1.2: bulk uninstall - tick several apps, review them, and they go one after another",
-    "One leftover review for all of them, and a results page that explains every failure"
+    "1.2: bulk uninstall - tick several apps, review them, and they go one after another"
    ],
    "download": "https://github.com/Dom428/hallow-uninstall/releases/latest/download/Hallow.Uninstall.zip",
    "asset": "Hallow.Uninstall.zip",
@@ -953,8 +960,8 @@
    "short": "Updates",
    "repo": "hallow-updates",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-11-30",
+   "version": "1.3.2",
+   "released": "2026-12-20",
    "tagline": "Every app update in one place.",
    "features": [
     "Uses Windows' own winget",
@@ -964,10 +971,10 @@
     "History of every update"
    ],
    "whatsNew": [
+    "1.3.2: Fixed: closing the window could make Hallow Updates crash (and leave a crash report) instead of quitting",
     "1.3: start in the tray with Windows (off by default), and Microsoft Store apps show their own icons",
     "1.2: real app icons, download sizes and release-notes links",
-    "Optional update while idle - never during a game",
-    "A reminder when an update needs a restart (it never restarts Windows for you)"
+    "Optional update while idle - never during a game"
    ],
    "download": "https://github.com/Dom428/hallow-updates/releases/latest/download/Hallow.Updates.zip",
    "asset": "Hallow.Updates.zip",
@@ -991,8 +998,8 @@
    "short": "Doctor",
    "repo": "hallow-doctor",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-11-30",
+   "version": "1.4.1",
+   "released": "2026-12-20",
    "tagline": "A crash and PC-health checkup in plain words.",
    "features": [
     "A timeline of blue screens and unexpected shutdowns",
@@ -1002,10 +1009,10 @@
     "A checklist of next steps"
    ],
    "whatsNew": [
+    "1.4.1: Fixed: closing the window could make Hallow Doctor crash (and leave a crash report) instead of quitting",
     "1.3: deeper crash reports - the crashing thread, the blamed driver's maker, version and date",
     "Old third-party drivers flagged (anti-cheat labelled, information only), hardware errors decoded, an opt-in SATA SMART read",
-    "1.2: watch mode - offers to analyse a new crash once you're signed in",
-    "Compares the new crash with earlier ones and says what changed"
+    "1.2: watch mode - offers to analyse a new crash once you're signed in"
    ],
    "download": "https://github.com/Dom428/hallow-doctor/releases/latest/download/Hallow.Doctor.zip",
    "asset": "Hallow.Doctor.zip",
@@ -1033,8 +1040,8 @@
    "short": "Display",
    "repo": "hallow-display",
    "category": "tools",
-   "version": "1.5",
-   "released": "2026-11-30",
+   "version": "1.5.1",
+   "released": "2026-12-02",
    "tagline": "Monitors done right.",
    "features": [
     "Brightness for every monitor from the tray",
@@ -1044,6 +1051,7 @@
     "Colour profiles per monitor"
    ],
    "whatsNew": [
+    "1.5.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
     "1.5: colour temperature follows the sun, smooth fades, your own sun curve per monitor, and the room's light sensor",
     "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds (beta)",
     "A new HDR page with an HDR switch and a calibration guide"
@@ -1070,8 +1078,8 @@
    "short": "Net",
    "repo": "hallow-net",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-11-30",
+   "version": "1.4",
+   "released": "2026-12-20",
    "tagline": "What your connection is really doing.",
    "features": [
     "Live download and upload per adapter",
@@ -1081,10 +1089,10 @@
     "Alerts that never pop up over a game"
    ],
    "whatsNew": [
+    "1.4: Check under load (bufferbloat): start a big download yourself, click Check under load, and Hallow Net shows how much your ping rises - graded A to F - and whether it's your home network or the internet line",
     "1.3: an opt-in per-app history, and a best guess at your game's match server without the admin helper",
     "1.2: ping history per game, with the worst time of day",
-    "Optional upload limits per app (beta)",
-    "A shareable connection report without IPs, network or PC names"
+    "Optional upload limits per app (beta)"
    ],
    "download": "https://github.com/Dom428/hallow-net/releases/latest/download/Hallow.Net.zip",
    "asset": "Hallow.Net.zip",
@@ -1108,8 +1116,8 @@
    "short": "Clock",
    "repo": "hallow-clock",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-11-30",
+   "version": "1.4",
+   "released": "2026-12-20",
    "tagline": "Timers, alarms and reminders that work around your games.",
    "features": [
     "As many named timers as you like",
@@ -1119,10 +1127,10 @@
     "World clocks"
    ],
    "whatsNew": [
+    "1.4: Undo after deleting a timer, alarm or reminder (8 seconds, or Ctrl+Z). More ways to say when: in the morning / afternoon / evening, tomorrow morning, friday evening, next week, on 3 Dec at 9, on 24 December",
     "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play",
     "1.2: edit timers, alarms and reminders in place",
-    "A sound per alarm with Preview, and an optional gentle wake",
-    "Quick +5 / +10 / +15 minute timers from the tray and Hub"
+    "A sound per alarm with Preview, and an optional gentle wake"
    ],
    "download": "https://github.com/Dom428/hallow-clock/releases/latest/download/Hallow.Clock.zip",
    "asset": "Hallow.Clock.zip",
@@ -1150,8 +1158,8 @@
    "short": "Printer",
    "repo": "hallow-printer",
    "category": "tools",
-   "version": "1.1",
-   "released": "2026-12-05",
+   "version": "1.4",
+   "released": "2026-12-20",
    "tagline": "Your printers without the maker's app or an account.",
    "features": [
     "Every printer in plain words, with duplicate \"(Copy 1)\" queues cleaned up safely",
@@ -1161,10 +1169,10 @@
     "Scan to one PDF or to JPG / PNG, with straighten and crop"
    ],
    "whatsNew": [
+    "1.4: After a print quality report or a cleaning, the Ink and paper card asks how the page came out",
     "1.1: start with Windows in the tray, ink history with a runs-out date, multi-page scans to PDF, print files with a preview, tidy up duplicate printers, print history",
     "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning",
-    "Quiet low-ink and out-of-paper notices in the tray, never during a game",
-    "Asks before every change, with one Windows admin prompt only when Windows needs it"
+    "Quiet low-ink and out-of-paper notices in the tray, never during a game"
    ],
    "download": "https://github.com/Dom428/hallow-printer/releases/latest/download/Hallow.Printer.zip",
    "asset": "Hallow.Printer.zip",
@@ -1184,8 +1192,8 @@
    "short": "Calculator",
    "repo": "hallow-calculator",
    "category": "tools",
-   "version": "1.2",
-   "released": "2026-12-05",
+   "version": "1.3",
+   "released": "2026-12-20",
    "tagline": "An exact calculator that also understands 12% of 84, 3h 20m + 45m and 5 km in miles.",
    "features": [
     "Exact decimal maths (0.1 + 0.2 = 0.3), percent the way people mean it and clear errors in words",
@@ -1195,10 +1203,10 @@
     "A small always-on-top mini window (F2), with its global hotkey off by default"
    ],
    "whatsNew": [
+    "1.3: Save picture / Copy picture on the graph page, and two new kinds of line: parametric (x(t) = cos(t), y(t) = sin(t)) and polar (r = cos(3θ)), with an optional range",
     "1.2: searchable history with variables, graphing, programmer mode, date maths, compound units and digit grouping, currency from rates you type - also on Android 1.1",
     "1.1: Start with Windows - ready in the tray at sign-in, with the mini-window hotkey switched on",
-    "1.0: first release - Calculator, Programmer, Date, Gamer tools and Units, the history tape and the mini window",
-    "Currency uses the European Central Bank's daily rates - only when you turn it on, at most once a day, then offline"
+    "1.0: first release - Calculator, Programmer, Date, Gamer tools and Units, the history tape and the mini window"
    ],
    "note": "The phone side, Hallow Calculator for Android (open source: Dom428/hallow-calculator-android), is installed through Hallow Hub for Android from your own PC.",
    "download": "https://github.com/Dom428/hallow-calculator/releases/latest/download/Hallow.Calculator.zip",
@@ -1253,8 +1261,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.36",
-   "released": "2026-12-08",
+   "version": "1.38",
+   "released": "2026-12-19",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1264,10 +1272,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed",
     "Pictures and contacts for Hallow Messages",
     "Answer calls on your PC",
-    "Torrent posters and clean names on the phone",
-    "Text history, scheduled texts, phone backups"
+    "Torrent posters and clean names on the phone"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1295,8 +1303,8 @@
    "short": "Messages",
    "repo": "hallow-messages",
    "category": "home",
-   "version": "1.5",
-   "released": "2026-12-08",
+   "version": "1.6.1",
+   "released": "2026-12-20",
    "tagline": "Your Android phone's texts, notifications and calls on your PC.",
    "features": [
     "Every conversation with names and photos, pinned ones on top, and search across every text",
@@ -1306,10 +1314,10 @@
     "Quiet notices for new texts, never during a game"
    ],
    "whatsNew": [
+    "1.6.1: Fixed: closing the window could make Hallow Messages crash (and leave a crash report) instead of quitting",
     "Send pictures from your PC, pick from your phone's contacts",
     "Answer calls on your PC",
-    "Full text history with search, scheduled texts",
-    "Call from PC: Call button and dial pad"
+    "Full text history with search, scheduled texts"
    ],
    "note": "Works through Hallow Remote 1.31 or newer and Remote for Android 1.8 or newer: switch on Messages on your PC in the phone app. Nothing goes to a server - only an encrypted copy stays on your PC. SMS and MMS only: Android doesn't let other apps read RCS chats, and texts sent from the PC go out as SMS.",
    "download": "https://github.com/Dom428/hallow-messages/releases/latest/download/Hallow.Messages.zip",
@@ -1330,8 +1338,8 @@
    "short": "Photos",
    "repo": "hallow-photos",
    "category": "home",
-   "version": "1.1",
-   "released": "2026-11-30",
+   "version": "1.1.1",
+   "released": "2026-12-02",
    "tagline": "Private photo and video backup from your phone to your own PC.",
    "features": [
     "New photos and videos from your Android phone go to this PC by themselves - no cloud, no account",
@@ -1341,6 +1349,7 @@
     "Phones send through Hallow Remote, the private link they already use"
    ],
    "whatsNew": [
+    "1.1.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
     "1.1: turn a photo left or right - lossless, the file itself is never changed",
     "Delete sends a photo to the Recycle Bin, with Undo - nothing is ever deleted for good",
     "1.0: first release - backup from Hallow Photos for Android, a timeline, albums and Copy to NAS"
@@ -1372,8 +1381,8 @@
    "short": "NAS",
    "repo": "hallow-nas",
    "category": "home",
-   "version": "1.2",
-   "released": "2026-12-05",
+   "version": "1.3",
+   "released": "2026-12-20",
    "tagline": "Your NAS's health and the Hallow services on it, in one window.",
    "features": [
     "Storage per volume, drive health, CPU, memory, temperature and uptime at a glance",
@@ -1383,10 +1392,10 @@
     "Signs in with an SSH key only and runs every command through a short allow-list"
    ],
    "whatsNew": [
+    "1.3: Graphs for drive temperature (Overview, with the 60 °C hot line) and the Hallow services' response times (Services, with gaps where a service was down) - 24 hours or 7 days, kept on this PC only",
     "1.2: CPU / memory / network and container graphs, storage with a full-around date, alerts centre, live container logs, tidy old update copies - with agent 1.1 and NAS for Android 1.1",
     "1.1: phone access - installs the Hallow NAS agent on your NAS and pairs Hallow NAS for Android with a one-time code",
-    "A Docker page for every container, with a protected list that phones respect too",
-    "1.0: first release - Overview, Services with update and roll back, Backups and tray alerts"
+    "A Docker page for every container, with a protected list that phones respect too"
    ],
    "note": "The phone side, Hallow NAS for Android (open source: Dom428/hallow-nas-android), is installed through Hallow Hub for Android from your own PC. Made for UGREEN NASes (UGOS Pro); works with any NAS with SSH and Docker.",
    "download": "https://github.com/Dom428/hallow-nas/releases/latest/download/Hallow.NAS.zip",
@@ -1532,8 +1541,8 @@
    "short": "Assist",
    "repo": "hallow-assist",
    "category": "home",
-   "version": "1.15",
-   "released": "2026-11-30",
+   "version": "1.15.1",
+   "released": "2026-12-02",
    "tagline": "Remote help for friends and family.",
    "features": [
     "See and control a PC only after the other person clicks Allow",
@@ -1543,6 +1552,7 @@
     "Chat, files, sound and recording"
    ],
    "whatsNew": [
+    "1.15.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
     "1.15: help with someone's phone - Hallow Assist for Android 1.3's Get help shows you their screen",
     "View-only: you chat, and a click on their screen tells them where to look - never recorded",
     "1.14: ready for Hallow Assist for Android - help someone, or reach your own PCs, from your phone"
