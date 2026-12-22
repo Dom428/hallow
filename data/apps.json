@@ -273,8 +273,8 @@
    "short": "Switch",
    "repo": "hallow-switch",
    "category": "gaming",
-   "version": "1.3",
-   "released": "2026-12-20",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "A better Alt+Tab with live thumbnails.",
    "features": [
     "Every open window with a live thumbnail, icon and title",
@@ -284,10 +284,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.4: Same-app cycling, close every window of an app, and move a window to another display",
     "1.3: Hide apps from the switcher (Ctrl+H) and pins that survive a restart - both saved by the app's exe name only, never a window title. Settings lists them with Unhide / Unpin",
     "1.2: group windows by app (Ctrl+G) and pin favourites to the top (Ctrl+P)",
-    "Recently closed: reopen an app with Ctrl+Shift+T - titles stay in memory only",
-    "Update prompts show full version numbers"
+    "Recently closed: reopen an app with Ctrl+Shift+T - titles stay in memory only"
    ],
    "download": "https://github.com/Dom428/hallow-switch/releases/latest/download/Hallow.Switch.zip",
    "asset": "Hallow.Switch.zip",
@@ -590,8 +590,8 @@
    "short": "Files",
    "repo": "hallow-files",
    "category": "files",
-   "version": "1.10",
-   "released": "2026-12-19",
+   "version": "1.11",
+   "released": "2026-12-22",
    "tagline": "A faster file manager for Windows 11.",
    "features": [
     "Tabs, a dual pane and sessions that come back",
@@ -601,10 +601,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.11: Search inside files, zips you can change, and a short right-click menu first",
     "1.10: Live On Gloam badges: a file that's Not on Gloam yet is checked again about every 30 seconds while its folder is open, so once Jellyfin has it the badge turns On Gloam by itself (with a short notice)",
     "1.9: On Gloam badges - see which downloaded movies and episodes are already on your Emby / Gloam library, and in what quality",
-    "1.8: sort by date like Explorer, with Today / Yesterday / Last week groups that fold",
-    "Keep folders on top: automatic, always or never - remembered per folder"
+    "1.8: sort by date like Explorer, with Today / Yesterday / Last week groups that fold"
    ],
    "download": "https://github.com/Dom428/hallow-files/releases/latest/download/Hallow.Files.zip",
    "asset": "Hallow.Files.zip",
@@ -632,8 +632,8 @@
    "short": "Find",
    "repo": "hallow-find",
    "category": "files",
-   "version": "1.4",
-   "released": "2026-11-29",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Instant search for every file on your PC.",
    "features": [
     "Every file and folder as you type, on Alt+Space",
@@ -643,6 +643,7 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.5: Folder sizes, wildcards inside words, and recently opened files rank higher",
     "1.4: search inside Word, Excel, PowerPoint and PDF files",
     "Save a search with Ctrl+S and pin your favourites",
     "Recent searches (can be turned off)"
@@ -673,8 +674,8 @@
    "short": "Capture",
    "repo": "hallow-capture",
    "category": "files",
-   "version": "1.4.2",
-   "released": "2026-11-29",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Better screenshots and a private clipboard history.",
    "features": [
     "Region, window, screen, scrolling and delayed captures",
@@ -684,6 +685,7 @@
     "A clipboard history that stays private on this PC"
    ],
    "whatsNew": [
+    "1.5: Quick cut without re-encoding, pick the sound devices, and sideways scrolling capture",
     "1.4: recordings up to 30 s, 1 min, 5 min or no limit, with optional sound; trim and save as MP4 or GIF",
     "Editor: a highlight box and text labels",
     "Scrolling capture gets a Stop bar"
@@ -714,8 +716,8 @@
    "short": "Paint",
    "repo": "hallow-paint",
    "category": "files",
-   "version": "1.3.2",
-   "released": "2026-11-29",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "A better MS Paint, with layers.",
    "features": [
     "Layers with blend modes and opacity",
@@ -725,6 +727,7 @@
     "One small exe, light and dark"
    ],
    "whatsNew": [
+    "1.4: Tabs and a start page, WebP / HEIC / AVIF through Windows' codecs, and Print",
     "1.3: free transform (Ctrl+T) and soft selections",
     "Gradient, smudge and recolour tools, and pen pressure",
     "A History panel to jump to any step"
@@ -751,8 +754,8 @@
    "short": "Notes",
    "repo": "hallow-notes",
    "category": "files",
-   "version": "1.3",
-   "released": "2026-12-20",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "A fast text and code editor.",
    "features": [
     "Tabs that come back next time, unsaved ones included",
@@ -762,10 +765,10 @@
     "Opens a 200 MB log in about half a second"
    ],
    "whatsNew": [
+    "1.4: More encodings, bookmark tools, and Print with a preview",
     "1.3: Word completion: after 3 letters, words already in your open documents pop up under the caret - Tab or Enter to take one, Esc to close, Ctrl+Space any time. Turn it off in Settings > Editor. Fast on big files",
     "1.2: compare and merge - copy a change left or right, with undo",
-    "13 more languages (27 in all) and your own language files",
-    "Saved named macros and bookmarks with a jump list"
+    "13 more languages (27 in all) and your own language files"
    ],
    "download": "https://github.com/Dom428/hallow-notes/releases/latest/download/Hallow.Notes.zip",
    "asset": "Hallow.Notes.zip",
@@ -793,8 +796,8 @@
    "short": "Fonts",
    "repo": "hallow-fonts",
    "category": "files",
-   "version": "1.2.1",
-   "released": "2026-12-20",
+   "version": "1.3",
+   "released": "2026-12-22",
    "tagline": "A better font manager.",
    "features": [
     "Every installed font as families, in a grid of live previews",
@@ -804,10 +807,10 @@
     "Find and clean duplicates"
    ],
    "whatsNew": [
+    "1.3: Preview fonts that aren't installed, and a specimen sheet as a PDF",
     "1.2.1: Fixed: closing the window could make Hallow Fonts crash (and leave a crash report) instead of quitting",
     "1.2: sliders for variable font axes, with the font's named styles",
-    "Search the character map by character, code or name",
-    "Install and preview .woff fonts"
+    "Search the character map by character, code or name"
    ],
    "download": "https://github.com/Dom428/hallow-fonts/releases/latest/download/Hallow.Fonts.zip",
    "asset": "Hallow.Fonts.zip",
@@ -1041,8 +1044,8 @@
    "short": "Display",
    "repo": "hallow-display",
    "category": "tools",
-   "version": "1.5.1",
-   "released": "2026-12-02",
+   "version": "1.6",
+   "released": "2026-12-22",
    "tagline": "Monitors done right.",
    "features": [
     "Brightness for every monitor from the tray",
@@ -1052,10 +1055,10 @@
     "Colour profiles per monitor"
    ],
    "whatsNew": [
+    "1.6: Switch a monitor's input from the flyout or a hotkey (it asks first), and evening colour per monitor",
     "1.5.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
     "1.5: colour temperature follows the sun, smooth fades, your own sun curve per monitor, and the room's light sensor",
-    "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds (beta)",
-    "A new HDR page with an HDR switch and a calibration guide"
+    "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds (beta)"
    ],
    "download": "https://github.com/Dom428/hallow-display/releases/latest/download/Hallow.Display.zip",
    "asset": "Hallow.Display.zip",
@@ -1117,8 +1120,8 @@
    "short": "Clock",
    "repo": "hallow-clock",
    "category": "tools",
-   "version": "1.4",
-   "released": "2026-12-20",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Timers, alarms and reminders that work around your games.",
    "features": [
     "As many named timers as you like",
@@ -1128,10 +1131,10 @@
     "World clocks"
    ],
    "whatsNew": [
+    "1.5: A Missed list, and more sentences like \"friday next week\"",
     "1.4: Undo after deleting a timer, alarm or reminder (8 seconds, or Ctrl+Z). More ways to say when: in the morning / afternoon / evening, tomorrow morning, friday evening, next week, on 3 Dec at 9, on 24 December",
     "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play",
-    "1.2: edit timers, alarms and reminders in place",
-    "A sound per alarm with Preview, and an optional gentle wake"
+    "1.2: edit timers, alarms and reminders in place"
    ],
    "download": "https://github.com/Dom428/hallow-clock/releases/latest/download/Hallow.Clock.zip",
    "asset": "Hallow.Clock.zip",
