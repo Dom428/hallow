@@ -395,8 +395,8 @@
    "short": "Keys",
    "repo": "hallow-keys",
    "category": "security",
-   "version": "2.32",
-   "released": "2026-12-07",
+   "version": "2.33",
+   "released": "2026-12-22",
    "tagline": "A personal password manager for Windows.",
    "features": [
     "An encrypted vault on your PC: logins, passkeys, notes, cards, documents",
@@ -406,10 +406,10 @@
     "Sync through your own folder - and edit from your phone with Hallow Keys for Android"
    ],
    "whatsNew": [
+    "2.33: Folder colours and icons, and the order of your own fields, set from the phone",
     "Logos in every autofill list, 2FA codes filled automatically (NAS too), masked emails",
     "2.31: \"Not on this site\" marks made on your phone sync to your PCs too, and app marks show on a login",
-    "2.30: Hallow Browser can search all your logins (names only, never passwords), fill one from another site after you confirm, and Not on this site",
-    "2.26.2: a redesigned Authenticator - site icons, big codes with Copy, a countdown ring, favourites, a real Hide codes switch"
+    "2.30: Hallow Browser can search all your logins (names only, never passwords), fill one from another site after you confirm, and Not on this site"
    ],
    "download": "https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip",
    "asset": "Hallow.Keys.zip",
@@ -550,8 +550,8 @@
    "short": "Authenticator",
    "repo": "hallow-authenticator",
    "category": "security",
-   "version": "1.1",
-   "released": "2026-11-23",
+   "version": "1.2",
+   "released": "2026-12-22",
    "tagline": "Your 2FA codes on your phone.",
    "features": [
     "A replacement for Microsoft Authenticator, delivered by Hallow Remote",
@@ -561,6 +561,7 @@
     "Steam Guard codes too"
    ],
    "whatsNew": [
+    "1.2: Put your accounts in your own order, and a countdown after copying a code",
     "1.1: protected storage, so the phone doesn't clear your codes when it runs low on space",
     "Backup reminders and automatic encrypted backup to your PC"
    ],
@@ -1266,7 +1267,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.39",
+   "version": "1.40",
    "released": "2026-12-22",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1277,10 +1278,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.40: Ships the new phone apps: Remote for Android 1.18, Authenticator 1.2 and a fresh Hub catalog",
     "1.39: Guard's threat names on the phone, and stale Assist dots shown grey",
     "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed",
-    "Pictures and contacts for Hallow Messages",
-    "Answer calls on your PC"
+    "Pictures and contacts for Hallow Messages"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1585,8 +1586,8 @@
    "short": "Places",
    "repo": "hallow-places",
    "category": "home",
-   "version": "1.4",
-   "released": "2026-12-05",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Private family location sharing on your own server.",
    "features": [
     "Like Life360, but self-hosted on your NAS",
@@ -1596,10 +1597,10 @@
     "For families who know and agree - never covert"
    ],
    "whatsNew": [
+    "1.5: The family can add, move and rename shared Places from the phone",
     "1.4: Find my phone - ring a family member's phone (they can turn it off), and a weekly family summary",
     "1.3: map colours that follow light / dark, MapTiler Streets (with your free key), a family status card, clearer pins and tracks on dark maps - Places for Android 1.3 too",
-    "1.2: ready for Hallow Places for Android - OwnTracks phones keep working unchanged",
-    "Pause or hide for a while, check-ins and a day track on the phone"
+    "1.2: ready for Hallow Places for Android - OwnTracks phones keep working unchanged"
    ],
    "note": "A small server for your NAS (Docker), not a Windows app.",
    "download": "https://github.com/Dom428/hallow-places/releases/latest/download/Hallow.Places.zip",
