@@ -437,8 +437,8 @@
    "short": "Guard",
    "repo": "hallow-guard",
    "category": "security",
-   "version": "1.12",
-   "released": "2026-12-08",
+   "version": "1.13",
+   "released": "2026-12-22",
    "tagline": "A friendly safety center on top of Microsoft Defender.",
    "features": [
     "One family safety score in plain words",
@@ -448,10 +448,10 @@
     "Leftover hunt and weekly reports - never weakens Defender"
    ],
    "whatsNew": [
+    "1.13: Shares its newest threats by name with Hallow Remote",
     "Protect a family member's phone",
     "1.11: a cleaner, calmer look matching Hallow Hub, now the default",
-    "No checks, scores or protection settings changed",
-    "Update prompts show full version numbers"
+    "No checks, scores or protection settings changed"
    ],
    "download": "https://github.com/Dom428/hallow-guard/releases/latest/download/Hallow.Guard.zip",
    "asset": "Hallow.Guard.zip",
@@ -1163,8 +1163,8 @@
    "short": "Printer",
    "repo": "hallow-printer",
    "category": "tools",
-   "version": "1.4",
-   "released": "2026-12-20",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Your printers without the maker's app or an account.",
    "features": [
     "Every printer in plain words, with duplicate \"(Copy 1)\" queues cleaned up safely",
@@ -1174,10 +1174,10 @@
     "Scan to one PDF or to JPG / PNG, with straighten and crop"
    ],
    "whatsNew": [
+    "1.5: A pages-printed chart per printer, and pages per cartridge with an estimate of pages left",
     "1.4: After a print quality report or a cleaning, the Ink and paper card asks how the page came out",
     "1.1: start with Windows in the tray, ink history with a runs-out date, multi-page scans to PDF, print files with a preview, tidy up duplicate printers, print history",
-    "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning",
-    "Quiet low-ink and out-of-paper notices in the tray, never during a game"
+    "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning"
    ],
    "download": "https://github.com/Dom428/hallow-printer/releases/latest/download/Hallow.Printer.zip",
    "asset": "Hallow.Printer.zip",
@@ -1266,8 +1266,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.38",
-   "released": "2026-12-19",
+   "version": "1.39",
+   "released": "2026-12-22",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1277,10 +1277,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.39: Guard's threat names on the phone, and stale Assist dots shown grey",
     "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed",
     "Pictures and contacts for Hallow Messages",
-    "Answer calls on your PC",
-    "Torrent posters and clean names on the phone"
+    "Answer calls on your PC"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1308,8 +1308,8 @@
    "short": "Messages",
    "repo": "hallow-messages",
    "category": "home",
-   "version": "1.6.1",
-   "released": "2026-12-20",
+   "version": "1.7",
+   "released": "2026-12-22",
    "tagline": "Your Android phone's texts, notifications and calls on your PC.",
    "features": [
     "Every conversation with names and photos, pinned ones on top, and search across every text",
@@ -1319,10 +1319,10 @@
     "Quiet notices for new texts, never during a game"
    ],
    "whatsNew": [
+    "1.7: Contact photos kept in memory, so fast texting no longer reloads every photo",
     "1.6.1: Fixed: closing the window could make Hallow Messages crash (and leave a crash report) instead of quitting",
     "Send pictures from your PC, pick from your phone's contacts",
-    "Answer calls on your PC",
-    "Full text history with search, scheduled texts"
+    "Answer calls on your PC"
    ],
    "note": "Works through Hallow Remote 1.31 or newer and Remote for Android 1.8 or newer: switch on Messages on your PC in the phone app. Nothing goes to a server - only an encrypted copy stays on your PC. SMS and MMS only: Android doesn't let other apps read RCS chats, and texts sent from the PC go out as SMS.",
    "download": "https://github.com/Dom428/hallow-messages/releases/latest/download/Hallow.Messages.zip",
@@ -1386,8 +1386,8 @@
    "short": "NAS",
    "repo": "hallow-nas",
    "category": "home",
-   "version": "1.3",
-   "released": "2026-12-20",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "Your NAS's health and the Hallow services on it, in one window.",
    "features": [
     "Storage per volume, drive health, CPU, memory, temperature and uptime at a glance",
@@ -1397,10 +1397,10 @@
     "Signs in with an SSH key only and runs every command through a short allow-list"
    ],
    "whatsNew": [
+    "1.4: Hallow Places gets its own android-app folder, like Hallow Assist",
     "1.3: Graphs for drive temperature (Overview, with the 60 °C hot line) and the Hallow services' response times (Services, with gaps where a service was down) - 24 hours or 7 days, kept on this PC only",
     "1.2: CPU / memory / network and container graphs, storage with a full-around date, alerts centre, live container logs, tidy old update copies - with agent 1.1 and NAS for Android 1.1",
-    "1.1: phone access - installs the Hallow NAS agent on your NAS and pairs Hallow NAS for Android with a one-time code",
-    "A Docker page for every container, with a protected list that phones respect too"
+    "1.1: phone access - installs the Hallow NAS agent on your NAS and pairs Hallow NAS for Android with a one-time code"
    ],
    "note": "The phone side, Hallow NAS for Android (open source: Dom428/hallow-nas-android), is installed through Hallow Hub for Android from your own PC. Made for UGREEN NASes (UGOS Pro); works with any NAS with SSH and Docker.",
    "download": "https://github.com/Dom428/hallow-nas/releases/latest/download/Hallow.NAS.zip",
@@ -1421,8 +1421,8 @@
    "short": "Home",
    "repo": "hallow-home",
    "category": "home",
-   "version": "1.3.2",
-   "released": "2026-11-29",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "One private app for your smart-home and pet devices.",
    "features": [
     "Pet feeder and water fountain at a glance",
@@ -1432,6 +1432,7 @@
     "Everything goes through your own Home Assistant"
    ],
    "whatsNew": [
+    "1.4: A camera event timeline, and away on / off from other Hallow apps",
     "1.3: a cleaner, calmer look matching Hallow Hub",
     "Device cards with a clear state: Online, Check, Needs a look, Offline",
     "Update prompts show full version numbers"
@@ -1462,8 +1463,8 @@
    "short": "Email",
    "repo": "hallow-email",
    "category": "home",
-   "version": "2.2",
-   "released": "2026-12-20",
+   "version": "2.3",
+   "released": "2026-12-22",
    "tagline": "A private desktop email client.",
    "features": [
     "One inbox for every IMAP account, sorted into People, Newsletters, Receipts",
@@ -1473,10 +1474,10 @@
     "An encrypted local copy for fast search"
    ],
    "whatsNew": [
+    "2.3: PGP mail hides its subject on the way, and other people's public keys travel in Sync",
     "2.2: PGP (OpenPGP): create or import a key (Curve25519 like Proton, or RSA 4096), encrypt and sign when you send, decrypt and check signatures when you read - other people's keys come from their mail, by hand, or from their m",
     "Masked addresses in Hallow Email Sync; sync upgrade fix",
-    "Block sender, own DKIM/DMARC check, Send later while closed, calendar sharing, working hours",
-    "Sync between your PCs and phone, a Today page, safe start, faster big mailboxes, accessibility, moving in from other apps"
+    "Block sender, own DKIM/DMARC check, Send later while closed, calendar sharing, working hours"
    ],
    "download": "https://github.com/Dom428/hallow-email/releases/latest/download/Hallow.Email.zip",
    "asset": "Hallow.Email.zip",
@@ -1504,8 +1505,8 @@
    "short": "Financials",
    "repo": "hallow-financials",
    "category": "home",
-   "version": "1.4",
-   "released": "2026-12-01",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Private personal finance on your PC.",
    "features": [
     "An encrypted vault on this PC - no account, no cloud, no bank passwords",
@@ -1515,10 +1516,10 @@
     "An optional encrypted phone copy for Hallow Financials for Android (not public yet)"
    ],
    "whatsNew": [
+    "1.5: Split transactions, and pay or bills twice a month with a weekend and holiday rule",
     "1.4: automatic encrypted backups to USB or NAS, Change sync folder, Restore from a backup",
     "1.3: expenses you add on your phone (Hallow Financials for Android 1.2) come in by themselves",
-    "One that looks like a transaction already here waits for you: Add anyway or Dismiss - and every one can be undone",
-    "It never pays or moves money"
+    "One that looks like a transaction already here waits for you: Add anyway or Dismiss - and every one can be undone"
    ],
    "download": "https://github.com/Dom428/hallow-financials/releases/latest/download/Hallow.Financials.zip",
    "asset": "Hallow.Financials.zip",
