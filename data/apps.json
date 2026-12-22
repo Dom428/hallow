@@ -197,8 +197,8 @@
    "short": "Gear",
    "repo": "hallow-gear",
    "category": "gaming",
-   "version": "1.4.1",
-   "released": "2026-11-29",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "Battery and charging for your Logitech and Bluetooth gear.",
    "features": [
     "A card per device: battery, charging, wired or wireless, asleep",
@@ -208,6 +208,7 @@
     "Read-only by design: it never changes a device setting"
    ],
    "whatsNew": [
+    "1.5: Bluetooth charging state on devices that report it - read only",
     "1.4: a cleaner, calmer look matching Hallow Hub, with a slim battery bar per device",
     "A calmer 24-hour chart and low-battery pop-up",
     "1.4.1: the update check no longer offers 1.4 again"
@@ -876,8 +877,8 @@
    "short": "Tasks",
    "repo": "hallow-tasks",
    "category": "tools",
-   "version": "1.8.1",
-   "released": "2026-12-20",
+   "version": "1.9",
+   "released": "2026-12-22",
    "tagline": "A better Task Manager.",
    "features": [
     "What's using your PC, grouped by app",
@@ -887,10 +888,10 @@
     "Never touches games or anti-cheat by itself"
    ],
    "whatsNew": [
+    "1.9: Real disk bytes per process through the opt-in admin helper, shown as Disk · precise",
     "1.8.1: Fixed: text typed in the Processes and Services search boxes started far to the right instead of next to the magnifying glass",
     "1.7: from your phone with Hallow Remote 1.29 - see what's slowing your PC, close a Not responding app, start or stop Game boost",
-    "Games, anti-cheat and Windows are never touched, and every close is confirmed",
-    "1.6: a cleaner, calmer look matching Hallow Hub: tabs across the top, a quieter process table"
+    "Games, anti-cheat and Windows are never touched, and every close is confirmed"
    ],
    "download": "https://github.com/Dom428/hallow-tasks/releases/latest/download/Hallow.Tasks.zip",
    "asset": "Hallow.Tasks.zip",
@@ -1078,8 +1079,8 @@
    "short": "Net",
    "repo": "hallow-net",
    "category": "tools",
-   "version": "1.4",
-   "released": "2026-12-20",
+   "version": "1.5",
+   "released": "2026-12-22",
    "tagline": "What your connection is really doing.",
    "features": [
     "Live download and upload per adapter",
@@ -1089,10 +1090,10 @@
     "Alerts that never pop up over a game"
    ],
    "whatsNew": [
+    "1.5: Upload bufferbloat beside the download grade, check-under-load results kept across restarts, the IPv6 target on IPv6-only networks, and buttons on the after-game notice",
     "1.4: Check under load (bufferbloat): start a big download yourself, click Check under load, and Hallow Net shows how much your ping rises - graded A to F - and whether it's your home network or the internet line",
     "1.3: an opt-in per-app history, and a best guess at your game's match server without the admin helper",
-    "1.2: ping history per game, with the worst time of day",
-    "Optional upload limits per app (beta)"
+    "1.2: ping history per game, with the worst time of day"
    ],
    "download": "https://github.com/Dom428/hallow-net/releases/latest/download/Hallow.Net.zip",
    "asset": "Hallow.Net.zip",
