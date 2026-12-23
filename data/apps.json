@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.42.2",
-   "released": "2026-12-20",
+   "version": "2.43",
+   "released": "2026-12-22",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.43: Cards and tray show battery time left, the sleep timer and today's focus",
     "2.42.2: The Hallow Printer card says when a cartridge printed faint or nothing (Hallow Printer 1.4 asks after a quality report or a cleaning), even when its level looks fine",
     "2.38.1: keeps 24 hours of player counts for your favourite and most-played games, for the new chart on Hub for Android 1.2's widget",
-    "2.38: player counts, Steam review scores, server status, anti-cheat badges, per-game launch options and wishlist price watch",
-    "2.37: warns when OneDrive is your only copy of Keys or Financials outside the PC, and a Backups summary"
+    "2.38: player counts, Steam review scores, server status, anti-cheat badges, per-game launch options and wishlist price watch"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -635,7 +635,7 @@
    "short": "Find",
    "repo": "hallow-find",
    "category": "files",
-   "version": "1.5",
+   "version": "1.6",
    "released": "2026-12-22",
    "tagline": "Instant search for every file on your PC.",
    "features": [
@@ -646,10 +646,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.6: Faster start, faster regex, old Word and Excel files, Rename and multi-select",
     "1.5: Folder sizes, wildcards inside words, and recently opened files rank higher",
     "1.4: search inside Word, Excel, PowerPoint and PDF files",
-    "Save a search with Ctrl+S and pin your favourites",
-    "Recent searches (can be turned off)"
+    "Save a search with Ctrl+S and pin your favourites"
    ],
    "download": "https://github.com/Dom428/hallow-find/releases/latest/download/Hallow.Find.zip",
    "asset": "Hallow.Find.zip",
@@ -677,7 +677,7 @@
    "short": "Capture",
    "repo": "hallow-capture",
    "category": "files",
-   "version": "1.5",
+   "version": "1.6",
    "released": "2026-12-22",
    "tagline": "Better screenshots and a private clipboard history.",
    "features": [
@@ -688,10 +688,10 @@
     "A clipboard history that stays private on this PC"
    ],
    "whatsNew": [
+    "1.6: Frame-exact trim, recordings that follow your headset, other screenshot folders",
     "1.5: Quick cut without re-encoding, pick the sound devices, and sideways scrolling capture",
     "1.4: recordings up to 30 s, 1 min, 5 min or no limit, with optional sound; trim and save as MP4 or GIF",
-    "Editor: a highlight box and text labels",
-    "Scrolling capture gets a Stop bar"
+    "Editor: a highlight box and text labels"
    ],
    "download": "https://github.com/Dom428/hallow-capture/releases/latest/download/Hallow.Capture.zip",
    "asset": "Hallow.Capture.zip",
@@ -719,7 +719,7 @@
    "short": "Paint",
    "repo": "hallow-paint",
    "category": "files",
-   "version": "1.4",
+   "version": "1.5",
    "released": "2026-12-22",
    "tagline": "A better MS Paint, with layers.",
    "features": [
@@ -730,10 +730,10 @@
     "One small exe, light and dark"
    ],
    "whatsNew": [
+    "1.5: Editable text layers, multi-colour gradients, skew and perspective, GIF frames",
     "1.4: Tabs and a start page, WebP / HEIC / AVIF through Windows' codecs, and Print",
     "1.3: free transform (Ctrl+T) and soft selections",
-    "Gradient, smudge and recolour tools, and pen pressure",
-    "A History panel to jump to any step"
+    "Gradient, smudge and recolour tools, and pen pressure"
    ],
    "download": "https://github.com/Dom428/hallow-paint/releases/latest/download/Hallow.Paint.zip",
    "asset": "Hallow.Paint.zip",
@@ -757,7 +757,7 @@
    "short": "Notes",
    "repo": "hallow-notes",
    "category": "files",
-   "version": "1.4",
+   "version": "1.5",
    "released": "2026-12-22",
    "tagline": "A fast text and code editor.",
    "features": [
@@ -768,10 +768,10 @@
     "Opens a 200 MB log in about half a second"
    ],
    "whatsNew": [
+    "1.5: Code folding, and tabs you drag out into a second window",
     "1.4: More encodings, bookmark tools, and Print with a preview",
     "1.3: Word completion: after 3 letters, words already in your open documents pop up under the caret - Tab or Enter to take one, Esc to close, Ctrl+Space any time. Turn it off in Settings > Editor. Fast on big files",
-    "1.2: compare and merge - copy a change left or right, with undo",
-    "13 more languages (27 in all) and your own language files"
+    "1.2: compare and merge - copy a change left or right, with undo"
    ],
    "download": "https://github.com/Dom428/hallow-notes/releases/latest/download/Hallow.Notes.zip",
    "asset": "Hallow.Notes.zip",
@@ -925,7 +925,7 @@
    "short": "Uninstall",
    "repo": "hallow-uninstall",
    "category": "tools",
-   "version": "1.4",
+   "version": "1.5",
    "released": "2026-12-22",
    "tagline": "Removes apps completely, leftovers included.",
    "features": [
@@ -936,10 +936,10 @@
     "Everything goes to the Recycle Bin; registry keys are backed up first"
    ],
    "whatsNew": [
+    "1.5: Finds dead right-click menu entries and browser extensions removed apps left behind",
     "1.4: A Startup tab that switches apps off like Task Manager, a removal report, and Restore files from the Recycle Bin",
     "1.3.1: Fixed: closing the window could make Hallow Uninstall crash (and leave a crash report) instead of quitting",
-    "1.3: a size for every app, Store app names and logos, one admin prompt for a whole batch",
-    "Leftover drivers shown (show only - anti-cheat labelled and left alone)"
+    "1.3: a size for every app, Store app names and logos, one admin prompt for a whole batch"
    ],
    "download": "https://github.com/Dom428/hallow-uninstall/releases/latest/download/Hallow.Uninstall.zip",
    "asset": "Hallow.Uninstall.zip",
@@ -1047,7 +1047,7 @@
    "short": "Display",
    "repo": "hallow-display",
    "category": "tools",
-   "version": "1.6",
+   "version": "1.7",
    "released": "2026-12-22",
    "tagline": "Monitors done right.",
    "features": [
@@ -1058,10 +1058,10 @@
     "Colour profiles per monitor"
    ],
    "whatsNew": [
+    "1.7: Rules for apps not open yet, sharp on mixed-scale monitors, sharpness and picture mode",
     "1.6: Switch a monitor's input from the flyout or a hotkey (it asks first), and evening colour per monitor",
     "1.5.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
-    "1.5: colour temperature follows the sun, smooth fades, your own sun curve per monitor, and the room's light sensor",
-    "1.4: colour profiles (ICC) per monitor, each switch tried for 15 seconds (beta)"
+    "1.5: colour temperature follows the sun, smooth fades, your own sun curve per monitor, and the room's light sensor"
    ],
    "download": "https://github.com/Dom428/hallow-display/releases/latest/download/Hallow.Display.zip",
    "asset": "Hallow.Display.zip",
@@ -1268,7 +1268,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.41",
+   "version": "1.42",
    "released": "2026-12-22",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1279,10 +1279,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.42: Clock and battery time left on your phone, Photos favourites and albums",
     "1.41: Ships Authenticator 1.3 and the newest phone apps for Hub",
     "1.40: Ships the new phone apps: Remote for Android 1.18, Authenticator 1.2 and a fresh Hub catalog",
-    "1.39: Guard's threat names on the phone, and stale Assist dots shown grey",
-    "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed"
+    "1.39: Guard's threat names on the phone, and stale Assist dots shown grey"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
