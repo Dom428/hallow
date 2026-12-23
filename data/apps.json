@@ -197,7 +197,7 @@
    "short": "Gear",
    "repo": "hallow-gear",
    "category": "gaming",
-   "version": "1.5",
+   "version": "1.6",
    "released": "2026-12-22",
    "tagline": "Battery and charging for your Logitech and Bluetooth gear.",
    "features": [
@@ -208,10 +208,10 @@
     "Read-only by design: it never changes a device setting"
    ],
    "whatsNew": [
+    "1.6: Time left per device, a week of battery graphs, your own low level and tray icons",
     "1.5: Bluetooth charging state on devices that report it - read only",
     "1.4: a cleaner, calmer look matching Hallow Hub, with a slim battery bar per device",
-    "A calmer 24-hour chart and low-battery pop-up",
-    "1.4.1: the update check no longer offers 1.4 again"
+    "A calmer 24-hour chart and low-battery pop-up"
    ],
    "download": "https://github.com/Dom428/hallow-gear/releases/latest/download/Hallow.Gear.zip",
    "asset": "Hallow.Gear.zip",
@@ -273,7 +273,7 @@
    "short": "Switch",
    "repo": "hallow-switch",
    "category": "gaming",
-   "version": "1.4",
+   "version": "1.5",
    "released": "2026-12-22",
    "tagline": "A better Alt+Tab with live thumbnails.",
    "features": [
@@ -284,10 +284,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.5: A larger live preview, select several windows at once, reorder pins, and your own game lists",
     "1.4: Same-app cycling, close every window of an app, and move a window to another display",
     "1.3: Hide apps from the switcher (Ctrl+H) and pins that survive a restart - both saved by the app's exe name only, never a window title. Settings lists them with Unhide / Unpin",
-    "1.2: group windows by app (Ctrl+G) and pin favourites to the top (Ctrl+P)",
-    "Recently closed: reopen an app with Ctrl+Shift+T - titles stay in memory only"
+    "1.2: group windows by app (Ctrl+G) and pin favourites to the top (Ctrl+P)"
    ],
    "download": "https://github.com/Dom428/hallow-switch/releases/latest/download/Hallow.Switch.zip",
    "asset": "Hallow.Switch.zip",
@@ -550,7 +550,7 @@
    "short": "Authenticator",
    "repo": "hallow-authenticator",
    "category": "security",
-   "version": "1.2",
+   "version": "1.3",
    "released": "2026-12-22",
    "tagline": "Your 2FA codes on your phone.",
    "features": [
@@ -561,6 +561,7 @@
     "Steam Guard codes too"
    ],
    "whatsNew": [
+    "1.3: Import from Google Authenticator, account icons and groups",
     "1.2: Put your accounts in your own order, and a countdown after copying a code",
     "1.1: protected storage, so the phone doesn't clear your codes when it runs low on space",
     "Backup reminders and automatic encrypted backup to your PC"
@@ -798,7 +799,7 @@
    "short": "Fonts",
    "repo": "hallow-fonts",
    "category": "files",
-   "version": "1.3",
+   "version": "1.4",
    "released": "2026-12-22",
    "tagline": "A better font manager.",
    "features": [
@@ -809,10 +810,10 @@
     "Find and clean duplicates"
    ],
    "whatsNew": [
+    "1.4: Font sets you switch on without installing, Undo, a size waterfall and a better compare",
     "1.3: Preview fonts that aren't installed, and a specimen sheet as a PDF",
     "1.2.1: Fixed: closing the window could make Hallow Fonts crash (and leave a crash report) instead of quitting",
-    "1.2: sliders for variable font axes, with the font's named styles",
-    "Search the character map by character, code or name"
+    "1.2: sliders for variable font axes, with the font's named styles"
    ],
    "download": "https://github.com/Dom428/hallow-fonts/releases/latest/download/Hallow.Fonts.zip",
    "asset": "Hallow.Fonts.zip",
@@ -1122,7 +1123,7 @@
    "short": "Clock",
    "repo": "hallow-clock",
    "category": "tools",
-   "version": "1.5",
+   "version": "1.6",
    "released": "2026-12-22",
    "tagline": "Timers, alarms and reminders that work around your games.",
    "features": [
@@ -1133,10 +1134,10 @@
     "World clocks"
    ],
    "whatsNew": [
+    "1.6: World clocks, a time zone converter, a Focus tab and a sleep timer",
     "1.5: A Missed list, and more sentences like \"friday next week\"",
     "1.4: Undo after deleting a timer, alarm or reminder (8 seconds, or Ctrl+Z). More ways to say when: in the morning / afternoon / evening, tomorrow morning, friday evening, next week, on 3 Dec at 9, on 24 December",
-    "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play",
-    "1.2: edit timers, alarms and reminders in place"
+    "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play"
    ],
    "download": "https://github.com/Dom428/hallow-clock/releases/latest/download/Hallow.Clock.zip",
    "asset": "Hallow.Clock.zip",
@@ -1198,8 +1199,8 @@
    "short": "Calculator",
    "repo": "hallow-calculator",
    "category": "tools",
-   "version": "1.3",
-   "released": "2026-12-20",
+   "version": "1.4",
+   "released": "2026-12-22",
    "tagline": "An exact calculator that also understands 12% of 84, 3h 20m + 45m and 5 km in miles.",
    "features": [
     "Exact decimal maths (0.1 + 0.2 = 0.3), percent the way people mean it and clear errors in words",
@@ -1209,10 +1210,10 @@
     "A small always-on-top mini window (F2), with its global hotkey off by default"
    ],
    "whatsNew": [
+    "1.4: A Stats page with statistics of a list and matrices up to 4x4",
     "1.3: Save picture / Copy picture on the graph page, and two new kinds of line: parametric (x(t) = cos(t), y(t) = sin(t)) and polar (r = cos(3θ)), with an optional range",
     "1.2: searchable history with variables, graphing, programmer mode, date maths, compound units and digit grouping, currency from rates you type - also on Android 1.1",
-    "1.1: Start with Windows - ready in the tray at sign-in, with the mini-window hotkey switched on",
-    "1.0: first release - Calculator, Programmer, Date, Gamer tools and Units, the history tape and the mini window"
+    "1.1: Start with Windows - ready in the tray at sign-in, with the mini-window hotkey switched on"
    ],
    "note": "The phone side, Hallow Calculator for Android (open source: Dom428/hallow-calculator-android), is installed through Hallow Hub for Android from your own PC.",
    "download": "https://github.com/Dom428/hallow-calculator/releases/latest/download/Hallow.Calculator.zip",
@@ -1267,7 +1268,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.40",
+   "version": "1.41",
    "released": "2026-12-22",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1278,10 +1279,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.41: Ships Authenticator 1.3 and the newest phone apps for Hub",
     "1.40: Ships the new phone apps: Remote for Android 1.18, Authenticator 1.2 and a fresh Hub catalog",
     "1.39: Guard's threat names on the phone, and stale Assist dots shown grey",
-    "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed",
-    "Pictures and contacts for Hallow Messages"
+    "1.38: Spam & blocked stays off this PC: with Hallow Messages for Android 1.12 and Remote for Android 1.17, conversations in Spam & blocked are never sent to the PC, and ones already here are removed"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
@@ -1344,8 +1345,8 @@
    "short": "Photos",
    "repo": "hallow-photos",
    "category": "home",
-   "version": "1.1.1",
-   "released": "2026-12-02",
+   "version": "1.2",
+   "released": "2026-12-22",
    "tagline": "Private photo and video backup from your phone to your own PC.",
    "features": [
     "New photos and videos from your Android phone go to this PC by themselves - no cloud, no account",
@@ -1355,10 +1356,10 @@
     "Phones send through Hallow Remote, the private link they already use"
    ],
    "whatsNew": [
+    "1.2: A timeline with a scrubber, albums and favourites, On this day, an offline map, duplicates, crop and a 30-day Trash",
     "1.1.1: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
     "1.1: turn a photo left or right - lossless, the file itself is never changed",
-    "Delete sends a photo to the Recycle Bin, with Undo - nothing is ever deleted for good",
-    "1.0: first release - backup from Hallow Photos for Android, a timeline, albums and Copy to NAS"
+    "Delete sends a photo to the Recycle Bin, with Undo - nothing is ever deleted for good"
    ],
    "note": "The phone side, Hallow Photos for Android, is installed through Hallow Hub for Android from your own PC (not public yet).",
    "download": "https://github.com/Dom428/hallow-photos/releases/latest/download/Hallow.Photos.zip",
