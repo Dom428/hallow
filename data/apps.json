@@ -34,7 +34,7 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.44",
+   "version": "2.45",
    "released": "2026-12-23",
    "tagline": "All your games in one place.",
    "features": [
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.45: The Updates card says how many waiting updates are big new versions",
     "2.44: Hush everything but Chat from Hub, saved versions per game, your clips library at a glance",
     "2.43: Cards and tray show battery time left, the sleep timer and today's focus",
-    "2.42.2: The Hallow Printer card says when a cartridge printed faint or nothing (Hallow Printer 1.4 asks after a quality report or a cleaning), even when its level looks fine",
-    "2.38.1: keeps 24 hours of player counts for your favourite and most-played games, for the new chart on Hub for Android 1.2's widget"
+    "2.42.2: The Hallow Printer card says when a cartridge printed faint or nothing (Hallow Printer 1.4 asks after a quality report or a cleaning), even when its level looks fine"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -76,8 +76,8 @@
    "short": "Mixer",
    "repo": "hallow-mixer",
    "category": "gaming",
-   "version": "3.31",
-   "released": "2026-12-22",
+   "version": "3.32",
+   "released": "2026-12-23",
    "tagline": "A per-app volume mixer with game / chat balance.",
    "features": [
     "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
@@ -87,10 +87,10 @@
     "EQ, per-app rules and a tiny mini mixer"
    ],
    "whatsNew": [
+    "3.32: Turn off lowering your sound when friends talk right where you notice it; switches work with screen readers",
     "3.31: Hush mutes everything but Chat, a mic mute sound, push-to-talk delay, shortcuts sheet",
     "3.30.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
-    "3.30: a cleaner, calmer look matching Hallow Hub, with text tabs for EQ, Games, Apps and Stream",
-    "Light and dark both polished"
+    "3.30: a cleaner, calmer look matching Hallow Hub, with text tabs for EQ, Games, Apps and Stream"
    ],
    "download": "https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip",
    "asset": "Hallow.Mixer.zip",
@@ -842,7 +842,7 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.19",
+   "version": "1.20",
    "released": "2026-12-23",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
@@ -853,10 +853,10 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
+    "1.20: Making a torrent: the progress bar only moves forward",
     "1.19: Slow mode, Start now, place in line and full keyboard control",
     "1.18: Download finished, with its poster: a proper Windows notification with the poster, the wide banner on top when there is one, the clean name and its quality. Click it to open Hallow Torrents",
-    "Poster source prompt, instant retry",
-    "Clean names, posters, grouped shows"
+    "Poster source prompt, instant retry"
    ],
    "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
    "asset": "Hallow.Torrents.zip",
@@ -1269,7 +1269,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.44",
+   "version": "1.45",
    "released": "2026-12-23",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1280,10 +1280,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.45: Phone switches for lowering sound when someone talks and for Torrents slow mode",
     "1.44: Hush your PC from your phone; Vault versions and the Clips library on the phone",
     "1.43: Heart photos from your phone; newest phone apps for Hub",
-    "1.42: Clock and battery time left on your phone, Photos favourites and albums",
-    "1.41: Ships Authenticator 1.3 and the newest phone apps for Hub"
+    "1.42: Clock and battery time left on your phone, Photos favourites and albums"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
