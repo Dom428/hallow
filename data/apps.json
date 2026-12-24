@@ -636,8 +636,8 @@
    "short": "Find",
    "repo": "hallow-find",
    "category": "files",
-   "version": "1.6",
-   "released": "2026-12-22",
+   "version": "1.7",
+   "released": "2026-12-24",
    "tagline": "Instant search for every file on your PC.",
    "features": [
     "Every file and folder as you type, on Alt+Space",
@@ -647,10 +647,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.7: Exact words, filters and more file types when searching inside files",
     "1.6: Faster start, faster regex, old Word and Excel files, Rename and multi-select",
     "1.5: Folder sizes, wildcards inside words, and recently opened files rank higher",
-    "1.4: search inside Word, Excel, PowerPoint and PDF files",
-    "Save a search with Ctrl+S and pin your favourites"
+    "1.4: search inside Word, Excel, PowerPoint and PDF files"
    ],
    "download": "https://github.com/Dom428/hallow-find/releases/latest/download/Hallow.Find.zip",
    "asset": "Hallow.Find.zip",
@@ -884,8 +884,8 @@
    "short": "Tasks",
    "repo": "hallow-tasks",
    "category": "tools",
-   "version": "1.9",
-   "released": "2026-12-22",
+   "version": "1.10",
+   "released": "2026-12-24",
    "tagline": "A better Task Manager.",
    "features": [
     "What's using your PC, grouped by app",
@@ -895,10 +895,10 @@
     "Never touches games or anti-cheat by itself"
    ],
    "whatsNew": [
+    "1.10: See what caused a spike in the last 30 minutes, and which app keeps eating memory",
     "1.9: Real disk bytes per process through the opt-in admin helper, shown as Disk · precise",
     "1.8.1: Fixed: text typed in the Processes and Services search boxes started far to the right instead of next to the magnifying glass",
-    "1.7: from your phone with Hallow Remote 1.29 - see what's slowing your PC, close a Not responding app, start or stop Game boost",
-    "Games, anti-cheat and Windows are never touched, and every close is confirmed"
+    "1.7: from your phone with Hallow Remote 1.29 - see what's slowing your PC, close a Not responding app, start or stop Game boost"
    ],
    "download": "https://github.com/Dom428/hallow-tasks/releases/latest/download/Hallow.Tasks.zip",
    "asset": "Hallow.Tasks.zip",
@@ -1006,8 +1006,8 @@
    "short": "Doctor",
    "repo": "hallow-doctor",
    "category": "tools",
-   "version": "1.5",
-   "released": "2026-12-22",
+   "version": "1.6",
+   "released": "2026-12-24",
    "tagline": "A crash and PC-health checkup in plain words.",
    "features": [
     "A timeline of blue screens and unexpected shutdowns",
@@ -1017,10 +1017,10 @@
     "A checklist of next steps"
    ],
    "whatsNew": [
+    "1.6: Did it help? Log a change and see if the crashes stop",
     "1.5: A stability history chart with every crash marked, and an optional driver list in the report",
     "1.4.1: Fixed: closing the window could make Hallow Doctor crash (and leave a crash report) instead of quitting",
-    "1.3: deeper crash reports - the crashing thread, the blamed driver's maker, version and date",
-    "Old third-party drivers flagged (anti-cheat labelled, information only), hardware errors decoded, an opt-in SATA SMART read"
+    "1.3: deeper crash reports - the crashing thread, the blamed driver's maker, version and date"
    ],
    "download": "https://github.com/Dom428/hallow-doctor/releases/latest/download/Hallow.Doctor.zip",
    "asset": "Hallow.Doctor.zip",
@@ -1086,8 +1086,8 @@
    "short": "Net",
    "repo": "hallow-net",
    "category": "tools",
-   "version": "1.5",
-   "released": "2026-12-22",
+   "version": "1.6",
+   "released": "2026-12-24",
    "tagline": "What your connection is really doing.",
    "features": [
     "Live download and upload per adapter",
@@ -1097,10 +1097,10 @@
     "Alerts that never pop up over a game"
    ],
    "whatsNew": [
+    "1.6: An outage log with a report for your provider",
     "1.5: Upload bufferbloat beside the download grade, check-under-load results kept across restarts, the IPv6 target on IPv6-only networks, and buttons on the after-game notice",
     "1.4: Check under load (bufferbloat): start a big download yourself, click Check under load, and Hallow Net shows how much your ping rises - graded A to F - and whether it's your home network or the internet line",
-    "1.3: an opt-in per-app history, and a best guess at your game's match server without the admin helper",
-    "1.2: ping history per game, with the worst time of day"
+    "1.3: an opt-in per-app history, and a best guess at your game's match server without the admin helper"
    ],
    "download": "https://github.com/Dom428/hallow-net/releases/latest/download/Hallow.Net.zip",
    "asset": "Hallow.Net.zip",
@@ -1124,8 +1124,8 @@
    "short": "Clock",
    "repo": "hallow-clock",
    "category": "tools",
-   "version": "1.6",
-   "released": "2026-12-22",
+   "version": "1.7",
+   "released": "2026-12-24",
    "tagline": "Timers, alarms and reminders that work around your games.",
    "features": [
     "As many named timers as you like",
@@ -1135,10 +1135,10 @@
     "World clocks"
    ],
    "whatsNew": [
+    "1.7: Countdowns to a date, and timers that run step after step",
     "1.6: World clocks, a time zone converter, a Focus tab and a sleep timer",
     "1.5: A Missed list, and more sentences like \"friday next week\"",
-    "1.4: Undo after deleting a timer, alarm or reminder (8 seconds, or Ctrl+Z). More ways to say when: in the morning / afternoon / evening, tomorrow morning, friday evening, next week, on 3 Dec at 9, on 24 December",
-    "1.3: a Pomodoro timer, alarms that ping your phone through Hallow Remote, and optional hotkeys to dismiss or snooze while you play"
+    "1.4: Undo after deleting a timer, alarm or reminder (8 seconds, or Ctrl+Z). More ways to say when: in the morning / afternoon / evening, tomorrow morning, friday evening, next week, on 3 Dec at 9, on 24 December"
    ],
    "download": "https://github.com/Dom428/hallow-clock/releases/latest/download/Hallow.Clock.zip",
    "asset": "Hallow.Clock.zip",
@@ -1166,8 +1166,8 @@
    "short": "Printer",
    "repo": "hallow-printer",
    "category": "tools",
-   "version": "1.5",
-   "released": "2026-12-22",
+   "version": "1.6",
+   "released": "2026-12-24",
    "tagline": "Your printers without the maker's app or an account.",
    "features": [
     "Every printer in plain words, with duplicate \"(Copy 1)\" queues cleaned up safely",
@@ -1177,10 +1177,10 @@
     "Scan to one PDF or to JPG / PNG, with straighten and crop"
    ],
    "whatsNew": [
+    "1.6: Searchable PDFs, and scanned pages that survive a crash",
     "1.5: A pages-printed chart per printer, and pages per cartridge with an estimate of pages left",
     "1.4: After a print quality report or a cleaning, the Ink and paper card asks how the page came out",
-    "1.1: start with Windows in the tray, ink history with a runs-out date, multi-page scans to PDF, print files with a preview, tidy up duplicate printers, print history",
-    "1.0: first release - printers, ink and paper, Fix offline, the print queue and scanning"
+    "1.1: start with Windows in the tray, ink history with a runs-out date, multi-page scans to PDF, print files with a preview, tidy up duplicate printers, print history"
    ],
    "download": "https://github.com/Dom428/hallow-printer/releases/latest/download/Hallow.Printer.zip",
    "asset": "Hallow.Printer.zip",
