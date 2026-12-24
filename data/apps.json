@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.45",
-   "released": "2026-12-23",
+   "version": "2.46",
+   "released": "2026-12-24",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.46: Switches, tabs and option buttons work with screen readers",
     "2.45: The Updates card says how many waiting updates are big new versions",
     "2.44: Hush everything but Chat from Hub, saved versions per game, your clips library at a glance",
-    "2.43: Cards and tray show battery time left, the sleep timer and today's focus",
-    "2.42.2: The Hallow Printer card says when a cartridge printed faint or nothing (Hallow Printer 1.4 asks after a quality report or a cleaning), even when its level looks fine"
+    "2.43: Cards and tray show battery time left, the sleep timer and today's focus"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -118,8 +118,8 @@
    "short": "Overlay",
    "repo": "hallow-overlay",
    "category": "gaming",
-   "version": "1.28",
-   "released": "2026-12-23",
+   "version": "1.29",
+   "released": "2026-12-24",
    "tagline": "A see-through stats panel over your games.",
    "features": [
     "FPS and 1% lows, CPU, GPU load and temperature, RAM, ping and the game server",
@@ -129,10 +129,10 @@
     "Match history with the servers you played on"
    ],
    "whatsNew": [
+    "1.29: Switches, tabs and option buttons work with screen readers",
     "1.28: A Hushed badge in game, hush from the tray, and Clips' replay status",
     "1.27: Battery time left, Clock sleep timer and focus in game, Test it over my game",
-    "1.26: your Hallow Clock timer in the overlay - the countdown, Time's up or the next alarm",
-    "1.25: a cleaner, calmer look matching Hallow Hub"
+    "1.26: your Hallow Clock timer in the overlay - the countdown, Time's up or the next alarm"
    ],
    "download": "https://github.com/Dom428/hallow-overlay/releases/latest/download/Hallow.Overlay.zip",
    "asset": "Hallow.Overlay.zip",
@@ -160,8 +160,8 @@
    "short": "Clips",
    "repo": "hallow-clips",
    "category": "gaming",
-   "version": "1.18",
-   "released": "2026-12-22",
+   "version": "1.19",
+   "released": "2026-12-24",
    "tagline": "Instant replay for your games.",
    "features": [
     "Keeps the last moments in a rolling buffer; Ctrl+Alt+S saves them as MP4",
@@ -171,10 +171,10 @@
     "Copy for Discord at the size limit you pick"
    ],
    "whatsNew": [
+    "1.19: Switches, tabs and option buttons work with screen readers",
     "1.18: Sort with day headers, keyboard keys, bulk favourite and reel, low-space warning",
     "1.17: a cleaner, calmer look matching Hallow Hub, with Clips and Settings tabs",
-    "One Save a clip button; clip buttons show when you point at a clip",
-    "Update prompts show full version numbers"
+    "One Save a clip button; clip buttons show when you point at a clip"
    ],
    "download": "https://github.com/Dom428/hallow-clips/releases/latest/download/Hallow.Clips.zip",
    "asset": "Hallow.Clips.zip",
@@ -236,8 +236,8 @@
    "short": "Vault",
    "repo": "hallow-vault",
    "category": "gaming",
-   "version": "1.18",
-   "released": "2026-12-22",
+   "version": "1.19",
+   "released": "2026-12-24",
    "tagline": "Backs up your game saves - and the whole Hallow family.",
    "features": [
     "Finds saves by itself: Steam, Unity, Unreal and well-known save folders",
@@ -247,10 +247,10 @@
     "A Hallow family backup of every app's settings"
    ],
    "whatsNew": [
+    "1.19: Switches, tabs and option buttons work with screen readers",
     "1.18: Find a game, name save versions, restore to a separate folder, faster start",
     "1.17.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
-    "1.17: a cleaner, calmer look with one main button: Back up everything",
-    "Restoring always backs up your current saves first"
+    "1.17: a cleaner, calmer look with one main button: Back up everything"
    ],
    "download": "https://github.com/Dom428/hallow-vault/releases/latest/download/Hallow.Vault.zip",
    "asset": "Hallow.Vault.zip",
@@ -842,8 +842,8 @@
    "short": "Torrents",
    "repo": "hallow-torrents",
    "category": "files",
-   "version": "1.20",
-   "released": "2026-12-23",
+   "version": "1.21",
+   "released": "2026-12-24",
    "tagline": "A game-aware torrent client that only runs over your VPN.",
    "features": [
     "Every connection locked to your VPN; stops within a second if it drops",
@@ -853,10 +853,10 @@
     "Send finished media to Jellyfin, Plex or Emby"
    ],
    "whatsNew": [
+    "1.21: Switches, tabs and option buttons work with screen readers",
     "1.20: Making a torrent: the progress bar only moves forward",
     "1.19: Slow mode, Start now, place in line and full keyboard control",
-    "1.18: Download finished, with its poster: a proper Windows notification with the poster, the wide banner on top when there is one, the clean name and its quality. Click it to open Hallow Torrents",
-    "Poster source prompt, instant retry"
+    "1.18: Download finished, with its poster: a proper Windows notification with the poster, the wide banner on top when there is one, the clean name and its quality. Click it to open Hallow Torrents"
    ],
    "download": "https://github.com/Dom428/hallow-torrents/releases/latest/download/Hallow.Torrents.zip",
    "asset": "Hallow.Torrents.zip",
@@ -1269,8 +1269,8 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.45",
-   "released": "2026-12-23",
+   "version": "1.46",
+   "released": "2026-12-24",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
     "Mixer sliders, mic mute and now playing",
@@ -1280,10 +1280,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.46: Start now on your phone for a torrent that waits in the queue",
     "1.45: Phone switches for lowering sound when someone talks and for Torrents slow mode",
     "1.44: Hush your PC from your phone; Vault versions and the Clips library on the phone",
-    "1.43: Heart photos from your phone; newest phone apps for Hub",
-    "1.42: Clock and battery time left on your phone, Photos favourites and albums"
+    "1.43: Heart photos from your phone; newest phone apps for Hub"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
