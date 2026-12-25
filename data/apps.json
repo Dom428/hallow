@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.46",
-   "released": "2026-12-24",
+   "version": "2.47",
+   "released": "2026-12-25",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.47: Closed games no longer stay on Playing, and Remove works for every store",
     "2.46: Switches, tabs and option buttons work with screen readers",
     "2.45: The Updates card says how many waiting updates are big new versions",
-    "2.44: Hush everything but Chat from Hub, saved versions per game, your clips library at a glance",
-    "2.43: Cards and tray show battery time left, the sleep timer and today's focus"
+    "2.44: Hush everything but Chat from Hub, saved versions per game, your clips library at a glance"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
