@@ -76,8 +76,8 @@
    "short": "Mixer",
    "repo": "hallow-mixer",
    "category": "gaming",
-   "version": "3.32",
-   "released": "2026-12-23",
+   "version": "3.33",
+   "released": "2026-12-26",
    "tagline": "A per-app volume mixer with game / chat balance.",
    "features": [
     "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
@@ -87,10 +87,10 @@
     "EQ, per-app rules and a tiny mini mixer"
    ],
    "whatsNew": [
+    "3.33: A game starting never turns your sound up; volume that goes back up by itself fades in",
     "3.32: Turn off lowering your sound when friends talk right where you notice it; switches work with screen readers",
     "3.31: Hush mutes everything but Chat, a mic mute sound, push-to-talk delay, shortcuts sheet",
-    "3.30.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels",
-    "3.30: a cleaner, calmer look matching Hallow Hub, with text tabs for EQ, Games, Apps and Stream"
+    "3.30.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels"
    ],
    "download": "https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip",
    "asset": "Hallow.Mixer.zip",
