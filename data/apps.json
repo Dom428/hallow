@@ -34,8 +34,8 @@
    "short": "Hub",
    "repo": "hallow-hub",
    "category": "gaming",
-   "version": "2.47",
-   "released": "2026-12-25",
+   "version": "2.48",
+   "released": "2026-12-26",
    "tagline": "All your games in one place.",
    "features": [
     "Finds Steam, Battle.net and Epic games by itself, with real artwork from Steam's own cache",
@@ -45,10 +45,10 @@
     "Hallow Apps page: every family app's status, updates and one tray icon"
    ],
    "whatsNew": [
+    "2.48: Anti-cheat is found in many more games, including Delta Force, THE FINALS, Counter-Strike 2 and Overwatch",
     "2.47: Closed games no longer stay on Playing, and Remove works for every store",
     "2.46: Switches, tabs and option buttons work with screen readers",
-    "2.45: The Updates card says how many waiting updates are big new versions",
-    "2.44: Hush everything but Chat from Hub, saved versions per game, your clips library at a glance"
+    "2.45: The Updates card says how many waiting updates are big new versions"
    ],
    "download": "https://github.com/Dom428/hallow-hub/releases/latest/download/Hallow.Hub.zip",
    "asset": "Hallow.Hub.zip",
@@ -1235,7 +1235,7 @@
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.35",
+   "version": "1.36",
    "released": "2026-12-26",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
@@ -1246,10 +1246,10 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.36: Knows the newest version of Hub: 2.48",
     "1.35: Knows the newest versions of every Hallow app",
     "1.28.1: offers Start with Windows for Hallow Calculator 1.1",
-    "1.28: Hallow Messages and Hallow Calculator in the list",
-    "1.27: Hallow NAS and Hallow Printer are in the list"
+    "1.28: Hallow Messages and Hallow Calculator in the list"
    ],
    "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
    "asset": "Hallow.Setup.zip",
