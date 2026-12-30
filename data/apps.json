@@ -76,8 +76,8 @@
    "short": "Mixer",
    "repo": "hallow-mixer",
    "category": "gaming",
-   "version": "3.33",
-   "released": "2026-12-26",
+   "version": "3.35",
+   "released": "2026-12-29",
    "tagline": "A per-app volume mixer with game / chat balance.",
    "features": [
     "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
@@ -87,10 +87,10 @@
     "EQ, per-app rules and a tiny mini mixer"
    ],
    "whatsNew": [
+    "3.35: Mic noise removal and a one-click clear voice for Discord, plus a sound for each game",
     "3.33: A game starting never turns your sound up; volume that goes back up by itself fades in",
     "3.32: Turn off lowering your sound when friends talk right where you notice it; switches work with screen readers",
-    "3.31: Hush mutes everything but Chat, a mic mute sound, push-to-talk delay, shortcuts sheet",
-    "3.30.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first, Esc cancels"
+    "3.31: Hush mutes everything but Chat, a mic mute sound, push-to-talk delay, shortcuts sheet"
    ],
    "download": "https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip",
    "asset": "Hallow.Mixer.zip",
@@ -594,8 +594,8 @@
    "short": "Files",
    "repo": "hallow-files",
    "category": "files",
-   "version": "1.12",
-   "released": "2026-12-26",
+   "version": "1.13",
+   "released": "2026-12-29",
    "tagline": "A faster file manager for Windows 11.",
    "features": [
     "Tabs, a dual pane and sessions that come back",
@@ -605,10 +605,10 @@
     "No admin, no driver, no service"
    ],
    "whatsNew": [
+    "1.13: Drag a box with the mouse to select files, and clean up old copies after a sync",
     "1.12: Archives with a password, two-way sync, and extracting 7z and rar archives fixed",
     "1.11: Search inside files, zips you can change, and a short right-click menu first",
-    "1.10: Live On Gloam badges: a file that's Not on Gloam yet is checked again about every 30 seconds while its folder is open, so once Jellyfin has it the badge turns On Gloam by itself (with a short notice)",
-    "1.9: On Gloam badges - see which downloaded movies and episodes are already on your Emby / Gloam library, and in what quality"
+    "1.10: Live On Gloam badges: a file that's Not on Gloam yet is checked again about every 30 seconds while its folder is open, so once Jellyfin has it the badge turns On Gloam by itself (with a short notice)"
    ],
    "download": "https://github.com/Dom428/hallow-files/releases/latest/download/Hallow.Files.zip",
    "asset": "Hallow.Files.zip",
@@ -1235,8 +1235,8 @@
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.36",
-   "released": "2026-12-26",
+   "version": "1.37",
+   "released": "2026-12-29",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
     "A checklist of every Hallow app with what it does",
@@ -1246,10 +1246,10 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.37: Knows the newest versions of Mixer (3.35) and Files (1.13)",
     "1.36: Knows the newest version of Hub: 2.48",
     "1.35: Knows the newest versions of every Hallow app",
-    "1.28.1: offers Start with Windows for Hallow Calculator 1.1",
-    "1.28: Hallow Messages and Hallow Calculator in the list"
+    "1.28.1: offers Start with Windows for Hallow Calculator 1.1"
    ],
    "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
    "asset": "Hallow.Setup.zip",
