@@ -236,8 +236,8 @@
    "short": "Vault",
    "repo": "hallow-vault",
    "category": "gaming",
-   "version": "1.19",
-   "released": "2026-12-24",
+   "version": "1.20",
+   "released": "2026-12-29",
    "tagline": "Backs up your game saves - and the whole Hallow family.",
    "features": [
     "Finds saves by itself: Steam, Unity, Unreal and well-known save folders",
@@ -247,10 +247,10 @@
     "A Hallow family backup of every app's settings"
    ],
    "whatsNew": [
+    "1.20: Move to a new PC: restore your old PC's family backup, with a list of every file first. Search in the logs",
     "1.19: Switches, tabs and option buttons work with screen readers",
     "1.18: Find a game, name save versions, restore to a separate folder, faster start",
-    "1.17.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first",
-    "1.17: a cleaner, calmer look with one main button: Back up everything"
+    "1.17.3: Hallow's own dialogs instead of plain Windows message boxes - buttons that say what they do, red for anything permanent, the safe choice selected first"
    ],
    "download": "https://github.com/Dom428/hallow-vault/releases/latest/download/Hallow.Vault.zip",
    "asset": "Hallow.Vault.zip",
@@ -720,8 +720,8 @@
    "short": "Paint",
    "repo": "hallow-paint",
    "category": "files",
-   "version": "1.6",
-   "released": "2026-12-24",
+   "version": "1.7",
+   "released": "2026-12-29",
    "tagline": "A better MS Paint, with layers.",
    "features": [
     "Layers with blend modes and opacity",
@@ -731,10 +731,10 @@
     "One small exe, light and dark"
    ],
    "whatsNew": [
+    "1.7: Layer masks, and curves and levels for red, green or blue alone",
     "1.6: Nine more blend modes, plus vignette, noise, outline and drop shadow",
     "1.5: Editable text layers, multi-colour gradients, skew and perspective, GIF frames",
-    "1.4: Tabs and a start page, WebP / HEIC / AVIF through Windows' codecs, and Print",
-    "1.3: free transform (Ctrl+T) and soft selections"
+    "1.4: Tabs and a start page, WebP / HEIC / AVIF through Windows' codecs, and Print"
    ],
    "download": "https://github.com/Dom428/hallow-paint/releases/latest/download/Hallow.Paint.zip",
    "asset": "Hallow.Paint.zip",
@@ -800,8 +800,8 @@
    "short": "Fonts",
    "repo": "hallow-fonts",
    "category": "files",
-   "version": "1.5",
-   "released": "2026-12-24",
+   "version": "1.6",
+   "released": "2026-12-29",
    "tagline": "A better font manager.",
    "features": [
     "Every installed font as families, in a grid of live previews",
@@ -811,10 +811,10 @@
     "Find and clean duplicates"
    ],
    "whatsNew": [
+    "1.6: OpenType features with a live preview, glyph names, and the licence in short",
     "1.5: Finds identical font files; the character map shows one block at a time",
     "1.4: Font sets you switch on without installing, Undo, a size waterfall and a better compare",
-    "1.3: Preview fonts that aren't installed, and a specimen sheet as a PDF",
-    "1.2.1: Fixed: closing the window could make Hallow Fonts crash (and leave a crash report) instead of quitting"
+    "1.3: Preview fonts that aren't installed, and a specimen sheet as a PDF"
    ],
    "download": "https://github.com/Dom428/hallow-fonts/releases/latest/download/Hallow.Fonts.zip",
    "asset": "Hallow.Fonts.zip",
@@ -926,8 +926,8 @@
    "short": "Uninstall",
    "repo": "hallow-uninstall",
    "category": "tools",
-   "version": "1.6",
-   "released": "2026-12-26",
+   "version": "1.7",
+   "released": "2026-12-29",
    "tagline": "Removes apps completely, leftovers included.",
    "features": [
     "Desktop and Store apps with size, install date and last used",
@@ -937,10 +937,10 @@
     "Everything goes to the Recycle Bin; registry keys are backed up first"
    ],
    "whatsNew": [
+    "1.7: Phone apps in History with Put back, and deleted services back without a restart",
     "1.6: Clean up your Android phone from the PC, and watch an install to see what it adds",
     "1.5: Finds dead right-click menu entries and browser extensions removed apps left behind",
-    "1.4: A Startup tab that switches apps off like Task Manager, a removal report, and Restore files from the Recycle Bin",
-    "1.3.1: Fixed: closing the window could make Hallow Uninstall crash (and leave a crash report) instead of quitting"
+    "1.4: A Startup tab that switches apps off like Task Manager, a removal report, and Restore files from the Recycle Bin"
    ],
    "download": "https://github.com/Dom428/hallow-uninstall/releases/latest/download/Hallow.Uninstall.zip",
    "asset": "Hallow.Uninstall.zip",
