@@ -396,8 +396,8 @@
    "short": "Keys",
    "repo": "hallow-keys",
    "category": "security",
-   "version": "2.35",
-   "released": "2026-12-29",
+   "version": "2.35.1",
+   "released": "2026-12-31",
    "tagline": "A personal password manager for Windows.",
    "features": [
     "An encrypted vault on your PC: logins, passkeys, notes, cards, documents",
@@ -407,10 +407,10 @@
     "Sync through your own folder - and edit from your phone with Hallow Keys for Android"
    ],
    "whatsNew": [
+    "2.35.1: The numbers next to your folders are no longer cut off when the list has a scrollbar",
     "2.35: A new look: neutral black or clean white, rounder corners, and the pages in a slim icon bar",
     "2.34: Switches, tabs and option buttons work for screen readers and other accessibility tools",
-    "2.33: Folder colours and icons, and the order of your own fields, set from the phone",
-    "Logos in every autofill list, 2FA codes filled automatically (NAS too), masked emails"
+    "2.33: Folder colours and icons, and the order of your own fields, set from the phone"
    ],
    "download": "https://github.com/Dom428/hallow-keys/releases/latest/download/Hallow.Keys.zip",
    "asset": "Hallow.Keys.zip",
