@@ -354,8 +354,8 @@
    "short": "Browser",
    "repo": "hallow-browser",
    "category": "gaming",
-   "version": "1.34",
-   "released": "2026-12-29",
+   "version": "1.36",
+   "released": "2026-12-30",
    "tagline": "A fast Chromium browser for gamers, with Shield built in.",
    "features": [
     "Hallow Shield ad and tracker blocking built in",
@@ -365,10 +365,10 @@
     "Vertical tabs, tab groups, workspaces, split view and a command palette"
    ],
    "whatsNew": [
+    "1.36: Settings you can find your way around: sections with a search box, bigger rows and round sliders",
     "1.34: A new look: neutral black or clean white, rounder corners and a calmer layout",
     "1.33: Switches, tabs and option buttons work for screen readers and other accessibility tools",
-    "1.32: Reading list sync, apps with their own taskbar button, media controls for embedded players",
-    "1.31: A faster start: from launch to the first page about 0.67 s instead of 0.74 s (Brave 159 on the same PC: 0.35 s)"
+    "1.32: Reading list sync, apps with their own taskbar button, media controls for embedded players"
    ],
    "download": "https://github.com/Dom428/hallow-browser/releases/latest/download/Hallow.Browser.zip",
    "asset": "Hallow.Browser.zip",
@@ -551,8 +551,8 @@
    "short": "Authenticator",
    "repo": "hallow-authenticator",
    "category": "security",
-   "version": "1.3",
-   "released": "2026-12-22",
+   "version": "1.4",
+   "released": "2026-12-30",
    "tagline": "Your 2FA codes on your phone.",
    "features": [
     "A replacement for Microsoft Authenticator, delivered by Hallow Remote",
@@ -562,10 +562,10 @@
     "Steam Guard codes too"
    ],
    "whatsNew": [
+    "1.4: The new look: calm neutral greys and rounder corners",
     "1.3: Import from Google Authenticator, account icons and groups",
     "1.2: Put your accounts in your own order, and a countdown after copying a code",
-    "1.1: protected storage, so the phone doesn't clear your codes when it runs low on space",
-    "Backup reminders and automatic encrypted backup to your PC"
+    "1.1: protected storage, so the phone doesn't clear your codes when it runs low on space"
    ],
    "note": "An installable web app for your phone: Hallow Remote (1.19+) delivers it.",
    "download": "https://github.com/Dom428/hallow-authenticator/releases/latest/download/Hallow.Authenticator.zip",
@@ -1235,8 +1235,8 @@
    "short": "Setup",
    "repo": "hallow-setup",
    "category": "tools",
-   "version": "1.39",
-   "released": "2026-12-29",
+   "version": "1.40",
+   "released": "2026-12-30",
    "tagline": "One window to install and update the Hallow family.",
    "features": [
     "A checklist of every Hallow app with what it does",
@@ -1246,10 +1246,10 @@
     "Open, start with Windows or uninstall per app"
    ],
    "whatsNew": [
+    "1.40: Knows the newest versions: Browser 1.36 and Remote 1.49",
     "1.39: A new look: neutral black or clean white, rounder corners and a calmer layout",
     "1.38: Knows the newest versions of Hub, Mixer, Vault, Paint, Uninstall and Fonts",
-    "1.37: Knows the newest versions of Mixer (3.35) and Files (1.13)",
-    "1.36: Knows the newest version of Hub: 2.48"
+    "1.37: Knows the newest versions of Mixer (3.35) and Files (1.13)"
    ],
    "download": "https://github.com/Dom428/hallow-setup/releases/latest/download/Hallow.Setup.zip",
    "asset": "Hallow.Setup.zip",
@@ -1269,7 +1269,7 @@
    "short": "Remote",
    "repo": "hallow-remote",
    "category": "home",
-   "version": "1.48",
+   "version": "1.49",
    "released": "2026-12-29",
    "tagline": "Your phone as a remote for the Hallow apps.",
    "features": [
@@ -1280,10 +1280,10 @@
     "Receives your phone's photo backups for Hallow Photos"
    ],
    "whatsNew": [
+    "1.49: A new look: neutral black or clean white, rounder corners and a calmer layout",
     "1.48: A new look: neutral black or clean white, rounder corners, and the pages in a slim icon bar",
     "1.47: Albums and Trash for Hallow Photos from your phone",
-    "1.46: Start now on your phone for a torrent that waits in the queue",
-    "1.45: Phone switches for lowering sound when someone talks and for Torrents slow mode"
+    "1.46: Start now on your phone for a torrent that waits in the queue"
    ],
    "download": "https://github.com/Dom428/hallow-remote/releases/latest/download/Hallow.Remote.zip",
    "asset": "Hallow.Remote.zip",
