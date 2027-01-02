@@ -76,8 +76,8 @@
    "short": "Mixer",
    "repo": "hallow-mixer",
    "category": "gaming",
-   "version": "3.36",
-   "released": "2026-12-29",
+   "version": "3.37",
+   "released": "2027-01-02",
    "tagline": "A per-app volume mixer with game / chat balance.",
    "features": [
     "Channels for Game, Chat, Music, Media and System, each with its own fader, mute and output",
@@ -87,10 +87,10 @@
     "EQ, per-app rules and a tiny mini mixer"
    ],
    "whatsNew": [
+    "3.37: Test mic says whether Mixer's noise removal is in what you hear, and Pick devices opens the device picker again",
     "3.36: A new look with wide volume bars that show the live level inside",
     "3.35: Mic noise removal and a one-click clear voice for Discord, plus a sound for each game",
-    "3.33: A game starting never turns your sound up; volume that goes back up by itself fades in",
-    "3.32: Turn off lowering your sound when friends talk right where you notice it; switches work with screen readers"
+    "3.33: A game starting never turns your sound up; volume that goes back up by itself fades in"
    ],
    "download": "https://github.com/Dom428/hallow-mixer/releases/latest/download/Hallow.Mixer.zip",
    "asset": "Hallow.Mixer.zip",
